@@ -29,6 +29,17 @@ T=[
 ('haeckel','img/src2/haeckel.jpg',1400,'Ernst Haeckel, Pedigree of Man, from The Evolution of Man',WEL,P0,w+'f2mc8dzd',{}),
 ('stromato','img/src2/stromato.jpg',2000,'Section through a fossil stromatolite','NASA Ames Research Center',P0,na+'ARC-2002-ACD02-0116-20',{}),
 ('biface','img/src2/biface.jpg',1200,'Hand axe, Egypt, c. 400,000–240,000 BC',MET,CC0,m+'573096',{}), ('tumbiana','img/src2/tumbiana.jpg',1500,'Tumbiana stromatolite, Western Australia','NASA / JPL-Caltech',P0,na+'PIA24240',{}), ('ide2','img/src2/ide2.jpg',1700,'Ideal scene in the Lower Cretaceous, with Iguanodon and Megalosaurus, wood engraving, 19th century',WEL,P0,w+'z7auazav',dict(crop=(.02,.02,.98,.9))),
+# Part 4
+('smacs','img/src2/smacs.jpg',1960,'Galaxy cluster SMACS 0723, Webb’s first deep field, 2022','NASA / ESA / CSA / STScI',P0,na+'webb_first_deep_field',dict(q=88)),
+('newton','img/src2/newton.jpg',1400,'Sir Isaac Newton, mezzotint after J. Smith, 1712, after Sir Godfrey Kneller, 1702',WEL,P0,w+'ajb72v4g',dict(crop=(.05,.035,.95,.86))),
+('einstein','img/src2/einstein.jpg',1143,'Albert Einstein, 1931, photographed by Doris Ulmann',LOC,P0,l+'96522310/',dict(crop=(.135,.075,.885,.865))),
+('bergson','img/src2/bergson.jpg',1400,'Henri Bergson, Bain News Service',LOC,P0,l+'2014718527/',dict(crop=(.04,.05,.93,.965))),
+('kellys','img/src2/kellys.jpg',1800,'Mark and Scott Kelly at the Johnson Space Center, January 2015','NASA / JSC',P0,na+'jsc2015e004212',{}),
+('earthrise26','img/src2/earthrise26.jpg',3000,'The Earth behind the Moon, from Artemis II, April 2026','NASA / JSC',P0,na+'art002e009286',{}),
+('limb26','img/src2/limb26.jpg',2600,'The Moon and the Earth, from Artemis II, April 2026','NASA / JSC',P0,na+'art002e021110',{}),
+('fisk7','img/fisk/f7.jpg',3000,'Ancient courses of the Mississippi River meander belt, plate 22, sheet 7, by Harold N. Fisk, 1944','Mississippi River Commission, US Army Corps of Engineers',P0,'https://biotech.law.lsu.edu/climate/mississippi/fisk/fisk.htm',dict(crop=(.255,.03,.965,.622),q=84)),
+('fisk9','img/fisk/f9.jpg',3000,'Ancient courses of the Mississippi River meander belt, plate 22, sheet 9, by Harold N. Fisk, 1944','Mississippi River Commission, US Army Corps of Engineers',P0,'https://biotech.law.lsu.edu/climate/mississippi/fisk/fisk.htm',dict(crop=(.23,.40,.94,.97),q=84)),
+('blackhole','r/blackhole.jpg',2100,'A black hole with a glowing disc (computed by tracing light rays)',*OWN,dict(q=86)),
 *[(f'wheat{i}',f'img/src2/wheat{i}.jpg',1200,'Claude Monet, '+t+', 1890–91',AIC,CC0,a+n,{}) for i,t,n in((1,'Stacks of Wheat (End of Summer)','64818'),(2,'Stack of Wheat','111318'),(3,'Stacks of Wheat (End of Day, Autumn)','14624'),(4,'Stack of Wheat (Thaw, Sunset)','100191'),(5,'Stacks of Wheat (Sunset, Snow Effect)','81545'),(6,'Stack of Wheat (Snow Effect, Overcast Day)','16560'))],
 ]
 for id,src,wd,t,cr,li,pg,o in T:

@@ -646,5 +646,95 @@
   "source": "https://images.nasa.gov/details/PIA13932",
   "w": 2400,
   "h": 1350
+ },
+ "smacs": {
+  "file": "smacs.jpg",
+  "title": "Galaxy cluster SMACS 0723, Webb’s first deep field, 2022",
+  "credit": "NASA / ESA / CSA / STScI",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/webb_first_deep_field",
+  "w": 1960,
+  "h": 2000
+ },
+ "newton": {
+  "file": "newton.jpg",
+  "title": "Sir Isaac Newton, mezzotint after J. Smith, 1712, after Sir Godfrey Kneller, 1702",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/ajb72v4g",
+  "w": 1260,
+  "h": 1531
+ },
+ "einstein": {
+  "file": "einstein.jpg",
+  "title": "Albert Einstein, 1931, photographed by Doris Ulmann",
+  "credit": "Library of Congress, Washington",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/96522310/",
+  "w": 857,
+  "h": 1143
+ },
+ "bergson": {
+  "file": "bergson.jpg",
+  "title": "Henri Bergson, Bain News Service",
+  "credit": "Library of Congress, Washington",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/2014718527/",
+  "w": 1246,
+  "h": 1722
+ },
+ "kellys": {
+  "file": "kellys.jpg",
+  "title": "Mark and Scott Kelly at the Johnson Space Center, January 2015",
+  "credit": "NASA / JSC",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/jsc2015e004212",
+  "w": 1800,
+  "h": 1440
+ },
+ "earthrise26": {
+  "file": "earthrise26.jpg",
+  "title": "The Earth behind the Moon, from Artemis II, April 2026",
+  "credit": "NASA / JSC",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/art002e009286",
+  "w": 3000,
+  "h": 2000
+ },
+ "limb26": {
+  "file": "limb26.jpg",
+  "title": "The Moon and the Earth, from Artemis II, April 2026",
+  "credit": "NASA / JSC",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/art002e021110",
+  "w": 2600,
+  "h": 1733
+ },
+ "fisk7": {
+  "file": "fisk7.jpg",
+  "title": "Ancient courses of the Mississippi River meander belt, plate 22, sheet 7, by Harold N. Fisk, 1944",
+  "credit": "Mississippi River Commission, US Army Corps of Engineers",
+  "licence": "Public domain",
+  "source": "https://biotech.law.lsu.edu/climate/mississippi/fisk/fisk.htm",
+  "w": 3000,
+  "h": 3612
+ },
+ "fisk9": {
+  "file": "fisk9.jpg",
+  "title": "Ancient courses of the Mississippi River meander belt, plate 22, sheet 9, by Harold N. Fisk, 1944",
+  "credit": "Mississippi River Commission, US Army Corps of Engineers",
+  "licence": "Public domain",
+  "source": "https://biotech.law.lsu.edu/climate/mississippi/fisk/fisk.htm",
+  "w": 3000,
+  "h": 3477
+ },
+ "blackhole": {
+  "file": "blackhole.jpg",
+  "title": "A black hole with a glowing disc (computed by tracing light rays)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 2100,
+  "h": 2520
  }
 }
