@@ -322,5 +322,140 @@
   "source": "https://www.metmuseum.org/art/collection/search/368373",
   "w": 1174,
   "h": 856
+ },
+ "slit": {
+  "file": "slit.jpg",
+  "title": "After Johannes Vermeer, Study of a Young Woman, c. 1665–67, stretched for this book",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/437879",
+  "w": 3600,
+  "h": 2160
+ },
+ "maid": {
+  "file": "maid.jpg",
+  "title": "Johannes Vermeer, A Maid Asleep, c. 1656–57",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/437878",
+  "w": 1700,
+  "h": 1951
+ },
+ "fibres": {
+  "file": "fibres.jpg",
+  "title": "Fibre tracts of a healthy adult brain",
+  "credit": "Henrietta Howells, NatBrainLab / Wellcome Collection",
+  "licence": "CC BY 4.0",
+  "source": "https://wellcomecollection.org/works/gqxb3v3s",
+  "w": 2300,
+  "h": 1722
+ },
+ "cave": {
+  "file": "cave.jpg",
+  "title": "Inside Choy Cave, Mexico, 1880s or 1890s",
+  "credit": "Library of Congress, Washington",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/2016797548/",
+  "w": 2016,
+  "h": 2669
+ },
+ "flyeye": {
+  "file": "flyeye.jpg",
+  "title": "Head of a drone fly, from Robert Hooke, Micrographia, 1665",
+  "credit": "Wellcome Collection, London",
+  "licence": "CC BY 4.0",
+  "source": "https://wellcomecollection.org/works/pcnm6g5z",
+  "w": 1424,
+  "h": 1730
+ },
+ "horse": {
+  "file": "horse.jpg",
+  "title": "Eadweard Muybridge, “Sallie Gardner” running, Palo Alto, June 1878",
+  "credit": "Library of Congress, Washington",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/97502309/",
+  "w": 2300,
+  "h": 1434
+ },
+ "bird": {
+  "file": "bird.jpg",
+  "title": "Étienne-Jules Marey, Bird in Flight, 1886",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/286544",
+  "w": 1800,
+  "h": 340
+ },
+ "seurat": {
+  "file": "seurat.jpg",
+  "title": "Georges Seurat, A Sunday on La Grande Jatte, 1884–86",
+  "credit": "The Art Institute of Chicago",
+  "licence": "CC0",
+  "source": "https://www.artic.edu/artworks/27992",
+  "w": 1686,
+  "h": 1130
+ },
+ "broadway": {
+  "file": "broadway.jpg",
+  "title": "Lunch hour on lower Broadway, New York, 1892",
+  "credit": "Library of Congress, Washington",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/2015645126/",
+  "w": 1800,
+  "h": 931
+ },
+ "wheat1": {
+  "file": "wheat1.jpg",
+  "title": "Claude Monet, Stacks of Wheat (End of Summer), 1890–91",
+  "credit": "The Art Institute of Chicago",
+  "licence": "CC0",
+  "source": "https://www.artic.edu/artworks/64818",
+  "w": 1200,
+  "h": 709
+ },
+ "wheat2": {
+  "file": "wheat2.jpg",
+  "title": "Claude Monet, Stack of Wheat, 1890–91",
+  "credit": "The Art Institute of Chicago",
+  "licence": "CC0",
+  "source": "https://www.artic.edu/artworks/111318",
+  "w": 1200,
+  "h": 845
+ },
+ "wheat3": {
+  "file": "wheat3.jpg",
+  "title": "Claude Monet, Stacks of Wheat (End of Day, Autumn), 1890–91",
+  "credit": "The Art Institute of Chicago",
+  "licence": "CC0",
+  "source": "https://www.artic.edu/artworks/14624",
+  "w": 1200,
+  "h": 781
+ },
+ "wheat4": {
+  "file": "wheat4.jpg",
+  "title": "Claude Monet, Stack of Wheat (Thaw, Sunset), 1890–91",
+  "credit": "The Art Institute of Chicago",
+  "licence": "CC0",
+  "source": "https://www.artic.edu/artworks/100191",
+  "w": 1200,
+  "h": 836
+ },
+ "wheat5": {
+  "file": "wheat5.jpg",
+  "title": "Claude Monet, Stacks of Wheat (Sunset, Snow Effect), 1890–91",
+  "credit": "The Art Institute of Chicago",
+  "licence": "CC0",
+  "source": "https://www.artic.edu/artworks/81545",
+  "w": 1200,
+  "h": 775
+ },
+ "wheat6": {
+  "file": "wheat6.jpg",
+  "title": "Claude Monet, Stack of Wheat (Snow Effect, Overcast Day), 1890–91",
+  "credit": "The Art Institute of Chicago",
+  "licence": "CC0",
+  "source": "https://www.artic.edu/artworks/16560",
+  "w": 1200,
+  "h": 842
  }
 }
