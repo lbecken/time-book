@@ -466,5 +466,113 @@
   "source": "https://wellcomecollection.org/works/ycr73tez",
   "w": 1800,
   "h": 1250
+ },
+ "canyon": {
+  "file": "canyon.jpg",
+  "title": "Grand Canyon of Arizona from Hermit Rim Road, photochrom print, c. 1907",
+  "credit": "Library of Congress, Washington",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/2016802650/",
+  "w": 3900,
+  "h": 2031
+ },
+ "cmb": {
+  "file": "cmb.jpg",
+  "title": "The cosmic microwave background, all-sky map by the Planck satellite, 2013",
+  "credit": "ESA and the Planck Collaboration / NASA",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/PIA16873",
+  "w": 3600,
+  "h": 1800
+ },
+ "xdf": {
+  "file": "xdf.jpg",
+  "title": "The Hubble eXtreme Deep Field",
+  "credit": "NASA / ESA",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001651",
+  "w": 2382,
+  "h": 2078
+ },
+ "oldstars": {
+  "file": "oldstars.jpg",
+  "title": "Stars of the Milky Way’s oldest generation in a globular cluster",
+  "credit": "NASA / ESA, Hubble Space Telescope",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/hubble-checks-out-a-home-for-old-stars_235216596",
+  "w": 1280,
+  "h": 1091
+ },
+ "antedil": {
+  "file": "antedil.jpg",
+  "title": "Animals and plants before the Flood, engraving, 19th century",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/bb2262yc",
+  "w": 2200,
+  "h": 1727
+ },
+ "mammoth": {
+  "file": "mammoth.jpg",
+  "title": "A mammoth engraved on a piece of tusk, from La Madeleine, France",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/ys5agm3j",
+  "w": 1500,
+  "h": 1178
+ },
+ "ideal": {
+  "file": "ideal.jpg",
+  "title": "An ideal landscape in the Quaternary epoch, wood engraving, 19th century",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/t8p5jcgd",
+  "w": 1800,
+  "h": 1219
+ },
+ "haeckel": {
+  "file": "haeckel.jpg",
+  "title": "Ernst Haeckel, Pedigree of Man, from The Evolution of Man",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/f2mc8dzd",
+  "w": 1400,
+  "h": 2335
+ },
+ "stromato": {
+  "file": "stromato.jpg",
+  "title": "Section through a fossil stromatolite",
+  "credit": "NASA Ames Research Center",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/ARC-2002-ACD02-0116-20",
+  "w": 1516,
+  "h": 1004
+ },
+ "biface": {
+  "file": "biface.jpg",
+  "title": "Hand axe, Egypt, c. 400,000–240,000 BC",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/573096",
+  "w": 1200,
+  "h": 1800
+ },
+ "tumbiana": {
+  "file": "tumbiana.jpg",
+  "title": "Tumbiana stromatolite, Western Australia",
+  "credit": "NASA / JPL-Caltech",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/PIA24240",
+  "w": 1500,
+  "h": 1000
+ },
+ "ide2": {
+  "file": "ide2.jpg",
+  "title": "Ideal scene in the Lower Cretaceous, with Iguanodon and Megalosaurus, wood engraving, 19th century",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/z7auazav",
+  "w": 1700,
+  "h": 1074
  }
 }

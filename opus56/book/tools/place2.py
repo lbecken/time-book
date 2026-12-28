@@ -17,10 +17,23 @@ T=[
 ('seurat','img/src2/seurat.jpg',1686,'Georges Seurat, A Sunday on La Grande Jatte, 1884–86',AIC,CC0,a+'27992',{}),
 ('broadway','img/src2/broadway.jpg',2296,'Lunch hour on lower Broadway, New York, 1892',LOC,P0,l+'2015645126/',dict(crop=(.0955,.5,.4925,.868))),
 ('vishnu','img/src2/vishnu.jpg',1800,'Vishnu on the serpent Ananta, with Lakshmi and Brahma, chromolithograph',WEL,P0,w+'ycr73tez',{}),
+# Part 3
+('canyon','img/src2/canyon2.jpg',3900,'Grand Canyon of Arizona from Hermit Rim Road, photochrom print, c. 1907',LOC,P0,l+'2016802650/',dict(crop=(.03,.03,.965,.985),q=78)),
+('cmb','img/src2/cmb.jpg',3600,'The cosmic microwave background, all-sky map by the Planck satellite, 2013','ESA and the Planck Collaboration / NASA',P0,na+'PIA16873',dict(q=80)),
+('xdf','img/src2/xdf.jpg',2382,'The Hubble eXtreme Deep Field','NASA / ESA',P0,na+'GSFC_20171208_Archive_e001651',{}),
+('oldstars','img/src2/oldstars.jpg',1280,'Stars of the Milky Way’s oldest generation in a globular cluster','NASA / ESA, Hubble Space Telescope',P0,na+'hubble-checks-out-a-home-for-old-stars_235216596',{}),
+('young','r/young_stars.jpg',2250,'The young Earth and Moon (3D illustration)',*OWN,dict(q=84)),
+('antedil','img/src2/antedil.jpg',2200,'Animals and plants before the Flood, engraving, 19th century',WEL,P0,w+'bb2262yc',{}),
+('mammoth','img/src2/mammoth.jpg',1500,'A mammoth engraved on a piece of tusk, from La Madeleine, France',WEL,P0,w+'ys5agm3j',{}),
+('ideal','img/src2/ideal.jpg',1800,'An ideal landscape in the Quaternary epoch, wood engraving, 19th century',WEL,P0,w+'t8p5jcgd',{}),
+('haeckel','img/src2/haeckel.jpg',1400,'Ernst Haeckel, Pedigree of Man, from The Evolution of Man',WEL,P0,w+'f2mc8dzd',{}),
+('stromato','img/src2/stromato.jpg',2000,'Section through a fossil stromatolite','NASA Ames Research Center',P0,na+'ARC-2002-ACD02-0116-20',{}),
+('biface','img/src2/biface.jpg',1200,'Hand axe, Egypt, c. 400,000–240,000 BC',MET,CC0,m+'573096',{}), ('tumbiana','img/src2/tumbiana.jpg',1500,'Tumbiana stromatolite, Western Australia','NASA / JPL-Caltech',P0,na+'PIA24240',{}), ('ide2','img/src2/ide2.jpg',1700,'Ideal scene in the Lower Cretaceous, with Iguanodon and Megalosaurus, wood engraving, 19th century',WEL,P0,w+'z7auazav',dict(crop=(.02,.02,.98,.9))),
 *[(f'wheat{i}',f'img/src2/wheat{i}.jpg',1200,'Claude Monet, '+t+', 1890–91',AIC,CC0,a+n,{}) for i,t,n in((1,'Stacks of Wheat (End of Summer)','64818'),(2,'Stack of Wheat','111318'),(3,'Stacks of Wheat (End of Day, Autumn)','14624'),(4,'Stack of Wheat (Thaw, Sunset)','100191'),(5,'Stacks of Wheat (Sunset, Snow Effect)','81545'),(6,'Stack of Wheat (Snow Effect, Overcast Day)','16560'))],
 ]
 for id,src,wd,t,cr,li,pg,o in T:
     if (ONLY and id not in ONLY) or (not ONLY and id in C and os.path.exists(f'{B}/images/{id}.jpg')): continue
+    if not os.path.exists(f'{SRC}/{src}'): print('waiting for',src); continue
     im=Image.open(f'{SRC}/{src}')
     if o.get('bg') is not None and im.mode=='RGBA': b=Image.new('RGB',im.size,o['bg']); b.paste(im,mask=im.split()[3]); im=b
     im=im.convert('RGB')
