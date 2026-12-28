@@ -1,0 +1,110 @@
+{
+ "fisk-cover": {
+  "file": "fisk-cover.jpg",
+  "w": 2300,
+  "h": 2760,
+  "title": "Ancient Courses, Mississippi River Meander Belt (plate 22), 1944",
+  "credit": "Harold N. Fisk, US Army Corps of Engineers. Scan: Newberry Library, Chicago",
+  "licence": "Public domain",
+  "source": "https://archive.org/details/xMM05-49"
+ },
+ "fisk-spread": {
+  "file": "fisk-spread.jpg",
+  "w": 3900,
+  "h": 2340,
+  "title": "Ancient Courses, Mississippi River Meander Belt (plate 22), 1944",
+  "credit": "Harold N. Fisk, US Army Corps of Engineers. Scan: Newberry Library, Chicago",
+  "licence": "Public domain",
+  "source": "https://archive.org/details/xMM05-49"
+ },
+ "startrails": {
+  "file": "startrails.jpg",
+  "title": "Star trails from the International Space Station, July 2025",
+  "credit": "NASA Johnson Space Center",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/iss073e0427643",
+  "w": 3900,
+  "h": 2340
+ },
+ "metzger-night": {
+  "file": "metzger-night.jpg",
+  "title": "Astronomical table clock, Jeremias Metzger, Augsburg, 1568",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/209211",
+  "w": 911,
+  "h": 1363
+ },
+ "tableclock": {
+  "file": "tableclock.jpg",
+  "title": "Astronomical table clock, south German, second quarter of the 17th century",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/193624",
+  "w": 799,
+  "h": 1520
+ },
+ "mirror": {
+  "file": "mirror.jpg",
+  "title": "Mirror clock, Master CR, c. 1565-70",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/193609",
+  "w": 755,
+  "h": 1950
+ },
+ "fromanteel": {
+  "file": "fromanteel.jpg",
+  "title": "Hooded wall clock with calendar, Ahasuerus Fromanteel, London, c. 1660-65",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/205602",
+  "w": 903,
+  "h": 2034
+ },
+ "tompion": {
+  "file": "tompion.jpg",
+  "title": "Pair-case watch, Thomas Tompion, London, 1682-83",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/194081",
+  "w": 1105,
+  "h": 1130
+ },
+ "compensated": {
+  "file": "compensated.jpg",
+  "title": "Two compensated pendulums, coloured engraving",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/pnmxgvsg",
+  "w": 1300,
+  "h": 1745
+ },
+ "strasbourg": {
+  "file": "strasbourg.jpg",
+  "title": "The astronomical clock in Strasbourg Cathedral, lithograph",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/xbktemwp",
+  "w": 1300,
+  "h": 2044
+ },
+ "verge": {
+  "file": "verge.jpg",
+  "title": "A verge-and-foliot movement, c. 1300 (3D illustration)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 600,
+  "h": 840
+ },
+ "flip": {
+  "file": "flip.jpg",
+  "title": "Six o'clock (3D illustration)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 3300,
+  "h": 1980
+ }
+}

@@ -1,0 +1,114 @@
+/* THE UNSTOPPABLE RIVER — design system
+   Page 250 × 300 mm. 12 columns. Display + labels: Archivo (its width axis is the book's idea:
+   letters stretch and compress as time does). Text: Source Serif 4. */
+
+@page { size: 250mm 300mm; margin: 0 }
+* { box-sizing: border-box; margin: 0; padding: 0 }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact }
+
+:root {
+  --ink: #15171d; --ink2: #4a4f5c; --ink3: #7d8290; --rule: #c9ccd4; --wash: #f3f4f7; --paper: #fff;
+  --night: #0c0f1c; --gold: #d8ab45; --gold-d: #7d5a10;
+  --c: #d9930d; --cd: #7a4e00; --ct: #fcf1da;
+}
+.p0 { --c: #15171d; --cd: #15171d; --ct: #f0f1f4 }
+.p1 { --c: #e39b12; --cd: #7f5200; --ct: #fdf2dc }
+.p2 { --c: #e2452f; --cd: #96210f; --ct: #fde9e5 }
+.p3 { --c: #3f8250; --cd: #1f5230; --ct: #e6f2e8 }
+.p4 { --c: #1f4fe0; --cd: #12349c; --ct: #e6ecfd }
+.p5 { --c: #c01f74; --cd: #85104c; --ct: #fbe6f0 }
+.p6 { --c: #6b3fd1; --cd: #44249a; --ct: #eee8fb }
+.p7 { --c: #0b7c86; --cd: #07545c; --ct: #e1f2f3 }
+
+body { font: 400 11pt/15.4pt BookSerif, "DejaVu Serif", serif; color: var(--ink); background: #fff }
+
+/* ---------- page ---------- */
+.page { position: relative; width: 250mm; height: 300mm; overflow: hidden; break-after: page; background: var(--paper);
+  --in: 19mm; --out: 15mm }
+.page.L { padding: 15mm var(--in) 25mm var(--out) }
+.page.R { padding: 15mm var(--out) 25mm var(--in) }
+.page.dark { background: var(--night); color: #fff; --ink: #fff; --ink2: #c3c8d6; --ink3: #8f96a8; --rule: #343a4e; --wash: #171b2d }
+.page.tint { background: var(--ct) }
+.page.full { padding: 0 !important }
+.body { position: relative; height: 100%; display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 5mm; align-content: start }
+.abs { position: absolute }
+.bleed { position: absolute; inset: 0 }
+.bleed img, .bleed svg { width: 100%; height: 100%; object-fit: cover; display: block }
+
+/* ---------- cosmic folio ---------- */
+.folio { position: absolute; left: 0; right: 0; bottom: 0; height: 17mm; font: 500 7.1pt/9pt Archivo; color: var(--ink2); z-index: 5 }
+.folio svg { position: absolute; left: 0; bottom: 0; width: 250mm; height: 17mm; overflow: visible }
+.folio .n { position: absolute; bottom: 4.6mm; font: 800 11pt/11pt Archivo; color: var(--ink) }
+.page.L .folio .n { left: 15mm } .page.R .folio .n { right: 15mm }
+.folio .t { position: absolute; bottom: 4.7mm; white-space: nowrap } .page.L .folio .t { left: 27mm } .page.R .folio .t { right: 27mm }
+.folio .t b { font-weight: 700; color: var(--ink) }
+.folio .ev { position: absolute; bottom: 4.7mm; color: var(--cd); font-weight: 600; white-space: nowrap }
+.dark .folio .ev, .onphoto .folio .ev { color: #fff }
+.onphoto .folio { color: #fff; --ink: #fff }
+.tab { position: absolute; top: 0; width: 5mm; height: 30mm; background: var(--c); z-index: 4 }
+.page.L .tab { left: 0 } .page.R .tab { right: 0 }
+.tab span { position: absolute; top: 34mm; font: 600 6.8pt/7pt Archivo; color: var(--ink3); writing-mode: vertical-rl; white-space: nowrap }
+.page.L .tab span { left: 3.2mm; transform: rotate(180deg) } .page.R .tab span { right: 3.2mm }
+
+/* ---------- type ---------- */
+h1, h2, h3, h4, .sans { font-family: Archivo }
+h2 { font: 800 25pt/25.5pt Archivo; font-stretch: 86%; letter-spacing: -.012em }
+h2.s { font-size: 19pt; line-height: 20.5pt }
+h3 { font: 700 12.2pt/14.6pt Archivo; color: var(--cd) }
+.dark h3 { color: var(--c) }
+.ch-title { font: 800 58pt/52pt Archivo; letter-spacing: -.022em }
+.stretch span { display: inline-block }
+.lead { font: 300 16.4pt/22pt BookDisplay, BookSerif, serif; letter-spacing: -.004em }
+.lead.s { font-size: 13.6pt; line-height: 18.4pt }
+p + p { text-indent: 4.2mm } p.cap { text-indent: 0 !important }
+p.ni, .ni p, h2 + p, h3 + p, .noind p + p { text-indent: 0 }
+.cols2 { columns: 2; column-gap: 5mm } .cols3 { columns: 3; column-gap: 5mm }
+.cols2, .cols3 { hyphens: auto; orphans: 2; widows: 2 }
+.cols2 h3, .cols3 h3 { break-after: avoid; margin-top: 3.4mm } .cols2 h3:first-child, .cols3 h3:first-child { margin-top: 0 }
+em, i { font-style: italic } b, strong { font-weight: 600 }
+.cap { font: 400 8.5pt/11.3pt Archivo; color: var(--ink2) } .cap b { color: var(--ink); font-weight: 700 }
+.cap p { text-indent: 0; margin-bottom: 1.4mm }
+.dark .cap { color: #c3c8d6 } .dark .cap b { color: #fff }
+.onp { color: #fff } .onp b { color: #fff }
+.eq { font: 400 17pt/24pt BookSerif, serif; font-style: italic; text-align: center }
+.eq .up { font-style: normal }
+.frac { display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; line-height: 1.15 }
+.frac > :first-child { border-bottom: .35mm solid currentColor; padding: 0 1mm .6mm } .frac > :last-child { padding: .6mm 1mm 0 }
+sup, sub { font-size: .66em; line-height: 0 }
+.big { font: 800 44pt/40pt Archivo; letter-spacing: -.03em; color: var(--c) }
+.big small { font: 700 13pt/14pt Archivo; letter-spacing: 0 }
+
+/* ---------- modules ---------- */
+.fig { position: relative } .fig > img { width: 100%; display: block }
+.fig svg { display: block; width: 100%; height: auto }
+.fig .cap { margin-top: 2mm }
+.cover { object-fit: cover; width: 100%; height: 100%; display: block }
+.box { background: var(--ct); padding: 5mm 5.4mm 5.4mm }
+.dark .box { background: #171b2d }
+.box h3 { margin-bottom: 1.6mm } .box .cap { color: var(--ink) }
+.box p { font: 400 9.4pt/13.1pt Archivo } .box p + p { text-indent: 0; margin-top: 1.8mm }
+.tag { font: 700 7.6pt/9pt Archivo; color: #fff; background: var(--c); display: inline-block; padding: 1mm 2.2mm 1.1mm; margin-bottom: 2.6mm }
+.tag.k { background: var(--ink); color: var(--paper) } .tag.o { background: none; color: var(--cd); box-shadow: inset 0 0 0 .35mm var(--c) }
+.quote { font: 300 21pt/26.5pt BookDisplay, BookSerif, serif; letter-spacing: -.01em } .quote + .by { font: 500 8.1pt/11pt Archivo; color: var(--ink2); margin-top: 3mm }
+.bar { height: 1.2mm; background: var(--c) }
+
+/* The eternal view: the recurring Urantia Book voice. A dot and an open line: a beginning, no end. */
+.eternal { background: #101a33; color: #f3e7c8; padding: 6mm 6.4mm 6.6mm; position: relative }
+.eternal .ray { display: block; width: 100%; height: 5mm; margin-bottom: 3.4mm }
+.eternal .q { font: 300 14.2pt/19.4pt BookDisplay, BookSerif, serif } .eternal .q.l { font-size: 21pt; line-height: 27pt }
+.eternal .ref { font: 500 7.8pt/10.6pt Archivo; color: #cbb173; margin-top: 3mm }
+.eternal p.n { font: 400 8.7pt/12.2pt Archivo; color: #d9dff0; margin-top: 3.4mm; text-indent: 0 }
+.eternal .hd { font: 700 7.9pt/10pt Archivo; color: var(--gold) }
+
+table { border-collapse: collapse; width: 100%; font: 400 8.3pt/11pt Archivo }
+td, th { text-align: left; padding: 1.35mm 2mm 1.35mm 0; border-bottom: .2mm solid var(--rule); vertical-align: top } th { font-weight: 700; color: var(--cd) }
+td.r, th.r { text-align: right } .tn { font-variant-numeric: tabular-nums }
+
+svg text { font-family: Archivo; }
+.scale { position: relative; width: 100% }
+
+svg.dot { width: 3.4mm; height: 3.4mm; display: inline-block; vertical-align: -.55mm; margin-right: 1.4mm }
+.key { display: grid; grid-template-columns: 6mm 1fr; gap: 1.6mm 2mm; font: 400 9pt/12.2pt Archivo } .key b.k { font: 800 7.6pt/5mm Archivo; width: 5mm; height: 5mm; border-radius: 50%; background: var(--ink); color: var(--paper); text-align: center }
+.key p { text-indent: 0 !important }
+.pause { font: 300 25pt/31pt BookDisplay, BookSerif, serif; letter-spacing: -.012em }
+.steps { display: grid; gap: 5mm }
