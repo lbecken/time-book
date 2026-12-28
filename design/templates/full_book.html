@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ book.title }} — {{ book.subtitle }}</title>
+  <link rel="stylesheet" href="{{ css_href }}" />
+</head>
+<body>
+
+  <!-- Floating Web Navigation Bar (Hidden in PDF Print) -->
+  <header class="web-toolbar">
+    <div class="web-toolbar-brand">{{ book.title }}</div>
+    <nav class="web-toolbar-nav">
+      <a href="#cover">Cover</a>
+      <a href="#contents">Contents</a>
+      <a href="#prologue">Prologue</a>
+      <a href="#part-1">I · Clocks</a>
+      <a href="#part-2">II · Scale</a>
+      <a href="#part-3">III · Mind</a>
+      <a href="#part-4">IV · 4D</a>
+      <a href="#part-5">V · Arrow</a>
+      <a href="#part-6">VI · Travel</a>
+      <a href="#part-7">VII · Infinity</a>
+      <a href="#atlas-ref">Atlas</a>
+      <a href="#glossary">Glossary</a>
+      <a href="#index">Index</a>
+    </nav>
+  </header>
+
+  {% macro vernier(exp_pos, label, dark=false) %}
+  <!-- Outer-Margin Astronomical Vernier Scale (10^-44 s to 10^100 yr) -->
+  <div class="vernier-rail" aria-hidden="true">
+    <svg viewBox="0 0 42 900" preserveAspectRatio="none">
+      <line x1="25" y1="12" x2="25" y2="888" stroke="{% if dark %}rgba(212,175,106,0.34){% else %}#CFC9BC{% endif %}" stroke-width="0.8"/>
+      {% for i in range(0, 39) %}
+      {% set y = 16 + i * 22.8 %}
+      {% if i % 6 == 0 %}
+      <line x1="19" y1="{{ '%.1f'|format(y) }}" x2="31" y2="{{ '%.1f'|format(y) }}" stroke="{% if dark %}rgba(212,175,106,0.58){% else %}#9E988B{% endif %}" stroke-width="0.9"/>
+      {% else %}
+      <line x1="22" y1="{{ '%.1f'|format(y) }}" x2="28" y2="{{ '%.1f'|format(y) }}" stroke="{% if dark %}rgba(212,175,106,0.30){% else %}#D8D2C5{% endif %}" stroke-width="0.6"/>
+      {% endif %}
+      {% endfor %}
+      {% set py = 16 + exp_pos * 868 %}
+      <polygon points="25,{{ '%.1f'|format(py - 6) }} 31,{{ '%.1f'|format(py) }} 25,{{ '%.1f'|format(py + 6) }} 19,{{ '%.1f'|format(py) }}" fill="{% if dark %}#D4AF6A{% else %}#9E6F21{% endif %}"/>
+      <text x="11" y="{{ '%.1f'|format(py) }}" text-anchor="middle" font-family="'BookMono', monospace" font-size="7.4" letter-spacing="0.4" fill="{% if dark %}#D4AF6A{% else %}#9E6F21{% endif %}" transform="rotate(-90 11 {{ '%.1f'|format(py) }})">{{ label }}</text>
+    </svg>
+  </div>
+  {% endmacro %}
+
+  {% macro folio_footer(page_num, side, center_text, dark=false, link_href="#contents", link_label="Contents ↑") %}
+  <footer class="folio-footer{% if dark %} folio-footer-dark{% endif %}">
+    {% if side == 'verso' %}
+      <span class="folio-num">{{ '%02d'|format(page_num) }}</span>
+      <span class="folio-scale">{{ center_text }}</span>
+      <a class="folio-link" href="{{ link_href }}">{{ link_label }}</a>
+    {% else %}
+      <a class="folio-link" href="{{ link_href }}">{{ link_label }}</a>
+      <span class="folio-scale">{{ center_text }}</span>
+      <span class="folio-num">{{ '%02d'|format(page_num) }}</span>
+    {% endif %}
+  </footer>
+  {% endmacro %}
+
+  <main class="book-container">
+    {% for p in pages %}
+    {% set side = p.side %}
+    {% set pnum = p.page_num %}
+    {% set theme = p.theme or '' %}
+
+    {# ===================== 1. COVER ===================== #}
+    {% if p.type == 'cover' %}
+    <section class="page page-dark {{ side }}" id="{{ p.id }}">
+      <img class="cover-bg" src="{{ plates[p.plate] }}" alt="{{ p.plate_alt }}" />
+      <div class="cover-scrim"></div>
+      <div class="cover-inner">
+        <div>
+          <div class="cover-kicker">{{ p.kicker }}</div>
+          <h1 class="cover-title">{{ p.title | safe }}</h1>
+          <div class="cover-rule"></div>
+          <div class="cover-subtitle">{{ p.subtitle }}</div>
+        </div>
+        <div class="cover-bottom">
+          <div>
+            <span>{{ p.edition_line }}</span><br/>
+            <span style="opacity:0.7; font-size:7pt;">{{ p.spec_line }}</span>
+          </div>
+          <div class="cover-bottom-right">
+            <a href="#contents">Enter Contents &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {# ===================== 2. EPIGRAPH & VERNIER KEY ===================== #}
+    {% elif p.type == 'epigraph_key' %}
+    <section class="page {{ side }}" id="{{ p.id }}">
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">{{ book.title | upper }}</span>
+          <span>{{ p.running_right }}</span>
+        </div>
+        <div class="epigraph-stage">
+          <p class="epigraph-quote">{{ p.quote }}</p>
+          <div class="epigraph-cite">{{ p.cite }}</div>
+        </div>
+        <div class="ornament-rule">
+          <span class="line"></span><span class="ornament-diamond"></span><span class="line"></span>
+        </div>
+        <div class="guide-grid">
+          {% for col in p.guide_cols %}
+          <div>
+            <div class="guide-head">{{ col.head }}</div>
+            <p class="guide-text">{{ col.body | safe }}</p>
+          </div>
+          {% endfor %}
+        </div>
+        {{ folio_footer(pnum, side, 'PROLOGUE & READING KEY', false, '#contents', 'Contents →') }}
+      </div>
+    </section>
+
+    {# ===================== 3. FULL ARCHITECTURAL TABLE OF CONTENTS ===================== #}
+    {% elif p.type == 'contents' %}
+    <section class="page {{ side }} toc-full" id="{{ p.id }}">
+      <div class="page-body">
+        <div class="running-top">
+          <span>{{ book.subtitle | upper }}</span>
+          <span class="rt-part">SEVEN PARTS • TWENTY-THREE CHAPTERS • {{ total_pages }} PAGES</span>
+        </div>
+        <h1 class="contents-title" style="font-size:40pt; margin-bottom:2mm;">Contents</h1>
+        <div class="contents-deck" style="margin-bottom:5.5mm;">Every part, chapter, interlude, and reference section is directly linked throughout this edition.</div>
+
+        <div class="toc-columns">
+          <div>
+            <div class="toc-part-block">
+              <div class="toc-part-rule" style="background:var(--ink); height:1.2pt;"></div>
+              <a class="toc-ch-row" style="border-top:none; font-weight:600; color:var(--ink);" href="#prologue"><span><span class="toc-ch-num">PRO</span>Prologue: On Standing Inside a River &amp; Five Faces of Time</span><span class="toc-ch-pg">{{ '%02d'|format(page_map['prologue']) }}</span></a>
+            </div>
+            {% for part in toc_left %}
+            <div class="toc-part-block">
+              <div class="toc-part-rule" style="background:{{ part.color }};"></div>
+              <div class="toc-part-header">
+                <span class="toc-roman">{{ part.roman }}</span>
+                <a class="toc-part-name" href="#{{ part.id }}" style="color:{{ part.color }};">{{ part.title }}</a>
+                <span class="toc-ch-pg" style="margin-left:auto; color:{{ part.color }};">{{ '%02d'|format(page_map[part.id]) }}</span>
+              </div>
+              <div class="toc-part-q">{{ part.subtitle }}</div>
+              {% for ch in part.chapters %}
+              <a class="toc-ch-row" href="#{{ ch.id }}"><span><span class="toc-ch-num">{{ ch.num }}</span>{{ ch.title }}</span><span class="toc-ch-pg">{{ '%02d'|format(page_map[ch.id]) }}</span></a>
+              {% endfor %}
+              <a class="toc-reflect-row" href="#{{ part.reflect_id }}"><span>Pause &amp; Reflect {{ part.roman }}: {{ part.reflect_short }}</span><span class="toc-ch-pg">{{ '%02d'|format(page_map[part.reflect_id]) }}</span></a>
+            </div>
+            {% endfor %}
+          </div>
+
+          <div>
+            {% for part in toc_right %}
+            <div class="toc-part-block">
+              <div class="toc-part-rule" style="background:{{ part.color }};"></div>
+              <div class="toc-part-header">
+                <span class="toc-roman">{{ part.roman }}</span>
+                <a class="toc-part-name" href="#{{ part.id }}" style="color:{{ part.color }};">{{ part.title }}</a>
+                <span class="toc-ch-pg" style="margin-left:auto; color:{{ part.color }};">{{ '%02d'|format(page_map[part.id]) }}</span>
+              </div>
+              <div class="toc-part-q">{{ part.subtitle }}</div>
+              {% for ch in part.chapters %}
+              <a class="toc-ch-row" href="#{{ ch.id }}"><span><span class="toc-ch-num">{{ ch.num }}</span>{{ ch.title }}</span><span class="toc-ch-pg">{{ '%02d'|format(page_map[ch.id]) }}</span></a>
+              {% endfor %}
+              <a class="toc-reflect-row" href="#{{ part.reflect_id }}"><span>Pause &amp; Reflect {{ part.roman }}: {{ part.reflect_short }}</span><span class="toc-ch-pg">{{ '%02d'|format(page_map[part.reflect_id]) }}</span></a>
+            </div>
+            {% endfor %}
+
+            <div class="toc-part-block" style="margin-bottom:0;">
+              <div class="toc-part-rule" style="background:var(--ink); height:1.2pt;"></div>
+              <div class="toc-part-header"><span class="toc-roman">REF</span><span class="toc-part-name">Reference Atlas &amp; Apparatus</span></div>
+              <a class="toc-ch-row" href="#atlas-ref"><span><span class="toc-ch-num">A</span>Master Scale, Horology &amp; Equations Atlas</span><span class="toc-ch-pg">{{ '%02d'|format(page_map['atlas-ref']) }}</span></a>
+              <a class="toc-ch-row" href="#glossary"><span><span class="toc-ch-num">B</span>Illustrated Glossary of Temporal Terms</span><span class="toc-ch-pg">{{ '%02d'|format(page_map['glossary']) }}</span></a>
+              <a class="toc-ch-row" href="#bibliography"><span><span class="toc-ch-num">C</span>Primary Bibliography &amp; Further Reading</span><span class="toc-ch-pg">{{ '%02d'|format(page_map['bibliography']) }}</span></a>
+              <a class="toc-ch-row" href="#index"><span><span class="toc-ch-num">D</span>Hyperlinked Index &amp; Production Colophon</span><span class="toc-ch-pg">{{ '%02d'|format(page_map['index']) }}</span></a>
+            </div>
+          </div>
+        </div>
+        {{ folio_footer(pnum, side, 'TABLE OF CONTENTS', false, '#cover', '← Cover') }}
+      </div>
+    </section>
+
+    {# ===================== 4. FULL-BLEED PART PLATE (VERSO) ===================== #}
+    {% elif p.type == 'part_plate' %}
+    <section class="page page-dark {{ side }} {{ theme }}" id="{{ p.id }}">
+      <img class="plate-bleed-img" src="{{ plates[p.plate] }}" alt="{{ p.plate_alt }}" />
+      <div class="plate-bleed-scrim"></div>
+      <div class="plate-bleed-ui">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+          <div class="giant-roman">{{ p.roman }}</div>
+          <a class="folio-link" href="#contents" style="color:#E8D5A7; padding-top:4mm;">Contents &uarr;</a>
+        </div>
+        <div>
+          <p class="plate-quiet-caption">{{ p.caption | safe }}</p>
+          <footer class="folio-footer folio-footer-dark" style="margin-top:4mm;">
+            <span class="folio-num">{{ '%02d'|format(pnum) }}</span>
+            <span class="folio-scale">{{ p.scale_footer }}</span>
+            <span>PART {{ p.roman }} OPENER</span>
+          </footer>
+        </div>
+      </div>
+    </section>
+
+    {# ===================== 5. MONUMENTAL PART OPENER (RECTO) ===================== #}
+    {% elif p.type == 'part_intro' %}
+    <section class="page {{ side }} {{ theme }}" id="{{ p.id }}">
+      {% if p.vernier %}{{ vernier(p.vernier.pos, p.vernier.label) }}{% endif %}
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">PART {{ p.roman }}</span>
+          <span>{{ book.title | upper }}</span>
+        </div>
+        <div class="part-recto-kicker">Part {{ p.roman }}</div>
+        <h1 class="part-recto-title">{{ p.title | safe }}</h1>
+        <div class="part-recto-sub">{{ p.subtitle }}</div>
+        <blockquote class="part-recto-epigraph">
+          {{ p.epigraph_quote }}
+          <cite>{{ p.epigraph_cite }}</cite>
+        </blockquote>
+        <div class="part-recto-intro">
+          {% for para in p.intro_paragraphs %}
+          <p>{{ para | safe }}</p>
+          {% endfor %}
+        </div>
+        <div class="part-dir">
+          <div class="part-dir-head">Inside Part {{ p.roman }}</div>
+          {% for row in p.directory %}
+          <a class="part-dir-row featured" href="#{{ row.target }}">
+            <span><span class="pdr-num">{{ row.num }}</span>{{ row.label }}</span>
+            <span class="pdr-arrow">p. {{ '%02d'|format(page_map[row.target]) }} &rarr;</span>
+          </a>
+          {% endfor %}
+        </div>
+        {% if p.svg %}
+        <div style="margin-top:auto; margin-bottom:4mm;">
+          <div style="font-family:'BookSans',sans-serif; font-size:7.3pt; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--muted); margin-bottom:2mm;">{{ p.svg_title }}</div>
+          <div class="tufte-svg-wrap">{{ svgs[p.svg] | safe }}</div>
+        </div>
+        {% endif %}
+        {{ folio_footer(pnum, side, 'PART ' ~ p.roman ~ ' • ' ~ p.footer_label) }}
+      </div>
+    </section>
+
+    {# ===================== 6. FULL-BLEED SPLIT PLATE + DARK 4-COL KEY (SICCAR POINT STYLE) ===================== #}
+    {% elif p.type == 'plate_split_dark' %}
+    <section class="page page-dark {{ side }} {{ theme }}" id="{{ p.id }}">
+      <div class="siccar-bleed-wrap">
+        <img src="{{ plates[p.plate] }}" alt="{{ p.plate_alt }}" {% if p.object_pos %}style="object-position:{{ p.object_pos }};"{% endif %} />
+      </div>
+      <div class="siccar-bottom-band">
+        <div>
+          <div class="strata-kicker">{{ p.kicker }}</div>
+          <div class="strata-grid">
+            {% for col in p.strata %}
+            <div class="strata-col">
+              <span class="strata-num">{{ col.num }}</span>
+              <span class="strata-title">{{ col.title }}</span>
+              <span class="strata-desc">{{ col.desc | safe }}</span>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+        {{ folio_footer(pnum, side, p.scale_footer, true) }}
+      </div>
+    </section>
+
+    {# ===================== 7. MONUMENTAL CHAPTER HERO ===================== #}
+    {% elif p.type == 'chapter_hero' %}
+    <section class="page {{ side }} {{ theme }}" id="{{ p.id }}">
+      {% if p.vernier %}{{ vernier(p.vernier.pos, p.vernier.label) }}{% endif %}
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">{{ p.running_left }}</span>
+          <span>{{ p.running_right }}</span>
+        </div>
+        <div class="ch-num-display">{{ p.ch_num }}</div>
+        <h1 class="ch-title-monumental">{{ p.title | safe }}</h1>
+        <p class="ch-standfirst">{{ p.deck }}</p>
+
+        <div class="book-cols-2">
+          <div class="book-prose">
+            {% for para in p.left_paragraphs %}
+            <p{% if loop.first %} class="classic-dropcap"{% endif %}>{{ para | safe }}</p>
+            {% endfor %}
+          </div>
+          <div>
+            {% if p.pullquote %}
+            <div class="open-pullquote" style="margin-top:0;">
+              <p>{{ p.pullquote.text }}</p>
+              <cite>{{ p.pullquote.cite }}</cite>
+            </div>
+            {% endif %}
+            <div class="book-prose">
+              {% for para in p.right_paragraphs %}
+              <p>{{ para | safe }}</p>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+
+        {% if p.metrics %}
+        <div class="metrics-strip">
+          {% for tile in p.metrics %}
+          <div class="metric-item{% if tile.gold %} m-brass{% endif %}">
+            <div class="metric-num">{{ tile.value }}</div>
+            <div class="metric-lbl">{{ tile.label }}</div>
+          </div>
+          {% endfor %}
+        </div>
+        {% endif %}
+
+        {{ folio_footer(pnum, side, p.footer_label) }}
+      </div>
+    </section>
+
+    {# ===================== 8. FLOATING MUSEUM SPECIMEN ON OBSIDIAN ===================== #}
+    {% elif p.type == 'specimen_dark' %}
+    <section class="page page-zircon {{ side }} {{ theme }}" id="{{ p.id }}">
+      {% if p.vernier %}{{ vernier(p.vernier.pos, p.vernier.label, dark=true) }}{% endif %}
+      <div class="page-body">
+        <div class="running-top" style="color:#8F8B82;">
+          <span style="color:var(--brass-light); font-weight:600;">{{ p.running_left }}</span>
+          <span>{{ p.running_right }}</span>
+        </div>
+        <div>
+          <div class="specimen-kicker">{{ p.kicker }}</div>
+          <h2 class="specimen-title">{{ p.title }}</h2>
+          <p class="specimen-sub">{{ p.subtitle }}</p>
+        </div>
+        <div class="specimen-stage">
+          <img class="specimen-photo{% if p.mask_wide %} mask-wide{% endif %}" src="{{ plates[p.plate] }}" alt="{{ p.plate_alt }}" />
+          {% if p.svg %}
+          <div class="zircon-overlay">{{ svgs[p.svg] | safe }}</div>
+          {% endif %}
+        </div>
+        <div class="specimen-footnote">
+          <div>{{ p.footnote_left | safe }}</div>
+          <div>{{ p.footnote_right | safe }}</div>
+        </div>
+        {{ folio_footer(pnum, side, p.footer_label, true) }}
+      </div>
+    </section>
+
+    {# ===================== 9. PANORAMA HERO + NARRATIVE PAGE ===================== #}
+    {% elif p.type == 'panorama_narrative' %}
+    <section class="page {{ side }} {{ theme }} has-panorama" id="{{ p.id }}">
+      {% if p.vernier %}{{ vernier(p.vernier.pos, p.vernier.label) }}{% endif %}
+      <div class="panorama-bleed-hero"{% if p.hero_height %} style="height:{{ p.hero_height }};"{% endif %}>
+        <img src="{{ plates[p.plate] }}" alt="{{ p.plate_alt }}" {% if p.object_pos %}style="object-position:{{ p.object_pos }};"{% endif %} />
+      </div>
+      {% if p.plate_caption %}
+      <div class="panorama-caption-bar">{{ p.plate_caption | safe }}</div>
+      {% endif %}
+      <div class="panorama-body">
+        {% if p.kicker %}<div class="sec-kicker">{{ p.kicker }}</div>{% endif %}
+        <h2 class="sec-title-editorial">{{ p.title }}</h2>
+        {% if p.lead %}<p class="sec-lead">{{ p.lead }}</p>{% endif %}
+
+        <div class="book-cols-2">
+          <div class="book-prose">
+            {% for item in p.left_blocks %}
+              {% if item.subhead %}<div class="prose-subhead">{{ item.subhead }}</div>{% endif %}
+              <p{% if item.dropcap %} class="classic-dropcap"{% endif %}>{{ item.text | safe }}</p>
+            {% endfor %}
+          </div>
+          <div class="book-prose">
+            {% for item in p.right_blocks %}
+              {% if item.subhead %}<div class="prose-subhead">{{ item.subhead }}</div>{% endif %}
+              <p>{{ item.text | safe }}</p>
+            {% endfor %}
+          </div>
+        </div>
+
+        {% if p.linen_band %}
+        <aside class="linen-band" style="margin-top:4mm; margin-bottom:2mm;">
+          <div class="linen-kicker">{{ p.linen_band.kicker }}</div>
+          {% if p.linen_band.math_lines %}
+          <div class="linen-grid">
+            <div class="linen-prose">
+              <p>{{ p.linen_band.prose | safe }}</p>
+              {% if p.linen_band.cite %}<div class="linen-cite">{{ p.linen_band.cite }}</div>{% endif %}
+            </div>
+            <div class="math-strip">
+              {% for ml in p.linen_band.math_lines %}
+              <div>{{ ml | safe }}</div>
+              {% endfor %}
+            </div>
+          </div>
+          {% else %}
+          <div class="linen-prose">
+            <p>{{ p.linen_band.prose | safe }}</p>
+            {% if p.linen_band.cite %}<div class="linen-cite">{{ p.linen_band.cite }}</div>{% endif %}
+          </div>
+          {% endif %}
+        </aside>
+        {% endif %}
+
+        {% if p.metrics %}
+        <div class="metrics-strip" style="margin-top:4.5mm;">
+          {% for tile in p.metrics %}
+          <div class="metric-item{% if tile.gold %} m-brass{% endif %}">
+            <div class="metric-num">{{ tile.value }}</div>
+            <div class="metric-lbl">{{ tile.label }}</div>
+          </div>
+          {% endfor %}
+        </div>
+        {% endif %}
+
+        {{ folio_footer(pnum, side, p.footer_label) }}
+      </div>
+    </section>
+
+    {# ===================== 10. EDITORIAL NARRATIVE + OPTIONAL LINEN BAND + SVG / TABLE / XREFS ===================== #}
+    {% elif p.type == 'editorial_spread' %}
+    <section class="page {{ side }} {{ theme }}" id="{{ p.id }}">
+      {% if p.vernier %}{{ vernier(p.vernier.pos, p.vernier.label) }}{% endif %}
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">{{ p.running_left }}</span>
+          <span>{{ p.running_right }}</span>
+        </div>
+
+        {% if p.kicker %}<div class="sec-kicker">{{ p.kicker }}</div>{% endif %}
+        {% if p.title %}<h2 class="sec-title-editorial">{{ p.title }}</h2>{% endif %}
+        {% if p.lead %}<p class="sec-lead">{{ p.lead }}</p>{% endif %}
+
+        {% if p.svg_top %}
+        <div class="tufte-svg-wrap" style="margin-bottom:4mm;">
+          {{ svgs[p.svg_top] | safe }}
+        </div>
+        {% endif %}
+
+        {% if p.cols %}
+        <div class="book-cols-2" style="margin-bottom:3.5mm;">
+          <div class="book-prose">
+            {% for item in p.cols.left %}
+              {% if item.subhead %}<div class="prose-subhead">{{ item.subhead }}</div>{% endif %}
+              {% if item.pullquote %}
+              <div class="open-pullquote" style="margin:2mm 0 3.5mm;">
+                <p>{{ item.pullquote.text }}</p>
+                <cite>{{ item.pullquote.cite }}</cite>
+              </div>
+              {% endif %}
+              {% if item.text %}<p{% if item.dropcap %} class="classic-dropcap"{% endif %}>{{ item.text | safe }}</p>{% endif %}
+            {% endfor %}
+          </div>
+
+          <div>
+            {% if p.cols.right_table %}
+            <div class="clock24-head" style="color:var(--accent); border-bottom-color:var(--accent);">{{ p.cols.right_table.title }}</div>
+            <table class="press-table">
+              <thead>
+                <tr>{% for h in p.cols.right_table.headers %}<th>{{ h }}</th>{% endfor %}</tr>
+              </thead>
+              <tbody>
+                {% for row in p.cols.right_table.rows %}
+                <tr>
+                  {% for cell in row %}
+                  <td{% if loop.first %} class="pt-mono"{% endif %}>{{ cell | safe }}</td>
+                  {% endfor %}
+                </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+            {% endif %}
+
+            {% if p.cols.right %}
+            <div class="book-prose"{% if p.cols.right_table %} style="margin-top:3.5mm;"{% endif %}>
+              {% for item in p.cols.right %}
+                {% if item.subhead %}<div class="prose-subhead">{{ item.subhead }}</div>{% endif %}
+                {% if item.pullquote %}
+                <div class="open-pullquote" style="margin:2mm 0 3.5mm;">
+                  <p>{{ item.pullquote.text }}</p>
+                  <cite>{{ item.pullquote.cite }}</cite>
+                </div>
+                {% endif %}
+                {% if item.text %}<p>{{ item.text | safe }}</p>{% endif %}
+              {% endfor %}
+            </div>
+            {% endif %}
+          </div>
+        </div>
+        {% endif %}
+
+        {% if p.linen_band %}
+        <aside class="linen-band" style="margin:2.5mm 0 3.5mm; padding:3.5mm 5mm;{% if p.linen_band.brass %} border-left-color:var(--brass);{% endif %}">
+          <div class="linen-kicker"{% if p.linen_band.brass %} style="color:var(--brass);"{% endif %}>{{ p.linen_band.kicker }}</div>
+          {% if p.linen_band.stats %}
+          <div class="fact-strip-5" style="font-family:'BookSans',sans-serif;">
+            {% for st in p.linen_band.stats %}
+            <div>
+              <div style="font-family:'BookMono',monospace; font-size:10.5pt; font-weight:600; color:{{ st.color or 'var(--ink)' }};">{{ st.val | safe }}</div>
+              <div style="font-size:7.2pt; color:var(--muted);">{{ st.lbl | safe }}</div>
+            </div>
+            {% endfor %}
+          </div>
+          {% elif p.linen_band.math_lines %}
+          <div class="linen-grid">
+            <div class="linen-prose">
+              <p>{{ p.linen_band.prose | safe }}</p>
+              {% if p.linen_band.cite %}<div class="linen-cite">{{ p.linen_band.cite }}</div>{% endif %}
+            </div>
+            <div class="math-strip">
+              {% for ml in p.linen_band.math_lines %}
+              <div>{{ ml | safe }}</div>
+              {% endfor %}
+            </div>
+          </div>
+          {% else %}
+          <div class="linen-prose">
+            <p>{{ p.linen_band.prose | safe }}</p>
+            {% if p.linen_band.cite %}<div class="linen-cite">{{ p.linen_band.cite }}</div>{% endif %}
+          </div>
+          {% endif %}
+        </aside>
+        {% endif %}
+
+        {% if p.svg_bottom %}
+        <div class="tufte-svg-wrap" style="margin-top:2mm;">
+          {{ svgs[p.svg_bottom] | safe }}
+        </div>
+        {% endif %}
+
+        {% if p.full_table %}
+        <div style="margin-top:2.5mm;">
+          <div class="clock24-head" style="color:var(--accent); border-bottom-color:var(--accent);">{{ p.full_table.title }}</div>
+          <table class="press-table">
+            <thead>
+              <tr>{% for h in p.full_table.headers %}<th>{{ h }}</th>{% endfor %}</tr>
+            </thead>
+            <tbody>
+              {% for row in p.full_table.rows %}
+              <tr>
+                {% for cell in row %}
+                <td{% if loop.first %} class="pt-mono"{% endif %}>{{ cell | safe }}</td>
+                {% endfor %}
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        {% endif %}
+
+        {% if p.xrefs %}
+        <div class="xref-strip" style="margin-top:auto; margin-bottom:3mm;">
+          {% for xr in p.xrefs %}
+          <a class="xref-item" href="#{{ xr.target }}">
+            <span class="xref-kicker">{{ xr.kicker }}</span>
+            <span class="xref-title">{{ xr.title }} (p. {{ '%02d'|format(page_map[xr.target]) }})</span>
+            <span class="xref-desc">{{ xr.desc }}</span>
+          </a>
+          {% endfor %}
+        </div>
+        {% endif %}
+
+        {{ folio_footer(pnum, side, p.footer_label) }}
+      </div>
+    </section>
+
+    {# ===================== 11. BESPOKE CH. 6 ASCENT PAGE (FLOATING TRILOBITE + EONS + 24H CLOCK) ===================== #}
+    {% elif p.type == 'ch06_ascent_custom' %}
+    <section class="page {{ side }} {{ theme }}" id="{{ p.id }}">
+      {{ vernier(p.vernier.pos, p.vernier.label) }}
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">{{ p.running_left }}</span>
+          <span>{{ p.running_right }}</span>
+        </div>
+
+        <div class="trilobite-hero">
+          <div>
+            <div class="sec-kicker">Section 6.3</div>
+            <h2 class="sec-title-editorial">The Four-Billion-Year Ascent</h2>
+            <div class="book-prose" style="margin-top:3mm;">
+              <p>{{ p.s3_paragraphs[0] | safe }}</p>
+              <p>{{ p.s3_paragraphs[1] | safe }}</p>
+            </div>
+          </div>
+          <figure class="trilobite-wrap">
+            <img class="trilobite-img" src="{{ plates.trilobite }}" alt="Isolated museum specimen of a 520-million-year-old Cambrian trilobite fossil" />
+            <figcaption class="trilobite-cap">
+              <strong>Specimen 6.3 — Cambrian Trilobite (~520 Myr).</strong> For nearly eighty percent of life’s history, Earth belonged solely to microbes. Only in the Cambrian Explosion did mineralized shells, articulated limbs, and calcite compound eyes suddenly populate the oceans.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="eons-bar-wrap">
+          <div class="eons-prop-bar">
+            <div style="width:11.9%; background:#3C2A4D;"></div>
+            <div style="width:33.0%; background:#1E356B;"></div>
+            <div style="width:43.2%; background:#1C5D5E;"></div>
+            <div style="width:11.9%; background:#9E6F21;"></div>
+          </div>
+          <div class="eons-cols">
+            <div class="eon-col" style="border-top-color:#3C2A4D;"><span class="eon-col-name" style="color:#3C2A4D;">Hadean &middot; 11.9%</span><span class="eon-col-span">4.54 – 4.00 Gyr</span><span class="eon-col-desc">Moon-forming impact, cooling crust, earliest liquid oceans &amp; 4.4-Gyr zircons.</span></div>
+            <div class="eon-col" style="border-top-color:#1E356B;"><span class="eon-col-name" style="color:#1E356B;">Archean &middot; 33.0%</span><span class="eon-col-span">4.00 – 2.50 Gyr</span><span class="eon-col-desc">Earliest microbial life (LUCA), stromatolite reefs, first photosynthetic cells.</span></div>
+            <div class="eon-col" style="border-top-color:#1C5D5E;"><span class="eon-col-name" style="color:#1C5D5E;">Proterozoic &middot; 43.2%</span><span class="eon-col-span">2.50 – 0.539 Gyr</span><span class="eon-col-desc">Great Oxidation Event, Snowball Earth, eukaryotes, first soft-bodied Ediacarans.</span></div>
+            <div class="eon-col" style="border-top-color:#9E6F21;"><span class="eon-col-name" style="color:#9E6F21;">Phanerozoic &middot; 11.9%</span><span class="eon-col-span">539 Myr – Present</span><span class="eon-col-desc">Cambrian animals, forests, dinosaurs (165 Myr), mammals, and <em>Homo sapiens</em>.</span></div>
+          </div>
+        </div>
+
+        <div class="book-cols-2">
+          <div class="book-prose">
+            <p>{{ p.s3_paragraphs[2] | safe }}</p>
+            <p>{{ p.s3_paragraphs[3] | safe }}</p>
+          </div>
+          <div>
+            <div class="clock24-head">Earth’s 4.54 Billion Years as a 24-Hour Day</div>
+            <table class="clock24-table">
+              <tr><td class="c24-t">00:00:00</td><td>Earth coalesces from the solar nebula</td></tr>
+              <tr><td class="c24-t">03:00</td><td>Earliest microbial life (~4.0 Gyr ago)</td></tr>
+              <tr><td class="c24-t">11:18</td><td>Great Oxidation transforms sky &amp; sea (2.4 Gyr)</td></tr>
+              <tr><td class="c24-t">14:30</td><td>Complex eukaryotic cells appear (~1.8 Gyr)</td></tr>
+              <tr><td class="c24-t">21:09</td><td>Cambrian Explosion of animal life (539 Myr)</td></tr>
+              <tr><td class="c24-t">22:47</td><td>Dinosaurs first walk the continents (230 Myr)</td></tr>
+              <tr><td class="c24-t">23:39</td><td>Chicxulub asteroid ends dinosaur reign (66 Myr)</td></tr>
+              <tr class="c24-hi"><td class="c24-t">23:59:54</td><td><em>Homo sapiens</em> arrives — 5.7 seconds to midnight</td></tr>
+              <tr class="c24-hi"><td class="c24-t">23:59:59.9</td><td>All recorded human history — one tenth of a second</td></tr>
+            </table>
+          </div>
+        </div>
+
+        {{ folio_footer(pnum, side, p.footer_label) }}
+      </div>
+    </section>
+
+    {# ===================== 12. FULL-PAGE VISUAL ATLAS SHOWCASE ===================== #}
+    {% elif p.type == 'visual_atlas' %}
+    <section class="page {{ side }} {{ theme }}" id="{{ p.id }}">
+      {% if p.vernier %}{{ vernier(p.vernier.pos, p.vernier.label) }}{% endif %}
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">{{ p.running_left }}</span>
+          <span>{{ p.running_right }}</span>
+        </div>
+
+        <div class="atlas-header">
+          <div>
+            <div class="sec-kicker" style="margin-bottom:1mm;">{{ p.kicker }}</div>
+            <h2 class="atlas-title">{{ p.title }}</h2>
+          </div>
+          {% if p.key_html %}
+          <div class="atlas-key">{{ p.key_html | safe }}</div>
+          {% endif %}
+        </div>
+
+        <div class="tufte-svg-wrap">
+          {{ svgs[p.svg_main] | safe }}
+        </div>
+
+        {% if p.svg_sub %}
+        <div class="sub-band-title">{{ p.sub_title }}</div>
+        <div class="tufte-svg-wrap">
+          {{ svgs[p.svg_sub] | safe }}
+        </div>
+        {% endif %}
+
+        {% if p.bottom_notes %}
+        <div class="fact-strip-3" style="margin-top:4.5mm; padding-top:3mm; border-top:0.7pt solid var(--rule);">
+          {% for note in p.bottom_notes %}
+          <div>
+            <div style="font-family:'BookSans',sans-serif; font-size:7.4pt; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--accent); margin-bottom:1mm;">{{ note.head }}</div>
+            <div style="font-family:'BookSans',sans-serif; font-size:7.8pt; line-height:1.44; color:var(--ink-soft);">{{ note.body | safe }}</div>
+          </div>
+          {% endfor %}
+        </div>
+        {% endif %}
+
+        {{ folio_footer(pnum, side, p.footer_label) }}
+      </div>
+    </section>
+
+    {# ===================== 13. NOCTURNAL FULL-BLEED PAUSE & REFLECT ===================== #}
+    {% elif p.type == 'nocturne_reflect' %}
+    <section class="page page-nocturne {{ side }} {{ theme }}" id="{{ p.id }}">
+      {% if p.vernier %}{{ vernier(p.vernier.pos, p.vernier.label, dark=true) }}{% endif %}
+      <div class="nocturne-hero">
+        <img src="{{ plates[p.plate] }}" alt="{{ p.plate_alt }}" />
+        <div class="nocturne-fade"></div>
+        <div class="nocturne-title-block">
+          <div class="nocturne-kicker">{{ p.kicker }}</div>
+          <h2 class="nocturne-title">{{ p.title }}</h2>
+          <div class="nocturne-sub">{{ p.subtitle }}</div>
+        </div>
+      </div>
+
+      <div class="nocturne-body">
+        <div class="nocturne-cols">
+          <div class="nocturne-prose">
+            {% for sec in p.left_sections %}
+            <h3>{{ sec.heading }}</h3>
+            {% for para in sec.paragraphs %}
+            <p>{{ para | safe }}</p>
+            {% endfor %}
+            {% endfor %}
+          </div>
+
+          <div class="nocturne-prose">
+            {% if p.right_top %}
+            <h3>{{ p.right_top.heading }}</h3>
+            {% for para in p.right_top.paragraphs %}
+            <p>{{ para | safe }}</p>
+            {% endfor %}
+            {% endif %}
+
+            {% if p.quote %}
+            <div class="nocturne-quote">
+              <blockquote>{{ p.quote.text }}</blockquote>
+              <cite>{{ p.quote.cite }}</cite>
+            </div>
+            {% endif %}
+
+            {% for para in p.right_bottom %}
+            <p>{{ para | safe }}</p>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="nocturne-questions">
+          {% for q in p.questions %}
+          <div>
+            <span class="nq-num">{{ q.num }}</span>
+            <p class="nq-text">{{ q.text }}</p>
+          </div>
+          {% endfor %}
+        </div>
+
+        {{ folio_footer(pnum, side, p.footer_label, true) }}
+      </div>
+    </section>
+
+    {# ===================== 14. BACK MATTER: GLOSSARY ===================== #}
+    {% elif p.type == 'glossary_page' %}
+    <section class="page {{ side }}" id="{{ p.id }}">
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">{{ book.title | upper }}</span>
+          <span>{{ p.running_right }}</span>
+        </div>
+        {% if p.title %}
+        <h2 class="sec-title-editorial" style="font-size:32pt; margin-bottom:1.5mm;">{{ p.title }}</h2>
+        <p class="sec-lead" style="margin-bottom:5mm;">{{ p.lead }}</p>
+        {% endif %}
+        <div class="glossary-cols">
+          <div>
+            {% for e in p.left_entries %}
+            <div class="glossary-entry">
+              <div><span class="glossary-term">{{ e.term }}</span><span class="glossary-cat">{{ e.cat }}</span></div>
+              <div class="glossary-def">{{ e.def | safe }}</div>
+            </div>
+            {% endfor %}
+          </div>
+          <div>
+            {% for e in p.right_entries %}
+            <div class="glossary-entry">
+              <div><span class="glossary-term">{{ e.term }}</span><span class="glossary-cat">{{ e.cat }}</span></div>
+              <div class="glossary-def">{{ e.def | safe }}</div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+        {{ folio_footer(pnum, side, p.footer_label) }}
+      </div>
+    </section>
+
+    {# ===================== 15. BACK MATTER: BIBLIOGRAPHY ===================== #}
+    {% elif p.type == 'bibliography_page' %}
+    <section class="page {{ side }}" id="{{ p.id }}">
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">{{ book.title | upper }}</span>
+          <span>{{ p.running_right }}</span>
+        </div>
+        {% if p.title %}
+        <h2 class="sec-title-editorial" style="font-size:32pt; margin-bottom:1.5mm;">{{ p.title }}</h2>
+        <p class="sec-lead" style="margin-bottom:5mm;">{{ p.lead }}</p>
+        {% endif %}
+        <div class="colophon-cols" style="margin-top:1mm;">
+          <div>
+            {% for grp in p.left_groups %}
+            <div class="clock24-head" style="color:var(--ink); border-bottom-color:var(--ink); margin-top:{{ '0' if loop.first else '5mm' }};">{{ grp.heading }}</div>
+            <ul class="bib-list" style="margin-top:2mm;">
+              {% for item in grp['items'] %}<li>{{ item | safe }}</li>{% endfor %}
+            </ul>
+            {% endfor %}
+          </div>
+          <div>
+            {% for grp in p.right_groups %}
+            <div class="clock24-head" style="color:var(--ink); border-bottom-color:var(--ink); margin-top:{{ '0' if loop.first else '5mm' }};">{{ grp.heading }}</div>
+            <ul class="bib-list" style="margin-top:2mm;">
+              {% for item in grp['items'] %}<li>{{ item | safe }}</li>{% endfor %}
+            </ul>
+            {% endfor %}
+          </div>
+        </div>
+        {{ folio_footer(pnum, side, p.footer_label) }}
+      </div>
+    </section>
+
+    {# ===================== 16. BACK MATTER: HYPERLINKED INDEX ===================== #}
+    {% elif p.type == 'index_page' %}
+    <section class="page {{ side }}" id="{{ p.id }}">
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">{{ book.title | upper }}</span>
+          <span>{{ p.running_right }}</span>
+        </div>
+        <h2 class="sec-title-editorial" style="font-size:32pt; margin-bottom:1.5mm;">{{ p.title }}</h2>
+        <p class="sec-lead" style="margin-bottom:5mm;">{{ p.lead }}</p>
+        <div class="index-cols">
+          {% for col in p.columns %}
+          <div>
+            {% for grp in col %}
+            <div class="index-letter">{{ grp.letter }}</div>
+            {% for row in grp.entries %}
+            <div class="index-row">
+              <span>{{ row.term }}</span>
+              <a href="#{{ row.target }}">{{ '%02d'|format(page_map[row.target]) }}</a>
+            </div>
+            {% endfor %}
+            {% endfor %}
+          </div>
+          {% endfor %}
+        </div>
+        {{ folio_footer(pnum, side, p.footer_label) }}
+      </div>
+    </section>
+
+    {# ===================== 17. BACK MATTER: COLOPHON & CREDITS ===================== #}
+    {% elif p.type == 'colophon_page' %}
+    <section class="page {{ side }}" id="{{ p.id }}">
+      <div class="page-body">
+        <div class="running-top">
+          <span class="rt-part">{{ book.title | upper }}</span>
+          <span>PICTURE CREDITS &amp; PRODUCTION COLOPHON</span>
+        </div>
+        <h2 class="sec-title-editorial" style="font-size:32pt; margin-bottom:1.5mm;">Credits &amp; Colophon</h2>
+        <p class="sec-lead">Visual plates, museum specimens, programmatic vector figures, and fine-press specifications.</p>
+        <div class="colophon-cols">
+          <div>
+            <div class="clock24-head" style="color:var(--ink); border-bottom-color:var(--ink);">Editorial Art Plates &amp; Specimens</div>
+            <ul class="bib-list" style="margin-top:2.5mm;">
+              {% for item in p.plates_list %}<li>{{ item | safe }}</li>{% endfor %}
+            </ul>
+          </div>
+          <div>
+            <div class="clock24-head" style="color:var(--ink); border-bottom-color:var(--ink);">Vector Figures &amp; Quantitative Diagrams</div>
+            <ul class="bib-list" style="margin-top:2.5mm;">
+              {% for item in p.diagrams_list %}<li>{{ item | safe }}</li>{% endfor %}
+            </ul>
+          </div>
+        </div>
+        <div class="colophon-box" style="margin-top:auto; margin-bottom:5mm;">
+          <div>{{ p.colophon_left | safe }}</div>
+          <div>{{ p.colophon_right | safe }}</div>
+        </div>
+        {{ folio_footer(pnum, side, 'PRODUCTION COLOPHON') }}
+      </div>
+    </section>
+
+    {# ===================== 18. BACK COVER ===================== #}
+    {% elif p.type == 'back_cover' %}
+    <section class="page page-dark {{ side }}" id="{{ p.id }}">
+      <div class="back-cover-inner">
+        <div style="font-family:'BookSans',sans-serif; font-size:8pt; letter-spacing:0.3em; text-transform:uppercase; color:var(--brass-light);">
+          {{ book.title }}
+        </div>
+        <div>
+          <svg class="bc-emblem" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="52" fill="none" stroke="#D4AF6A" stroke-width="0.9" opacity="0.6"/>
+            <ellipse cx="60" cy="60" rx="52" ry="20" fill="none" stroke="#D4AF6A" stroke-width="0.8" transform="rotate(-24 60 60)"/>
+            <ellipse cx="60" cy="60" rx="52" ry="20" fill="none" stroke="#D4AF6A" stroke-width="0.8" transform="rotate(24 60 60)"/>
+            <line x1="60" y1="4" x2="60" y2="116" stroke="#D4AF6A" stroke-width="0.7" opacity="0.5"/>
+            <polygon points="60,52 68,60 60,68 52,60" fill="#D4AF6A"/>
+          </svg>
+          <div class="bc-blurb">
+            {% for para in p.blurb %}
+            <p>{{ para | safe }}</p>
+            {% endfor %}
+          </div>
+        </div>
+        <div class="bc-meta">
+          <span>{{ p.left_meta }}</span>
+          <a href="#cover" style="color:var(--brass-light);">Return to Cover &uarr;</a>
+          <span>{{ p.right_meta }}</span>
+        </div>
+      </div>
+    </section>
+    {% endif %}
+
+    {% endfor %}
+  </main>
+</body>
+</html>

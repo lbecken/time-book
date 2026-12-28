@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="900" height="268" role="img" aria-label="Molecular transcription-translation feedback loop inside peripheral cells and 48-hour protein oscillation">
+<defs>
+<marker id="arr-coral" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L8,4 L0,7 Z" fill="#B5472A"/></marker>
+<marker id="arr-teal" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L8,4 L0,7 Z" fill="#15605E"/></marker>
+<marker id="arr-brass" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L8,4 L0,7 Z" fill="#9E6F21"/></marker>
+</defs>
+<line x1="0" y1="0.8" x2="900" y2="0.8" stroke="#141821" stroke-width="1.2"/>
+<text x="0" y="19" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" letter-spacing="1.5" fill="#B5472A">FIGURE 8.1  •  TRILLIONS OF CELLULAR CLOCKS: THE 24-HOUR MOLECULAR FEEDBACK LOOP</text>
+<text x="0" y="38" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="14.2" font-style="italic" fill="#141821">A. Inside every liver, heart &amp; gut cell (2017 Nobel Prize)</text>
+<rect x="2" y="48" width="444" height="212" fill="none" stroke="#CFC9BC" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="12" y="63" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.2" fill="#6E6A60">CYTOPLASM</text>
+<rect x="14" y="72" width="212" height="176" fill="#F2ECE0" stroke="#3B404C" stroke-width="0.9"/>
+<text x="24" y="87" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.2" fill="#3B404C">CELL NUCLEUS</text>
+<rect x="28" y="102" width="114" height="26" fill="#B5472A"/>
+<text x="85" y="119" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" font-weight="600" fill="#FBF9F4">CLOCK / BMAL1</text>
+<line x1="26" y1="154" x2="212" y2="154" stroke="#141821" stroke-width="1.3"/>
+<line x1="26" y1="158" x2="212" y2="158" stroke="#141821" stroke-width="0.7"/>
+<rect x="44" y="147" width="44" height="16" fill="#FBF9F4" stroke="#141821" stroke-width="0.9"/>
+<text x="66" y="158" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" font-weight="600" fill="#141821">E-BOX</text>
+<rect x="116" y="147" width="84" height="16" fill="#FBF9F4" stroke="#15605E" stroke-width="1.0"/>
+<text x="158" y="158" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" font-weight="600" fill="#15605E">PER / CRY DNA</text>
+<line x1="66" y1="128" x2="66" y2="144" stroke="#B5472A" stroke-width="1.5" marker-end="url(#arr-coral)"/>
+<text x="150" y="114" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" fill="#B5472A">1. DAWN</text>
+<text x="150" y="125" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" fill="#3B404C">Activates genes</text>
+<polyline points="200,156 266,156 266,122" fill="none" stroke="#15605E" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+<text x="236" y="149" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" font-weight="600" fill="#15605E">mRNA</text>
+<text x="276" y="88" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" fill="#15605E">2. MIDDAY: TRANSLATE</text>
+<rect x="276" y="96" width="154" height="24" fill="#FBF9F4" stroke="#15605E" stroke-width="1.2"/>
+<text x="353" y="112" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" font-weight="600" fill="#15605E">PER + CRY Proteins</text>
+<line x1="353" y1="120" x2="353" y2="164" stroke="#15605E" stroke-width="1.5" marker-end="url(#arr-teal)"/>
+<text x="362" y="146" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" fill="#3B404C">3. DUSK: Dimerize</text>
+<rect x="276" y="168" width="154" height="26" fill="#15605E"/>
+<text x="353" y="185" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.8" font-weight="600" fill="#FBF9F4">PER : CRY Complex</text>
+<polyline points="276,181 244,181 244,234 22,234 22,115 26,115" fill="none" stroke="#15605E" stroke-width="1.5"/>
+<line x1="26" y1="108" x2="26" y2="122" stroke="#15605E" stroke-width="2.2"/>
+<text x="34" y="212" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" fill="#15605E">4. NIGHT: INHIBITS CLOCK/BMAL1</text>
+<text x="34" y="224" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.7" fill="#6E6A60">Auto-repression halts new PER/CRY</text>
+<polyline points="353,194 353,228 290,228" fill="none" stroke="#9E6F21" stroke-width="1.3" stroke-dasharray="3 2" marker-end="url(#arr-brass)"/>
+<text x="276" y="244" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" font-weight="700" fill="#9E6F21">5. PRE-DAWN: DEGRADE</text>
+<text x="276" y="255" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.6" fill="#6E6A60">Complex breaks down → cycle resets</text>
+<line x1="466" y1="32" x2="466" y2="260" stroke="#CFC9BC" stroke-width="0.7"/>
+<text x="484" y="38" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="14.2" font-style="italic" fill="#141821">B. Anti-phase 24.2-hour biochemical waves (2 days)</text>
+<rect x="510.0" y="72" width="47.5" height="152" fill="#F2ECE0"/>
+<rect x="652.5" y="72" width="95.0" height="152" fill="#F2ECE0"/>
+<rect x="842.5" y="72" width="47.5" height="152" fill="#F2ECE0"/>
+<rect x="510.0" y="56" width="47.5" height="12" fill="#3B404C"/>
+<text x="533.8" y="64.5" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.4" font-weight="600" fill="#FBF9F4">Night</text>
+<rect x="557.5" y="56" width="95.0" height="12" fill="#E8D5A7"/>
+<text x="605.0" y="64.5" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.4" font-weight="600" fill="#141821">Day 1</text>
+<rect x="652.5" y="56" width="95.0" height="12" fill="#3B404C"/>
+<text x="700.0" y="64.5" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.4" font-weight="600" fill="#FBF9F4">Night</text>
+<rect x="747.5" y="56" width="95.0" height="12" fill="#E8D5A7"/>
+<text x="795.0" y="64.5" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.4" font-weight="600" fill="#141821">Day 2</text>
+<rect x="842.5" y="56" width="47.5" height="12" fill="#3B404C"/>
+<text x="866.2" y="64.5" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.4" font-weight="600" fill="#FBF9F4">Night</text>
+<line x1="510" y1="72" x2="510" y2="224" stroke="#141821" stroke-width="1"/>
+<line x1="510" y1="224" x2="890" y2="224" stroke="#141821" stroke-width="1"/>
+<text x="504" y="80" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">High</text>
+<text x="504" y="224" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">Low</text>
+<line x1="510.0" y1="224" x2="510.0" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="510.0" y="240" text-anchor="start" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">0h</text>
+<line x1="557.5" y1="224" x2="557.5" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="557.5" y="240" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">6h</text>
+<line x1="605.0" y1="224" x2="605.0" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="605.0" y="240" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">12h</text>
+<line x1="652.5" y1="224" x2="652.5" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="652.5" y="240" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">18h</text>
+<line x1="700.0" y1="224" x2="700.0" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="700.0" y="240" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">24h</text>
+<line x1="747.5" y1="224" x2="747.5" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="747.5" y="240" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">30h</text>
+<line x1="795.0" y1="224" x2="795.0" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="795.0" y="240" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">36h</text>
+<line x1="842.5" y1="224" x2="842.5" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="842.5" y="240" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">42h</text>
+<line x1="890.0" y1="224" x2="890.0" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="890.0" y="240" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">48h</text>
+<polyline points="510.0,209.7 512.4,208.2 514.8,206.3 517.1,204.1 519.5,201.5 521.9,198.6 524.2,195.4 526.6,191.9 529.0,188.2 531.4,184.2 533.8,179.9 536.1,175.5 538.5,170.9 540.9,166.1 543.2,161.3 545.6,156.3 548.0,151.3 550.4,146.3 552.8,141.3 555.1,136.4 557.5,131.5 559.9,126.7 562.2,122.0 564.6,117.5 567.0,113.2 569.4,109.1 571.8,105.3 574.1,101.7 576.5,98.4 578.9,95.4 581.2,92.7 583.6,90.4 586.0,88.4 588.4,86.8 590.8,85.6 593.1,84.7 595.5,84.2 597.9,84.2 600.2,84.5 602.6,85.2 605.0,86.3 607.4,87.8 609.8,89.7 612.1,91.9 614.5,94.5 616.9,97.4 619.2,100.6 621.6,104.1 624.0,107.8 626.4,111.8 628.8,116.1 631.1,120.5 633.5,125.1 635.9,129.9 638.2,134.7 640.6,139.7 643.0,144.7 645.4,149.7 647.8,154.7 650.1,159.6 652.5,164.5 654.9,169.3 657.2,174.0 659.6,178.5 662.0,182.8 664.4,186.9 666.8,190.7 669.1,194.3 671.5,197.6 673.9,200.6 676.2,203.3 678.6,205.6 681.0,207.6 683.4,209.2 685.8,210.4 688.1,211.3 690.5,211.8 692.9,211.8 695.2,211.5 697.6,210.8 700.0,209.7 702.4,208.2 704.8,206.3 707.1,204.1 709.5,201.5 711.9,198.6 714.2,195.4 716.6,191.9 719.0,188.2 721.4,184.2 723.8,179.9 726.1,175.5 728.5,170.9 730.9,166.1 733.2,161.3 735.6,156.3 738.0,151.3 740.4,146.3 742.8,141.3 745.1,136.4 747.5,131.5 749.9,126.7 752.2,122.0 754.6,117.5 757.0,113.2 759.4,109.1 761.8,105.3 764.1,101.7 766.5,98.4 768.9,95.4 771.2,92.7 773.6,90.4 776.0,88.4 778.4,86.8 780.8,85.6 783.1,84.7 785.5,84.2 787.9,84.2 790.2,84.5 792.6,85.2 795.0,86.3 797.4,87.8 799.8,89.7 802.1,91.9 804.5,94.5 806.9,97.4 809.2,100.6 811.6,104.1 814.0,107.8 816.4,111.8 818.8,116.1 821.1,120.5 823.5,125.1 825.9,129.9 828.2,134.7 830.6,139.7 833.0,144.7 835.4,149.7 837.8,154.7 840.1,159.6 842.5,164.5 844.9,169.3 847.2,174.0 849.6,178.5 852.0,182.8 854.4,186.9 856.8,190.7 859.1,194.3 861.5,197.6 863.9,200.6 866.2,203.3 868.6,205.6 871.0,207.6 873.4,209.2 875.8,210.4 878.1,211.3 880.5,211.8 882.9,211.8 885.2,211.5 887.6,210.8 890.0,209.7" fill="none" stroke="#B5472A" stroke-width="2.2"/>
+<polyline points="510.0,92.7 512.4,95.4 514.8,98.4 517.1,101.7 519.5,105.3 521.9,109.1 524.2,113.2 526.6,117.5 529.0,122.0 531.4,126.7 533.8,131.5 536.1,136.4 538.5,141.3 540.9,146.3 543.2,151.3 545.6,156.3 548.0,161.3 550.4,166.1 552.8,170.9 555.1,175.5 557.5,179.9 559.9,184.2 562.2,188.2 564.6,191.9 567.0,195.4 569.4,198.6 571.8,201.5 574.1,204.1 576.5,206.3 578.9,208.2 581.2,209.7 583.6,210.8 586.0,211.5 588.4,211.8 590.8,211.8 593.1,211.3 595.5,210.4 597.9,209.2 600.2,207.6 602.6,205.6 605.0,203.3 607.4,200.6 609.8,197.6 612.1,194.3 614.5,190.7 616.9,186.9 619.2,182.8 621.6,178.5 624.0,174.0 626.4,169.3 628.8,164.5 631.1,159.6 633.5,154.7 635.9,149.7 638.2,144.7 640.6,139.7 643.0,134.7 645.4,129.9 647.8,125.1 650.1,120.5 652.5,116.1 654.9,111.8 657.2,107.8 659.6,104.1 662.0,100.6 664.4,97.4 666.8,94.5 669.1,91.9 671.5,89.7 673.9,87.8 676.2,86.3 678.6,85.2 681.0,84.5 683.4,84.2 685.8,84.2 688.1,84.7 690.5,85.6 692.9,86.8 695.2,88.4 697.6,90.4 700.0,92.7 702.4,95.4 704.8,98.4 707.1,101.7 709.5,105.3 711.9,109.1 714.2,113.2 716.6,117.5 719.0,122.0 721.4,126.7 723.8,131.5 726.1,136.4 728.5,141.3 730.9,146.3 733.2,151.3 735.6,156.3 738.0,161.3 740.4,166.1 742.8,170.9 745.1,175.5 747.5,179.9 749.9,184.2 752.2,188.2 754.6,191.9 757.0,195.4 759.4,198.6 761.8,201.5 764.1,204.1 766.5,206.3 768.9,208.2 771.2,209.7 773.6,210.8 776.0,211.5 778.4,211.8 780.8,211.8 783.1,211.3 785.5,210.4 787.9,209.2 790.2,207.6 792.6,205.6 795.0,203.3 797.4,200.6 799.8,197.6 802.1,194.3 804.5,190.7 806.9,186.9 809.2,182.8 811.6,178.5 814.0,174.0 816.4,169.3 818.8,164.5 821.1,159.6 823.5,154.7 825.9,149.7 828.2,144.7 830.6,139.7 833.0,134.7 835.4,129.9 837.8,125.1 840.1,120.5 842.5,116.1 844.9,111.8 847.2,107.8 849.6,104.1 852.0,100.6 854.4,97.4 856.8,94.5 859.1,91.9 861.5,89.7 863.9,87.8 866.2,86.3 868.6,85.2 871.0,84.5 873.4,84.2 875.8,84.2 878.1,84.7 880.5,85.6 882.9,86.8 885.2,88.4 887.6,90.4 890.0,92.7" fill="none" stroke="#15605E" stroke-width="2.1" stroke-dasharray="5 3"/>
+<line x1="597.1" y1="80.16" x2="787.1" y2="80.16" stroke="#9E6F21" stroke-width="0.9"/>
+<line x1="597.1" y1="76.16" x2="597.1" y2="84.16" stroke="#9E6F21" stroke-width="0.9"/>
+<line x1="787.1" y1="76.16" x2="787.1" y2="84.16" stroke="#9E6F21" stroke-width="0.9"/>
+<text x="692.1" y="77.16" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#9E6F21">1 cycle (~24.2 hr intrinsic)</text>
+<text x="597.1" y="138" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" font-weight="700" fill="#B5472A">CLOCK/BMAL1</text>
+<text x="684.2" y="138" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" font-weight="700" fill="#15605E">PER/CRY</text>
+<text x="484" y="260" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" font-style="italic" fill="#6E6A60">SCN light signals synchronize billions of these cellular oscillators across organs.</text>
+</svg>

@@ -1,0 +1,175 @@
+pages:
+  # =========================================================================
+  # CHAPTER 13 PAGE 1: MONUMENTAL CHAPTER HERO
+  # =========================================================================
+  - id: ch13
+    type: chapter_hero
+    theme: theme-p4
+    vernier:
+      pos: 0.30
+      label: "4D • MINKOWSKI"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "CHAPTER 13"
+    ch_num: "13"
+    title: "Light Cones, Andromeda<br/>&amp; the Block Universe"
+    deck: "How Hermann Minkowski fused space and time into a four-dimensional continuum—and exposed why the cosmos possesses no shared universal “Now.”"
+    left_paragraphs:
+      - "In September 1908, standing before a congress of scientists in Cologne, the mathematician <strong>Hermann Minkowski</strong>—who had once dismissed his young Zurich student Albert Einstein as a “lazy dog”—unveiled the true geometry hidden inside Special Relativity. Space and time, Minkowski declared, are not separate arenas at all. Just as rotating a ruler trades width for depth while leaving its total length unchanged, changing velocity rotates space and time into one another inside a single four-dimensional continuum: <strong>spacetime</strong>."
+      - "Two observers zooming past one another will disagree on how many meters separate two firecrackers and how many seconds separate their flashes. Yet Minkowski proved that both observers compute the exact same combined quantity—the invariant <strong>spacetime interval</strong> <em>ds</em><sup>2</sup> = −<em>c</em><sup>2</sup><em>dt</em><sup>2</sup> + <em>dx</em><sup>2</sup> + <em>dy</em><sup>2</sup> + <em>dz</em><sup>2</sup>. Time had lost its status as an independent river, re-emerging instead as the fourth geometric dimension of reality."
+    pullquote:
+      text: "“Nobody has ever noticed a place except at a time, or a time except at a place.”"
+      cite: "— Hermann Minkowski, Raum und Zeit, Cologne (1908)"
+    right_paragraphs:
+      - "That unification forces the haunting question at the heart of the 2026 Royal Institution Christmas Lectures (<em>When Is Now?</em>): if motion mixes space with time, then events that appear simultaneous to you are <em>not</em> simultaneous to someone walking past you. Across the gulf between galaxies, a casual stroll tilts the present by days—compelling physicists and philosophers to confront the boldest vision of reality ever proposed: the four-dimensional <strong>Block Universe</strong>."
+    metrics:
+      - value: "4D"
+        label: "Minkowski spacetime uniting three spatial axes with time"
+        gold: false
+      - value: "2.5 Mly"
+        label: "Distance to Andromeda, magnifying minuscule simultaneity tilts"
+        gold: false
+      - value: "±3 days"
+        label: "Disagreement on “now” in Andromeda between passing walkers"
+        gold: true
+      - value: "1908 CE"
+        label: "Year of Minkowski’s Cologne lecture & McTaggart’s A/B-series paper"
+        gold: true
+    footer_label: "CHAPTER 13 • LIGHT CONES, ANDROMEDA & THE BLOCK UNIVERSE"
+
+  # =========================================================================
+  # CHAPTER 13 PAGE 2: PANORAMA NARRATIVE — THE CATHEDRAL OF NOWS
+  # =========================================================================
+  - id: ch13-cathedral
+    type: panorama_narrative
+    theme: theme-p4
+    vernier:
+      pos: 0.31
+      label: "ds² • INVARIANT"
+    plate: ch13_block
+    plate_alt: "Vaulted teal-and-gold cathedral of spacetime where luminous glass panes holding galaxies, oceans, compasses, and skylines stand sequentially along a golden axis"
+    hero_height: "90mm"
+    object_pos: "center 48%"
+    plate_caption: "<strong>Plate 13.1 — The Cathedral of Nows.</strong> Picture every three-dimensional instant of cosmic history cast as a pane of crystal aligned along the fourth dimension. Moving observers do not simply walk from pane to pane—their motion tilts the plane of simultaneity diagonally across the entire four-dimensional architecture."
+    kicker: "Section 13.1"
+    title: "The Cathedral of Nows"
+    lead: "Visualizing four-dimensional spacetime not as a single ticking room, but as a unified geometry sliced at tilted angles by moving observers."
+    left_blocks:
+      - dropcap: true
+        text: "Our brains evolved inside three spatial dimensions, making a four-dimensional continuum notoriously slippery to picture. The cleanest cure is to suppress one dimension of space: flatten the entire three-dimensional universe at a single instant onto a transparent sheet of glass, then stack successive sheets face to face along a fourth axis representing time."
+      - text: "Inside that crystal cathedral, nothing “moves” in the ordinary sense. A spinning planet, a cresting wave, or your own body across eighty years traces a continuous sculptural ribbon called a <strong>worldline</strong>—threading unbroken from birth’s coordinate to old age."
+    right_blocks:
+      - text: "Physicists often compare this four-dimensional edifice to a loaf of bread. In Newton’s absolute cosmos, every observer used the exact same vertical knife, slicing straight across the loaf so all beings everywhere shared one identical cosmic present."
+      - text: "Minkowski revealed a far stranger geometry. Motion tilts your knife blade inside spacetime: two observers crossing paths at the same room cut the cosmic loaf along subtly different diagonal planes. What lies cleanly inside your neighbor’s “now” may slice into your past on one horizon and into your future on the other."
+    linen_band:
+      kicker: "Under the Hood • The Minus Sign That Makes Time Different From Space"
+      prose: "In ordinary Euclidean space, distance squared adds every coordinate with plus signs. Minkowski’s interval inserts a single decisive <strong>minus sign</strong> before the time term—transforming rotations into hyperbolic Lorentz boosts and partitioning every event’s neighborhood into three absolute causal realms."
+      cite: "Ref: H. Minkowski (1908/1909), Raum und Zeit, Physikalische Zeitschrift 10, 104–111."
+      math_lines:
+        - "<span class='m-accent'>Interval:</span> &nbsp;ds<sup>2</sup> = &minus;c<sup>2</sup>dt<sup>2</sup> + dx<sup>2</sup> + dy<sup>2</sup> + dz<sup>2</sup>"
+        - "<span class='m-accent'>Timelike:</span> &nbsp;ds<sup>2</sup> &lt; 0 &rarr; causal (<span style='font-family:BookSans,sans-serif;'>dτ</span> = &radic;(&minus;ds<sup>2</sup>)/c)"
+        - "<span class='m-accent'>Null:</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ds<sup>2</sup> = 0 &rarr; 45&deg; light cone boundary"
+        - "<span class='m-accent'>Spacelike:</span> ds<sup>2</sup> &gt; 0 &rarr; “Elsewhere” (relative order)"
+    footer_label: "CHAPTER 13 • THE CATHEDRAL OF NOWS"
+
+  # =========================================================================
+  # CHAPTER 13 PAGE 3: SECTION 13.2 — LIGHT CONES & ANDROMEDA PARADOX
+  # =========================================================================
+  - id: ch13-andromeda
+    type: editorial_spread
+    theme: theme-p4
+    vernier:
+      pos: 0.35
+      label: "2.5 MLY • NOW?"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "13.2 • LIGHT CONES & ANDROMEDA"
+    kicker: "Section 13.2"
+    title: "Light Cones &amp; the Andromeda Paradox"
+    lead: "Why every instant carries its own causal horizon—and how two pedestrians passing on a street disagree by days on what is happening right now in Andromeda."
+    cols:
+      left:
+        - dropcap: true
+          text: "Even though observers disagree on simultaneity, spacetime is not lawless. From any event—say, your eyes reading this sentence—imagine a flash of light expanding outward in every direction. Plotted with time rising vertically, those light rays trace a double geometric hourglass called a <strong>light cone</strong>. Everything inside your lower cone forms your <strong>Causal Past</strong>: every star, ancestor, and signal able to reach you at or below speed <em>c</em>. Everything inside your upper cone forms your <strong>Causal Future</strong>: every event your actions can still influence."
+        - text: "Outside both cones lies a staggering, causally untouchable expanse called <strong>Elsewhere</strong>. Because no influence can outrun light, events in Elsewhere can neither shape you now nor be shaped by you—and remarkably, their time ordering relative to your present depends entirely on how fast you move."
+      right:
+        - text: "In 1989, mathematician <strong>Roger Penrose</strong> sharpened an argument pioneered by C. W. Rietdijk (1966) and Hilary Putnam (1967) into the unforgettable <strong>Andromeda Paradox</strong>. Picture two friends passing each other on an Earth sidewalk at ordinary strolling speed (~5 km/h), one walking toward the Andromeda Galaxy 2.5 million light-years away, the other walking away. Across a city block, their tilted simultaneity planes differ by trillionths of a second—completely unnoticeable."
+        - text: "Extend those tilted planes 2.5 million light-years across intergalactic space, however, and the discrepancy magnifies by distance (<em>v·d</em>/<em>c</em><sup>2</sup>) into <strong>three to five full days</strong>. In one walker’s “now,” an Andromedan council is still debating whether to launch a fleet toward Earth; in the passing friend’s “now,” the armada is already days into space! Causality stays spotless—light carrying news of the decision will not reach Earth for 2.5 million years—yet the notion of a single cosmic “Now” evaporates forever."
+    svg_bottom: ch13_minkowski_andromeda
+    footer_label: "CHAPTER 13 • LIGHT CONES & THE ANDROMEDA PARADOX"
+
+  # =========================================================================
+  # CHAPTER 13 PAGE 4: SECTION 13.3 — THREE RIVAL ARCHITECTURES OF REALITY
+  # =========================================================================
+  - id: ch13-block-debate
+    type: editorial_spread
+    theme: theme-p4
+    vernier:
+      pos: 0.32
+      label: "A vs. B SERIES"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "13.3 • PRESENTISM VS. BLOCK"
+    kicker: "Section 13.3"
+    title: "Three Rival Architectures of Reality"
+    lead: "From J. M. E. McTaggart’s 1908 philosophical thunderbolt to the modern contest among Presentism, the Growing Block, and Eternalism."
+    cols:
+      left:
+        - dropcap: true
+          text: "By an uncanny twist of intellectual history, the very same year Minkowski unveiled four-dimensional spacetime, Cambridge philosopher <strong>J. M. E. McTaggart</strong> published <em>The Unreality of Time</em> (1908). McTaggart distinguished two radically different ways of ordering events: the tensed <strong>A-series</strong> (past, present, and future—constantly shifting as “now” sweeps forward) and the tenseless <strong>B-series</strong> (fixed relations of <em>earlier than</em>, <em>simultaneous with</em>, and <em>later than</em>, such as 1905 forever preceding 1969)."
+        - text: "Everyday intuition sides fiercely with <strong>Presentism</strong>, an A-series view asserting that only the razor-thin present moment truly exists—yesterday is extinguished, tomorrow not yet born. Yet Special Relativity strikes Presentism a severe blow: if two passing walkers carve incompatible slices of “now” across Andromeda, nature offers no objective global slice to crown as the sole existing reality."
+      right:
+        - text: "Two deeper models step into the breach. The <strong>Growing Block Universe</strong>—proposed by philosopher C. D. Broad in 1923 and revitalized in modern cosmology by <strong>George Ellis</strong>—treats the past and present as solidly real while keeping the future genuinely open. As quantum probabilities settle into definite facts, fresh slices of spacetime crystallize along a cosmic leading edge of becoming."
+        - text: "Standing opposite is the <strong>Eternalist Block Universe</strong>, the purest philosophical expression of Minkowski’s B-series geometry. Under Eternalism, every moment from the Big Bang to the death of the last star exists on equal ontological footing inside the four-dimensional block. Dinosaurs are still roaming the Cretaceous at their spacetime coordinates; your hundredth birthday—or the century after—already sits ahead. “Now” is not a moving cosmic spotlight, merely an indexical pointer like “here.”"
+    svg_bottom: ch13_block_models
+    footer_label: "CHAPTER 13 • THREE RIVAL ARCHITECTURES OF REALITY"
+
+  # =========================================================================
+  # CHAPTER 13 PAGE 5: SECTION 13.4 — EINSTEIN'S FAREWELL LETTER & TABLE
+  # =========================================================================
+  - id: ch13-besso
+    type: editorial_spread
+    theme: theme-p4
+    vernier:
+      pos: 0.33
+      label: "MARCH 1955"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "13.4 • EINSTEIN & BESSO"
+    kicker: "Section 13.4"
+    title: "Einstein’s Farewell Letter"
+    lead: "In March 1955, mourning his dearest lifelong friend, Albert Einstein distilled the Block Universe into its most moving—and fiercely contested—sentence."
+    cols:
+      left:
+        - subhead: "Solace Inside Four Dimensions"
+          dropcap: true
+          text: "No collaborator mattered more to the birth of relativity than Swiss engineer <strong>Michele Besso</strong>, the sole human being thanked by name at the end of Einstein’s 1905 masterpiece. When Besso died in Geneva in March 1955, an ailing seventy-six-year-old Einstein—himself just four weeks from death—sent a tender condolence letter to Besso’s son and sister. Seeking comfort in the geometry he had discovered half a century earlier, he observed that Michele had merely departed this strange world a little ahead of him."
+        - text: "For grieving hearts, Eternalism carries an unexpected gentleness: if every instant abides permanently within spacetime’s fabric, then nothing cherished is ever erased into sheer nothingness."
+      right:
+        - pullquote:
+            text: "“People like us, who believe in physics, know that the distinction between past, present and future is only a stubbornly persistent illusion.”"
+            cite: "— Albert Einstein to the Besso family, 21 March 1955"
+        - subhead: "The Scientific Critique of Pure Eternalism"
+          text: "Yet modern physics has not closed the case in favor of a frozen block. Cosmologist <strong>George Ellis</strong>, physicist <strong>Lee Smolin</strong> (<em>Time Reborn</em>), and <strong>Jim Al-Khalili</strong> (<em>On Time</em>, 2026) caution that smooth relativity leaves out quantum indeterminacy, irreversible thermodynamics, and the still-unwritten laws of quantum gravity. Calling time’s passage an “illusion” merely shifts the mystery inside the mind: even an illusion must unfold in time."
+    full_table:
+      title: "Comparing the Three Metaphysical Models of Time"
+      headers:
+        - "Model"
+        - "What Exists?"
+        - "Status of “Now”"
+        - "Fit With Relativity"
+        - "Central Tension"
+      rows:
+        - ["Presentism", "Only the present instant", "Unique cosmic objective edge", "Clashes with relative simultaneity", "No observer-independent global slice"]
+        - ["Growing Block", "Past & present (open future)", "Advancing frontier of becoming", "Needs preferred cosmic/quantum foliation", "Explaining how the edge advances"]
+        - ["Eternalism (Block)", "Past, present & future equally", "Indexical location (like “here”)", "Seamless fit with 4D Minkowski geometry", "Explaining felt flow & open choice"]
+    xrefs:
+      - kicker: "Turn the Page →"
+        target: ch14
+        title: "Gravity Bends Time"
+        desc: "Watch flat Minkowski spacetime curve around planets, stars, and everyday rooms."
+      - kicker: "Ahead in Part V"
+        target: ch17
+        title: "Time in Quantum Mechanics &amp; Gravity"
+        desc: "Meet Rovelli, Barbour, Smolin &amp; Al-Khalili debating whether time is real or emergent."
+      - kicker: "Part IV Interlude"
+        target: reflect-4
+        title: "Pause &amp; Reflect IV"
+        desc: "If every moment coexists in the 4D Block, where does our experience of flow live?"
+    footer_label: "CHAPTER 13 • EINSTEIN’S FAREWELL LETTER"

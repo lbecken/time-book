@@ -1,0 +1,43 @@
+pages:
+  - id: part-3
+    type: part_plate
+    theme: theme-p3
+    plate: part3_opener
+    plate_alt: "Architectural watercolor of concentric terracotta and gold circadian rings interwoven with branching luminous neurons, a golden crescent moon, a logarithmic nautilus shell, and migrating golden birds"
+    roman: "III"
+    caption: "<strong>Plate III — The Elastic Clock.</strong> Concentric biological rings, branching neural filaments, a chambered nautilus, and migrating birds trace the living architecture of felt time—where circadian chemistry, sensory frame rate, and memory stretch or compress every clock-measured hour."
+    scale_footer: "10<sup>−2</sup> s — 10<sup>9</sup> s • BIOLOGICAL &amp; FELT"
+
+  - id: part-3-intro
+    type: part_intro
+    theme: theme-p3
+    vernier:
+      pos: 0.315
+      label: "10 ms – 80 yr"
+    roman: "III"
+    title: "The Elastic<br/>Clock"
+    subtitle: "Why an Hour Stretches, Compresses, and Freezes Inside the Mind"
+    epigraph_quote: "“Pure duration is the form which the succession of our conscious states assumes when our ego lets itself live, when it refrains from separating its present state from its former states.”"
+    epigraph_cite: "— Henri Bergson, Time and Free Will (1889)"
+    intro_paragraphs:
+      - "An optical lattice clock divides every second into four hundred trillion identical intervals—yet no living organism has ever experienced an identical second. Step inside the human skull, down to a single liver cell, or across the compound eye of a housefly, and uniform mechanical time gives way to an astonishingly elastic inner tempo tuned by sunlight, metabolism, emotion, and memory."
+      - "Part III travels inward through four concentric layers of living time. We begin with the body’s dual circadian orchestra—a light-wired master conductor perched along the brain’s midline guiding trillions of cellular clocks—before exploring the wildly divergent sensory tempos of animals, the neural illusions that stretch terror and shrink routine, and the cultural metaphors by which language itself maps yesterday and tomorrow."
+    directory:
+      - target: ch08
+        num: "08"
+        label: "The Master Brain Clock &amp; Cellular Clocks"
+      - target: ch09
+        num: "09"
+        label: "Animal Time: Slow Motion &amp; Fast Forward"
+      - target: ch10
+        num: "10"
+        label: "Why Time Flies, Drags, and Freezes"
+      - target: ch11
+        num: "11"
+        label: "Time Across Cultures and Language"
+      - target: reflect-3
+        num: "P&amp;R"
+        label: "Pause &amp; Reflect III: How to Stretch a Human Life Without Adding a Single Year"
+    svg: p3_ladder_locator
+    svg_title: "Part III Domain on the 152-Order Cosmic Ladder of Time (10 Milliseconds to 80 Years)"
+    footer_label: "THE ELASTIC CLOCK"

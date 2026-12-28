@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 268" width="900" height="268" role="img" aria-label="Comparison of spatial time orientation in English, Aymara, Mandarin, and Pormpuraaw Kuuk Thaayorre">
+<defs>
+<marker id="a-coral" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L8,4 L0,7 Z" fill="#B5472A"/></marker>
+<marker id="a-slate" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L8,4 L0,7 Z" fill="#3C6487"/></marker>
+<marker id="a-brass" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L8,4 L0,7 Z" fill="#9E6F21"/></marker>
+<marker id="a-teal" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L8,4 L0,7 Z" fill="#15605E"/></marker>
+</defs>
+<line x1="0" y1="0.8" x2="900" y2="0.8" stroke="#141821" stroke-width="1.2"/>
+<text x="0" y="19" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" letter-spacing="1.5" fill="#B5472A">FIGURE 11.1  •  HOW GRAMMAR MAPS TIME ONTO SPACE: THREE COGNITIVE GEOMETRIES</text>
+<line x1="292" y1="32" x2="292" y2="260" stroke="#CFC9BC" stroke-width="0.8"/>
+<line x1="596" y1="32" x2="596" y2="260" stroke="#CFC9BC" stroke-width="0.8"/>
+<text x="0" y="40" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" letter-spacing="1.0" fill="#141821">A. ENGLISH &amp; EUROPEAN</text>
+<text x="0" y="54" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="12.5" font-style="italic" fill="#6E6A60">Ego faces the coming future</text>
+<line x1="16" y1="132" x2="262" y2="132" stroke="#CFC9BC" stroke-width="1"/>
+<line x1="114" y1="132" x2="22" y2="132" stroke="#3C6487" stroke-width="2.2" marker-end="url(#a-slate)"/>
+<text x="20" y="120" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#3C6487">PAST</text>
+<text x="20" y="150" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">Behind</text>
+<line x1="162" y1="132" x2="256" y2="132" stroke="#B5472A" stroke-width="2.2" marker-end="url(#a-coral)"/>
+<text x="260" y="120" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#B5472A">FUTURE</text>
+<text x="260" y="150" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">Ahead</text>
+<circle cx="138.0" cy="128.0" r="11" fill="#FBF9F4" stroke="#141821" stroke-width="1.6"/>
+<polyline points="148.0,125.0 152.5,130.0 148.5,132.0" fill="none" stroke="#141821" stroke-width="1.4"/>
+<circle cx="143.5" cy="126.0" r="1.5" fill="#141821"/>
+<path d="M 125.0,164.0 L 129.0,143.0 L 147.0,143.0 L 151.0,164.0" fill="#F2ECE0" stroke="#141821" stroke-width="1.4"/>
+<text x="138" y="182" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.6" font-weight="600" fill="#141821">NOW</text>
+<text x="0" y="216" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" fill="#3B404C">“Looking forward to next week;”</text>
+<text x="0" y="229" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" fill="#3B404C">“leaving the past behind us.”</text>
+<text x="0" y="252" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#6E6A60">Speaker’s body faces unseen tomorrow.</text>
+<rect x="302" y="26" width="284" height="236" fill="#F2ECE0"/>
+<line x1="302" y1="26" x2="586" y2="26" stroke="#B5472A" stroke-width="2"/>
+<text x="308" y="42" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" letter-spacing="1.0" fill="#B5472A">B. AYMARA — HIGH ANDES</text>
+<text x="308" y="56" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="12.5" font-style="italic" fill="#141821">Núñez &amp; Sweetser (2006)</text>
+<polygon points="458,126 574,100 574,154" fill="#E6D6C5" opacity="0.65"/>
+<text x="572" y="110" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.2" font-weight="600" fill="#B5472A">SEEN / KNOWN</text>
+<line x1="468" y1="132" x2="568" y2="132" stroke="#B5472A" stroke-width="2.4" marker-end="url(#a-coral)"/>
+<text x="572" y="126" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#B5472A">PAST (NAYRA)</text>
+<text x="572" y="150" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.7" fill="#3B404C">Eye / In front</text>
+<line x1="420" y1="132" x2="318" y2="132" stroke="#3C6487" stroke-width="2.2" marker-end="url(#a-slate)"/>
+<text x="314" y="122" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#3C6487">FUTURE (QHIPA)</text>
+<text x="314" y="150" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.7" fill="#6E6A60">Back / Unseen</text>
+<circle cx="444.0" cy="128.0" r="11" fill="#FBF9F4" stroke="#B5472A" stroke-width="1.6"/>
+<polyline points="454.0,125.0 458.5,130.0 454.5,132.0" fill="none" stroke="#B5472A" stroke-width="1.4"/>
+<circle cx="449.5" cy="126.0" r="1.5" fill="#B5472A"/>
+<path d="M 431.0,164.0 L 435.0,143.0 L 453.0,143.0 L 457.0,164.0" fill="#F2ECE0" stroke="#B5472A" stroke-width="1.4"/>
+<text x="444" y="182" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.6" font-weight="600" fill="#B5472A">NOW</text>
+<text x="308" y="214" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.1" font-weight="600" fill="#141821">Witnessed history sits before the eyes;</text>
+<text x="308" y="227" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.1" fill="#3B404C">unseen tomorrow waits behind the back.</text>
+<text x="308" y="250" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#B5472A">Confirmed by spontaneous hand gestures.</text>
+<text x="612" y="40" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" letter-spacing="1.0" fill="#141821">C. VERTICAL &amp; CARDINAL</text>
+<text x="612" y="54" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="12.5" font-style="italic" fill="#6E6A60">Gravity and solar compass axes</text>
+<line x1="638" y1="74" x2="638" y2="144" stroke="#9E6F21" stroke-width="2.1" marker-end="url(#a-brass)"/>
+<circle cx="638" cy="76" r="3.2" fill="#9E6F21"/>
+<text x="652" y="80" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.5" font-weight="700" fill="#9E6F21">SHÀNG (Up) = EARLIER</text>
+<text x="652" y="92" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" fill="#3B404C">Mandarin “upper month” = last month</text>
+<text x="652" y="132" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.5" font-weight="700" fill="#141821">XIÀ (Down) = LATER</text>
+<text x="652" y="144" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" fill="#3B404C">Mandarin “lower month” = next month</text>
+<line x1="612" y1="160" x2="900" y2="160" stroke="#E4DEC9" stroke-width="0.9"/>
+<text x="612" y="177" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" font-weight="700" letter-spacing="0.6" fill="#15605E">KUUK THAAYORRE (PORMPURAAW)</text>
+<circle cx="870" cy="212" r="7" fill="none" stroke="#9E6F21" stroke-width="1.3"/>
+<circle cx="870" cy="212" r="2.8" fill="#9E6F21"/>
+<line x1="856" y1="212" x2="638" y2="212" stroke="#15605E" stroke-width="2.2" marker-end="url(#a-teal)"/>
+<text x="870" y="199" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" font-weight="700" fill="#9E6F21">EAST (Past)</text>
+<text x="632" y="199" text-anchor="start" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" font-weight="700" fill="#15605E">WEST (Future)</text>
+<text x="612" y="240" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Time flows strictly East → West with the Sun,</text>
+<text x="612" y="252" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" font-style="italic" fill="#6E6A60">independent of which way the body turns.</text>
+</svg>

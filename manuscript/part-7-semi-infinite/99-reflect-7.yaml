@@ -1,0 +1,37 @@
+pages:
+  - id: reflect-7
+    type: nocturne_reflect
+    theme: theme-p7
+    vernier:
+      pos: 0.99
+      label: "∞ • NOW"
+    plate: reflect_horizon
+    plate_alt: "A solitary human silhouette standing atop a dark coastal cliff beside a quiet sea, gazing upward at the luminous Milky Way framed by concentric golden celestial arcs"
+    kicker: "Pause & Reflect VII • Closing Nocturne"
+    title: "Standing Awake Inside the Unstoppable River"
+    subtitle: "Uniting Augustine’s humility, Jim Al-Khalili’s wonder, Groundhog Day’s grace, and an ever-widening horizon."
+    left_sections:
+      - heading: "The Mystery That Deepens With Knowing"
+        paragraphs:
+          - "Sixteen centuries ago, St. Augustine confessed that he knew perfectly well what time was until someone asked him to explain it. Today we lock laser combs onto thorium nuclei, photograph electrons in attoseconds, and weigh gravitational time dilation across a single millimeter—yet Augustine’s astonishment remains intact."
+          - "As physicist <strong>Jim Al-Khalili</strong> urged in his 2026 Royal Institution Christmas Lectures, time is not a disposable illusion to be explained away. Whether traced through entropy’s gradient, relativistic worldlines, or quantum entanglement, time is woven into the genuine becoming of the universe."
+      - heading: "What Six O’Clock Taught Us"
+        paragraphs:
+          - "Perhaps that is why the humble parable of <em>Groundhog Day</em> lingers beside Einstein and Boltzmann. Phil Connors escaped his cage not by outsmarting the clock, nor by conquering Punxsutawney, but by finally looking up from himself—discovering that even one ordinary winter morning holds more beauty and human need than a selfish heart could exhaust in ten thousand years."
+    right_top:
+      heading: "A Brief Witness Under Turning Arcs"
+      paragraphs:
+        - "Look once more at the solitary figure standing on the dark headland above—tiny against a 13.8-billion-year sky, yet luminous with awareness. No clock measures joy; no equation decrees what deserves our love. Yet because we know how brief our four thousand weeks are, every dawn arrives as an unrepeatable gift."
+    quote:
+      text: "“To live more intensely in the present, at the same time escaping from the limitations of the present.”"
+      cite: "The Urantia Book • Paper 118:1.6"
+    right_bottom:
+      - "Close this book slowly, listen to the quiet rhythm in your own wrist, and step back into the current. Whether these eighty summers are our sole magnificent chapter or the opening vestibule of an endless ascent, the invitation before us is identical: widen your horizon of care, refuse to sleepwalk through hurry, and stand fully awake inside the unstoppable river."
+    questions:
+      - num: "01"
+        text: "If you woke tomorrow knowing your life stretched along [t₀, ∞) without end, what frantic urgency would you gladly set down—and what quiet craft would you begin?"
+      - num: "02"
+        text: "Which ordinary hour from this past week would you inhabit again, not to undo a regret, but simply to notice the light and voices you hurried past?"
+      - num: "03"
+        text: "What act of stewardship could you start this season whose shade and ripples will reach a century you will never live to see?"
+    footer_label: "PAUSE & REFLECT VII • STANDING AWAKE INSIDE THE RIVER"

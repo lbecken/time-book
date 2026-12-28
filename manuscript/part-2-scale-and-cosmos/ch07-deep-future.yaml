@@ -1,0 +1,147 @@
+pages:
+  - id: ch07
+    type: chapter_hero
+    theme: theme-p2
+    vernier:
+      pos: 0.56
+      label: "10⁴ → 10¹⁰⁰ YR"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "CHAPTER 07"
+    ch_num: "07"
+    title: "The Deep Future:<br/>Calendars Beyond Us"
+    deck: "Deep inside a limestone mountain, engineers built a clock to chime for ten millennia—yet physics reads calendars stretching past the death of every star."
+    left_paragraphs:
+      - "Carved inside a remote mountain in West Texas, a towering mechanical monument of titanium, ceramic bearings, and marine-grade steel ticks once a year, advances its century hand once every hundred years, and chimes for the millennium. Conceived by computer scientist <strong>Danny Hillis</strong> and the <strong>Long Now Foundation</strong>, the <strong>10,000-Year Clock</strong> challenges a civilization driven by quarterly earnings to envision a future at least as broad as the ten millennia since the last Ice Age."
+      - "Yet ten thousand years is barely a tremor in planetary and cosmic time. Over the coming hundreds of millennia, Earth’s orbital cycles will summon new ice ages; in <strong>250 million years</strong>, drifting continents will weld into a new supercontinent, <strong>Pangaea Proxima</strong>; within roughly <strong>1 billion years</strong>, our steadily brightening Sun will boil away Earth’s oceans; and in <strong>4.5 to 5 billion years</strong>, the Andromeda Galaxy will merge with the Milky Way even as the Sun swells into a <strong>Red Giant</strong>."
+    pullquote:
+      text: "“It is impossible to calculate in detail the long-range future of the universe without including the effects of life and intelligence.”"
+      cite: "— Freeman Dyson, Reviews of Modern Physics (1979)"
+    right_paragraphs:
+      - "Beyond the demise of our own star, the calendar opens into eras that dwarf the entire 13.8-billion-year past behind us. Astrophysics now maps cosmic fate across a hundred further powers of ten—from the fading of the last red dwarf stars in <strong>100 trillion years</strong> to the quantum evaporation of supermassive black holes around <strong>10<sup>100</sup> years</strong>—revealing that our luminous starlit age is only cosmic dawn."
+    metrics:
+      - value: "10,000 yr"
+        label: "Long Now Clock horizon—matching civilization’s span since the Ice Age"
+        gold: false
+      - value: "~1 Gyr"
+        label: "Brightening Sun disrupts Earth’s carbon cycle &amp; boils the oceans"
+        gold: false
+      - value: "4.5 Gyr"
+        label: "Andromeda–Milky Way merger (“Milkdromeda”) &amp; Red Giant Sun (~5 Gyr)"
+        gold: true
+      - value: "10<sup>100</sup> yr"
+        label: "Hawking evaporation of giant supermassive black holes"
+        gold: true
+    footer_label: "CHAPTER 07 • THE DEEP FUTURE: CALENDARS BEYOND US"
+
+  - id: ch07-earth-future
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.62
+      label: "10⁴ → 10¹⁰ YR • SOLAR"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "7.1 • EARTH & SUN ACROSS BILLIONS OF YEARS"
+    kicker: "Section 7.1"
+    title: "Earth &amp; Sun Across Billions of Years"
+    lead: "Orbital ice ages, colliding continents, a brightening Sun, and the slow merger of two spiral galaxies."
+    cols:
+      left:
+        - text: "Even if humanity vanished tomorrow, Earth’s physical pendulums would never miss a beat. Subtle gravitational tugs from Jupiter and Saturn modulate Earth’s orbital eccentricity and axial tilt—<strong>Milankovitch cycles</strong> beating across 26,000-, 41,000-, and 100,000-year periods—which govern future glacial advances (even if human carbon emissions delay the next natural ice age by tens of millennia)."
+        - text: "Over <strong>250 million years</strong>—roughly one full Galactic Year as the Solar System orbits the Milky Way—plate tectonics will close oceanic basins to forge a new supercontinent, <strong>Pangaea Proxima</strong>, lifting new mountain ranges and rewiring global ocean circulation and evolution."
+      right:
+        - text: "Earth’s ultimate habitability clock ticks inside the Sun’s core. As hydrogen fuses into denser helium ash, solar luminosity rises by roughly <strong>10 percent per billion years</strong>. Between <strong>+600 Myr and +1 Gyr</strong>, accelerated silicate weathering collapses atmospheric CO<sub>2</sub> below the threshold for photosynthesis, before moist greenhouse heating boils the oceans away."
+        - text: "Around <strong>+4.5 billion years</strong>, the <strong>Andromeda Galaxy</strong> and our Milky Way will gravitationally merge into a giant elliptical galaxy (<em>Milkdromeda</em>)—with almost zero direct stellar collisions amid vast emptiness. Soon after (<strong>+5 to +7.6 Gyr</strong>), the exhausted Sun expands into a <strong>Red Giant</strong>, engulfing the inner worlds before fading for trillions of years as a crystalline carbon–oxygen <strong>white dwarf</strong>."
+    full_table:
+      title: "Calendars Beyond Humanity: Forecast Milestones of the Deep Future"
+      headers: ["Future Horizon", "Domain", "Predicted Physical &amp; Astronomical Transformation"]
+      rows:
+        - ["+10,000 yr", "Human / Climate", "Long Now Clock design horizon; Sahara cycles back toward green monsoon phase"]
+        - ["+50,000 – 100,000 yr", "Planetary", "Next orbital glacial window; Niagara Falls erodes back into Lake Erie"]
+        - ["+250 Myr", "Geological", "Continents assemble into supercontinent <em>Pangaea Proxima</em>; 1 Galactic orbit"]
+        - ["+0.6 – 1.1 Gyr", "Biosphere", "Solar luminosity climbs ~10%; carbonate–silicate collapse &amp; oceans evaporate"]
+        - ["+4.5 Gyr", "Galactic", "Andromeda &amp; Milky Way merge into giant elliptical galaxy <em>Milkdromeda</em>"]
+        - ["+5.4 – 7.6 Gyr", "Stellar", "Sun swells into a Red Giant, then sheds its envelope to cool as a white dwarf"]
+        - ["+10<sup>14</sup> yr", "Cosmological", "Last dim red dwarf stars exhaust nuclear fuel; the Stelliferous Era closes"]
+        - ["+10<sup>40</sup> – 10<sup>100</sup> yr", "Far Future", "Proton decay (if real) dissolves dead stars; Hawking glow evaporates black holes"]
+    footer_label: "CHAPTER 07 • EARTH &amp; SUN ACROSS BILLIONS OF YEARS"
+
+  - id: ch07-five-ages
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.78
+      label: "10¹⁴ → 10¹⁰⁰ YR"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "7.2 • THE FIVE AGES OF THE UNIVERSE"
+    kicker: "Section 7.2"
+    title: "The Five Ages of the Universe"
+    lead: "Charting the entire cosmic future in logarithmic decades—and discovering how astonishingly early our starlit era sits."
+    cols:
+      left:
+        - text: "To map the remote future without drowning in zeroes, astrophysicists <strong>Fred Adams</strong> and <strong>Gregory Laughlin</strong> defined the <strong>cosmological decade</strong>, <span style=\"font-family:'BookSans',sans-serif;\">&eta;</span> = log<sub>10</sub>(t / yr). On this logarithmic dial, the universe’s first 100,000 years form the <strong>Primordial Era</strong> (&minus;50 &lt; <span style=\"font-family:'BookSans',sans-serif;\">&eta;</span> &lt; 5), while all shining stars—until the faintest red dwarfs burn out at 10<sup>14</sup> years—comprise the <strong>Stelliferous Era</strong> (6 &lt; <span style=\"font-family:'BookSans',sans-serif;\">&eta;</span> &lt; 14)."
+      right:
+        - text: "Humanity wakes at <span style=\"font-family:'BookSans',sans-serif;\">&eta;</span> = 10.14, in the bright morning of starlight. Once star formation ceases, the <strong>Degenerate Era</strong> (10<sup>15</sup>–10<sup>39</sup> yr) belongs solely to cooling white dwarfs, neutron stars, and brown dwarfs. If protons decay, dead remnants dissolve—yielding the <strong>Black Hole Era</strong> (10<sup>40</sup>–10<sup>100</sup> yr), governed by slow quantum <strong>Hawking radiation</strong>, before the nearly empty <strong>Dark Era</strong> (&gt; 10<sup>101</sup> yr)."
+    linen_band:
+      kicker: "Under the Hood &bull; Cosmological Decades &amp; Hawking Evaporation"
+      prose: "In 1974, <strong>Stephen Hawking</strong> proved that quantum field effects near an event horizon force black holes to radiate faint thermal glow—colder and slower for heavier masses. Because evaporation lifetime scales as the <strong>cube of mass (M<sup>3</sup>)</strong>, a solar-mass black hole lasts ~10<sup>67</sup> years while a 10<sup>11</sup>-solar-mass galactic giant lingers to ~10<sup>100</sup> years."
+      cite: "Refs: S. W. Hawking, Nature 248 (1974); F. C. Adams & G. Laughlin, Rev. Mod. Phys. 69 (1997)."
+      math_lines:
+        - "<span class=\"m-accent\">Decade:</span> &nbsp;&nbsp;<span style=\"font-family:'BookSans',sans-serif;\">&eta;</span> = log<sub>10</sub>(t / yr) &nbsp;(Now: 10.14)"
+        - "<span class=\"m-accent\">Hawking:</span> &nbsp;t<sub>evap</sub> = 5120&pi;G<sup>2</sup>M<sup>3</sup> / (&#x0127;c<sup>4</sup>)"
+        - "<span class=\"m-accent\">Scaling:</span> &nbsp;t<sub>evap</sub> &approx; 2.1&times;10<sup>67</sup> yr &middot; (M/M<sub>Sun</sub>)<sup>3</sup>"
+    svg_bottom: ch07_five_ages_universe
+    footer_label: "CHAPTER 07 • THE FIVE AGES OF THE UNIVERSE"
+
+  - id: ch07-far-horizon
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.94
+      label: "10¹⁰⁰ YR • DARK ERA"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "7.3 • PROTON DECAY, IRON STARS & HEAT DEATH"
+    kicker: "Section 7.3"
+    title: "Proton Decay, Iron Stars &amp; Heat Death"
+    lead: "What becomes of ordinary matter, spacetime, and conscious mind at the farthest physical horizon?"
+    cols:
+      left:
+        - subhead: "If Protons Never Decay"
+          text: "Whether dead stars dissolve at 10<sup>40</sup> years hinges on an open mystery of particle physics: <strong>is the proton strictly stable?</strong> Deep underground detectors such as Super-Kamiokande have already pushed the proton’s minimum half-life past 10<sup>34</sup> years. If protons never decay at all, chilled matter enters an astonishing quantum afterlife calculated by <strong>Freeman Dyson</strong>."
+        - text: "Across <strong>10<sup>1500</sup> years</strong>, slow cold nuclear quantum tunneling fuses every light nucleus upward and splits every heavy nucleus downward toward iron-56, the most tightly bound nucleus in nature—transforming cold white dwarfs and planetary husks into solid spheres of pure <strong>iron stars</strong>, which ultimately tunnel into black holes near 10<sup>10<sup>26</sup></sup> years and evaporate."
+      right:
+        - subhead: "Cosmic Endings &amp; Eternal Thought"
+          text: "Cosmologists also weigh three ultimate fates for spacetime itself: the gradual <strong>Big Freeze (Heat Death)</strong> favored by current dark-energy data, where accelerating expansion leaves isolated photons near maximum entropy; a <strong>Big Rip</strong> if phantom dark energy intensifies until it shreds galaxies and atoms; or <strong>False Vacuum Decay</strong>, a quantum bubble of lower-energy space expanding at light speed."
+        - text: "In his classic 1979 paper <em>“Time Without End,”</em> <strong>Freeman Dyson</strong> asked whether conscious minds could think forever inside a cooling universe by slowing their metabolic clock and hibernating as temperatures drop—extracting infinite subjective thoughts from finite energy. Cosmic acceleration later challenged Dyson’s strategy, sharpening the deep links between entropy, life, and eternity awaiting us in Parts V and VII."
+    linen_band:
+      brass: true
+      kicker: "Under the Hood &bull; Extreme Future Horizons &amp; Thermodynamic Limits"
+      stats:
+        - val: "&gt; 10<sup>34</sup> yr"
+          lbl: "Experimental lower limit<br/>on proton half-life"
+          color: "var(--ink)"
+        - val: "10<sup>67</sup> yr"
+          lbl: "Evaporation of a 1 M<sub>Sun</sub><br/>stellar black hole"
+          color: "var(--ink)"
+        - val: "10<sup>100</sup> yr"
+          lbl: "Evaporation of 10<sup>11</sup> M<sub>Sun</sub><br/>supermassive black hole"
+          color: "var(--brass)"
+        - val: "10<sup>1500</sup> yr"
+          lbl: "Quantum-tunneling<br/>iron stars (if stable p<sup>+</sup>)"
+          color: "var(--accent)"
+        - val: "T &rarr; 0 K"
+          lbl: "Dark Era equilibrium<br/>(Big Freeze / Heat Death)"
+          color: "#8E242B"
+    xrefs:
+      - target: reflect-2
+        kicker: "Turn the Page →"
+        title: "Pause &amp; Reflect II"
+        desc: "Small in duration, vast in witness—Deep Time, slowness, and expanding maturity."
+      - target: ch15
+        kicker: "Part V Thermodynamics"
+        title: "The Paradox of Irreversibility"
+        desc: "Why entropy climbs relentlessly from the smooth Big Bang toward Heat Death."
+      - target: ch22
+        kicker: "Part VII Horizon"
+        title: "Six Epochs of Immortality"
+        desc: "What happens if a conscious life actually endures across geological and cosmic ages?"
+    footer_label: "CHAPTER 07 • PROTON DECAY, IRON STARS &amp; HEAT DEATH"

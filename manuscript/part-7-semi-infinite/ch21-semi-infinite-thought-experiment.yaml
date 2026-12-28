@@ -1,0 +1,156 @@
+pages:
+  - id: ch21
+    type: chapter_hero
+    theme: theme-p7
+    vernier:
+      pos: 0.91
+      label: "CH. 21 • [t₀, ∞)"
+    running_left: "PART VII • CHAPTER 21"
+    running_right: "FROM GROUNDHOG DAY TO UNBOUNDED ASCENT"
+    ch_num: "21"
+    title: "From Groundhog Day<br/>to Unbounded Ascent"
+    deck: "Formalizing the semi-infinite ray [t₀, ∞): born at a definite earthly hour with parents, childhood, and a native century, yet waking into a future that never closes."
+    left_paragraphs:
+      - "Most meditations on eternity picture either a timeless realm frozen outside clocks or a beginningless line stretching infinitely backward as well as forward. Yet neither geometry feels remotely human. Human beings are creatures with birthdays. We begin inside a particular language, a remembered kitchen, a first heartbreak, and a specific turn of history. What happens if we keep that authentic beginning—call it <strong>t₀</strong>—and erase only the finish line?"
+      - "Mathematicians call the interval <strong>[t₀, ∞)</strong> a <em>semi-infinite ray</em>. It possesses an anchored origin yet no terminal boundary. Thought experiments about such a life are not idle escapism; they act like a particle accelerator for human psychology. By removing the deadline of death, we expose what truly powers our ambition, our hurry, our tenderness, and our moral growth."
+    pullquote:
+      text: "“All static, dead, concepts are potentially evil.”"
+      cite: "The Urantia Book • Paper 118"
+    right_paragraphs:
+      - "Modern imagination has explored this ray through three remarkably distinct lenses: the repeating closed loop of Harold Ramis and Danny Rubin’s <em>Groundhog Day</em> (1993), the stark secular canvas of open-ended linear survival across shifting centuries, and the progressive cosmic ascent framed in <em>The Urantia Book</em> (1955)."
+      - "Placing all three lenses side by side reveals a startling convergence. Whether time loops inside one snowy February morning or unfolds across galactic eons, possessing unlimited hours does not automatically produce wisdom or boredom—it strips away disguise and asks what a soul chooses when hurry falls silent."
+    metrics:
+      - value: "[t₀, ∞)"
+        label: "The semi-infinite ray: definite mortal birth with an unbounded future"
+        gold: false
+      - value: "10,000 yr"
+        label: "Danny Rubin’s original screenplay estimate for Phil Connors’ time loop"
+        gold: false
+      - value: "3 Lenses"
+        label: "Closed-loop crucible, linear survival, and evolutionary cosmic ascent"
+        gold: true
+      - value: "Paper 118"
+        label: "The Urantia Book’s philosophical synthesis of time, maturity, and growth"
+        gold: true
+    footer_label: "CHAPTER 21 • THE SEMI-INFINITE THOUGHT EXPERIMENT"
+
+  - id: ch21-three-lenses
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.915
+      label: "GEOMETRIES"
+    running_left: "CHAPTER 21 • SECTION 21.1"
+    running_right: "GEOMETRY OF ETERNITY VS. SEMI-INFINITY"
+    kicker: "Section 21.1"
+    title: "The Geometry of Eternity vs. Semi-Infinity"
+    lead: "Why a mind anchored to a real starting hour inhabits a fundamentally different universe from timelessness or two-way infinity."
+    cols:
+      left:
+        - dropcap: true
+          text: "Confusion about immortality begins with sloppy geometry. Classical theology often defined eternity as <strong>timelessness</strong>—what Boethius called the simultaneous possession of illimitable life, standing altogether outside before and after. By contrast, cosmological speculation sometimes imagines <strong>two-way infinity (−∞, +∞)</strong>, a line with neither sunrise nor sunset. Neither shape resembles a biography."
+        - text: "A human life begins as a tight closed segment <strong>[t₀, t₁]</strong>—roughly eighty orbits of Earth, or four thousand weeks. Because both endpoints are fixed, every childhood summer, career detour, and late-night conversation acquires the sharp framing of a photograph cropped at the edges."
+      right:
+        - text: "Now unfasten only the right-hand boundary. On the <strong>semi-infinite ray [t₀, +∞)</strong>, you still carry a genuine birthplace, a mother tongue, and an inaugural century—yet death never arrives. Unlike a timeless deity, you experience sequence, surprise, effort, and memory. Unlike a beginningless being, you always remember what it felt like to be small, ignorant, and young."
+        - text: "That asymmetry matters profoundly. Between the closed repeating loop of <em>Groundhog Day</em> and the open ray of endless history lies a single decisive pivot: whether the external world resets at dawn or accumulates every consequence alongside your own evolving character."
+    svg_bottom: ch21_semi_infinite_ray
+    footer_label: "SECTION 21.1 • FIVE GEOMETRIES OF DURATION"
+
+  - id: ch21-groundhog-alchemy
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.92
+      label: "GROUNDHOG DAY"
+    running_left: "CHAPTER 21 • SECTION 21.2"
+    running_right: "THE GROUNDHOG DAY CRUCIBLE"
+    kicker: "Section 21.2"
+    title: "The Groundhog Day Crucible"
+    lead: "How a comic screenplay about a cynical weatherman trapped on February second became modern culture’s sharpest laboratory of endless time."
+    cols:
+      left:
+        - subhead: "Danny Rubin’s Ten-Thousand-Year Concept"
+          text: "When screenwriter <strong>Danny Rubin</strong> drafted <em>Groundhog Day</em> (directed by Harold Ramis, 1993), he originally imagined arrogant broadcaster Phil Connors enduring roughly <strong>ten thousand years</strong> inside repeating February second in Punxsutawney, Pennsylvania—later left hauntingly ambiguous as decades in the finished film. Stripped of tomorrow, Phil undergoes an unmistakable seven-stage psychological metamorphosis."
+        - text: "First comes bewildered <strong>disbelief</strong>, followed rapidly by reckless <strong>hedonism</strong>—bingeing pastries, stealing an armored-car cash bag, exploiting consequence-free appetite. Next arrives calculating <strong>manipulation</strong>, as Phil rehearses conversations like chess openings to seduce producer Rita Hanson. When every scheme collapses at dusk, he plunges into <strong>nihilistic despair</strong> and repeated suicide—only to wake again to Sonny and Cher at 6:00 AM."
+      right:
+        - subhead: "Mastery, Empathy—and When Consequences Stick"
+          text: "Only after hitting bottom does Phil cross the threshold into <strong>acceptance</strong>, then quiet <strong>artistic mastery</strong>: spending uncounted mornings learning jazz piano, French poetry, and ice sculpture purely for the luminous joy of craft. At last his gaze turns outward into <strong>selfless empathy</strong>—catching a falling boy, repairing a flat tire, comforting an elderly man he cannot save."
+        - text: "Yet now lift the 6:00 AM reset and step onto the true semi-infinite ray <strong>[t₀, +∞)</strong>. Everything intensifies. Cruelty no longer evaporates at midnight; every promise, betrayal, and invention embeds itself permanently into history. Skills compound across eras, yet friendships age, dialects mutate, and cities turn to rubble beneath your shoes."
+    linen_band:
+      brass: true
+      kicker: "Moral Alchemy • Closed Loop vs. Open Linear Ray"
+      prose: "In <em>Groundhog Day</em>, the town functions like a frictionless training simulator: the scenery resets while only <strong>inner character</strong> accumulates. On an open semi-infinite timeline, reality pushes back forever. Consequences endure, reputations echo across generations, and moral awakening cannot stop at perfecting one snowy town—it must learn to move with a living, aging world."
+      cite: "Synthesizing Danny Rubin’s original screenplay arc (1993) with open-ended temporal ethics"
+    full_table:
+      title: "Phil Connors’ Seven-Stage Crucible • Loop Reset vs. Irreversible Ray"
+      headers:
+        - "Stage"
+        - "Punxsutawney Loop (Resets 06:00)"
+        - "Open Semi-Infinite Ray [t₀, +∞)"
+      rows:
+        - - "1–2 · Disbelief & Hedonism"
+          - "Consequence-free bingeing, theft & reckless appetite"
+          - "Debt, injury & reputation compound across decades"
+        - - "3–4 · Manipulation & Despair"
+          - "Rehearsed seduction fails; nihilistic suicide resets"
+          - "Betrayal scars living witnesses; despair must be faced"
+        - - "5–6 · Acceptance & Mastery"
+          - "Piano, French poetry & ice sculpture purely for craft"
+          - "Centuries of polymathy advancing alongside history"
+        - - "7 · Selfless Empathy"
+          - "Serving neighbors on one winter day breaks the spell"
+          - "Intergenerational stewardship across rising civilizations"
+    footer_label: "SECTION 21.2 • THE GROUNDHOG DAY CRUCIBLE"
+
+  - id: ch21-urantia-vestibule
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.925
+      label: "PAPER 118"
+    running_left: "CHAPTER 21 • SECTION 21.3"
+    running_right: "MORTAL BIRTH AS A VESTIBULE"
+    kicker: "Section 21.3"
+    title: "Mortal Birth as a Vestibule: The Urantia Perspective"
+    lead: "A third philosophical lens reframing time not as an enemy of meaning, but as an insulating arena crafted for free-will becoming."
+    cols:
+      left:
+        - text: "Alongside secular fiction and analytic philosophy stands a remarkably structured twentieth-century cosmological synthesis: <strong><em>The Urantia Book</em></strong> (1955, notably Papers 12, 47, 112, 118, and 130). Rather than treating endless life as a static afterlife or an endless loop of mortal routine, it casts our brief earthly beginning at <strong>t₀</strong> as the opening <strong>“vestibule”</strong> (Paper 112:0.1) to an unending evolutionary career."
+        - text: "In this framework, time and space form a conjoined <strong>“insulating medium”</strong> (Paper 118:9.1) allowing finite beings to coexist with infinity and exercise genuine moral freedom. Without sequence, choice could not unfold: <em>“Without time sensitivity, no evolutionary creature could possibly perceive the relations of sequence”</em> (Paper 12:5)."
+      right:
+        - text: "Crucially, this vision rejects static immortality as fiercely as any modern skeptic. Because <em>“all static, dead, concepts are potentially evil”</em> (Paper 118), survival across the Mansion Worlds and cosmic spheres is pictured not as eternal leisure, but as perpetual curriculum—an open horizon of discovery, spiritual refinement, and expanding service."
+        - text: "Whether a reader approaches this text as spiritual cosmology or philosophical metaphor, its architectural insight sharpens our thought experiment: endless time only turns hollow when the universe stops growing or the traveler stops changing."
+    full_table:
+      title: "Three Lenses on the Semi-Infinite Ray [t₀, +∞)"
+      headers:
+        - "Lens & Anchor"
+        - "Time Geometry"
+        - "Engine of Growth"
+        - "Core Tension & Insight"
+      rows:
+        - - "Closed Loop"
+          - "Repeating 24-hr cycle (Feb 2)"
+          - "Internal craft & empathy"
+          - "<em>Groundhog Day</em> (1993): world resets; only character deepens."
+        - - "Secular Linear"
+          - "Open ray [t₀, +∞) in history"
+          - "Repeatable joys & reinvention"
+          - "Williams, Beauvoir, Borges, Fischer: tedium, grief & memory ceilings."
+        - - "Cosmic Ascent"
+          - "Progressive ray + widening horizons"
+          - "Subtotals & expanding perception"
+          - "<em>The Urantia Book</em> (1955): mortal birth as vestibule to unending growth."
+    xrefs:
+      - kicker: "Continue to Chapter 22"
+        title: "Six Epochs of an Immortal Mind"
+        target: ch22
+        desc: "Follow the human psyche from year 30 through millennia into cosmic deep time."
+      - kicker: "Jump to Epilogue"
+        title: "Why Finitude Makes Us Human"
+        target: ch23
+        desc: "Return from infinity to the luminous arithmetic of four thousand mortal weeks."
+      - kicker: "Revisit Part II"
+        title: "Pause & Reflect II: Time Governor"
+        target: reflect-2
+        desc: "See how geological slowness cushions growth across planetary deep time."
+    footer_label: "SECTION 21.3 • THREE LENSES ON SEMI-INFINITY"

@@ -1,0 +1,163 @@
+pages:
+  - id: ch03
+    type: chapter_hero
+    theme: theme-p1
+    vernier:
+      pos: 0.22
+      label: "9.19 GHZ • ATOMIC"
+    running_left: "PART I • CAPTURING THE RIVER"
+    running_right: "CHAPTER 03"
+    ch_num: "03"
+    title: "Crystals, Atoms,<br/>Lattices &amp; Nuclei"
+    deck: "In one breathtaking century, humanity abandoned swinging brass and spinning planets for vibrating quartz crystals, microwave atoms, optical laser cages, and the atomic nucleus itself."
+    left_paragraphs:
+      - "In <strong>1927</strong>, Bell Labs engineers <strong>Warren Marrison</strong> and <strong>J. W. Horton</strong> replaced swinging metal with a sliver of electrified crystal. Driven by the <strong>piezoelectric effect</strong>, quartz rings cleanly at tens of thousands of cycles per second—modern wristwatches slice a tiny tuning fork cut to <strong>32,768 Hz</strong> (2<sup>15</sup> Hz), high enough to stay silent to human ears yet cleanly halved fifteen times by a microchip into one crisp pulse per second. Quartz immediately revealed a startling secret: Earth’s own daily spin wobbled unpredictably by milliseconds."
+      - "Nature offered an unaging pendulum inside every atom. In <strong>1955</strong>, physicists <strong>Louis Essen</strong> and <strong>Jack Parry</strong> at Britain’s National Physical Laboratory (NPL) built <em>Caesium I</em>, locking microwave radio waves onto an electron spin-flip inside Caesium-133 atoms—keeping time to one second in three hundred years. In <strong>1967</strong>, the 13th CGPM formally divorced the SI second from astronomy, fixing it at <strong>9,192,631,770 oscillations</strong> of Caesium-133—the very lineage of NPL atomic standard showcased alongside NPL metrologist <strong>Setnam Shemar</strong> and Professor <strong>Jim Al-Khalili</strong> during the December 2026 Royal Institution Christmas Lectures."
+    pullquote:
+      text: "“We are witnessing the death of the astronomical second and the birth of atomic time—a ruler forged inside quantum mechanics itself.”"
+      cite: "— Louis Essen, National Physical Laboratory (1955–1967)"
+    right_paragraphs:
+      - "Yet nine billion ticks per second proved merely the opening rung of quantum horology. By trading microwaves for visible laser light—and, in October 2026, locking lasers directly onto a thorium atomic nucleus—physicists have pushed precision to the nineteenth decimal place, crafting clocks that would lose less than one second across three cosmic lifetimes."
+    metrics:
+      - value: "32,768 Hz"
+        label: "Wristwatch quartz tuning-fork frequency (2<sup>15</sup> cycles per second)"
+        gold: false
+      - value: "9.19 GHz"
+        label: "1967 SI Caesium-133 microwave second (9,192,631,770 Hz)"
+        gold: true
+      - value: "429 THz"
+        label: "Strontium-87 optical lattice frequency (~46,000&times; finer ticks than Cs)"
+        gold: false
+      - value: "1 s / 40 Gyr"
+        label: "Modern JILA/NIST Sr-87 stability (8.1 &times; 10<sup>&minus;19</sup>, ~3&times; age of universe)"
+        gold: true
+    footer_label: "CHAPTER 03 • CRYSTALS, ATOMS, LATTICES & NUCLEI"
+
+  - id: ch03-optical-specimen
+    type: specimen_dark
+    theme: theme-p1
+    vernier:
+      pos: 0.16
+      label: "429 THZ • SR-87"
+    running_left: "SPECIMEN 3.1 • FEATURED SPOTLIGHT"
+    running_right: "OPTICAL LATTICE HOROLOGY • 2001 – 2026"
+    kicker: "Splitting Seconds by a Quadrillion"
+    title: "The Strontium-87 Optical Lattice Clock"
+    subtitle: "Conceived by Hidetoshi Katori in 2001, intersecting laser beams weave a weightless “optical egg carton” that suspends thousands of ultracold strontium atoms—ticking 429 trillion times each second."
+    plate: ch03_lattice
+    plate_alt: "Translucent octagonal fused-silica ultra-high-vacuum glass cell encircled by wound copper magnetic coils, with crisscrossing red and blue laser beams forming a glowing diamond optical lattice trapping a cyan cloud of ultracold strontium atoms at center"
+    svg: ch03_optical_lattice_callouts
+    footnote_left: "<strong>The Magic-Wavelength Trick.</strong> Trapping an atom with intense laser light normally warps its internal energy levels. Katori discovered a precise “magic wavelength” (<strong>813 nm</strong> for Strontium-87) that shifts both clock states identically—canceling trap distortion to zero while letting thousands of atoms tick in parallel."
+    footnote_right: "<strong>More Steadfast Than the Cosmos.</strong> Already by 2015, optical lattice clocks crossed one second of drift in 15 billion years—outlasting the 13.787-billion-year universe. By 2024–2026, JILA/NIST, NPL, PTB, RIKEN, and USTC pushed stability to <strong>1 second in 30–40 billion years</strong>."
+    footer_label: "SPECIMEN 3.1 • STRONTIUM-87 OPTICAL LATTICE CLOCK"
+
+  - id: ch03-optical-physics
+    type: editorial_spread
+    theme: theme-p1
+    vernier:
+      pos: 0.16
+      label: "8.1E-19 • OPTICAL"
+    running_left: "PART I • CAPTURING THE RIVER"
+    running_right: "3.2 • SPLITTING SECONDS BY A QUADRILLION"
+    kicker: "Section 3.2"
+    title: "Splitting Seconds by a Quadrillion"
+    lead: "Jumping from microwave radio waves to visible laser light multiplies a clock’s ruler marks nearly fifty-thousandfold—turning timekeepers into gravity sensors."
+    cols:
+      left:
+        - text: "Why does an optical lattice clock outclass even the finest Caesium-133 atomic fountain by two to three orders of magnitude? Think of measuring a hair with a yardstick versus a micrometer. Caesium’s microwave transition ticks at <strong>9.19 billion Hz</strong>; Strontium-87’s forbidden red optical transition (698 nm) ticks at <strong>429,228,004,229,873 Hz</strong>—dividing every second into nearly <strong>46,700 times finer graduations</strong>. Simultaneously interrogating tens of thousands of trapped atoms slashes quantum projection noise through massive parallel averaging."
+      right:
+        - text: "Between 2024 and 2026, optical clocks leapt from boutique laboratory miracles toward global infrastructure. JILA/NIST achieved a systematic uncertainty of <strong>8.1 &times; 10<sup>&minus;19</sup></strong> (~1 second in 40 billion years); in April 2025, Japan’s RIKEN and Shimadzu unveiled the world’s first commercial optical lattice clock; and in March 2026, USTC in Hefei reported a transportable strontium lattice steady to ~1 second in 30 billion years. At 10<sup>&minus;19</sup> precision, lifting a clock by <strong>one millimeter</strong> measurably speeds its tick via Einstein’s gravitational redshift—enabling <em>relativistic geodesy</em> to track sea-level rise and underground magma."
+    linen_band:
+      kicker: "Under the Hood • Microwave vs. Optical vs. Nuclear Rulers"
+      prose: "Higher tick frequency <strong>f</strong> and narrower spectral linewidth tighten fractional stability proportionally. Moving from microwave Caesium-133 to optical Strontium-87 multiplies tick frequency 46,700&times;; moving onward to vacuum-ultraviolet Thorium-229 multiplies frequency another 4.7&times; while locking inside the shielded atomic nucleus."
+      math_lines:
+        - "<span class='m-accent'>Cs-133:</span> &nbsp;9.19 GHz &nbsp;|&nbsp; ~3.3 cm &nbsp;|&nbsp; ~10<sup>&minus;16</sup>"
+        - "<span class='m-accent'>Sr-87:</span> &nbsp;&nbsp;429 THz &nbsp;&nbsp;|&nbsp; 698 nm &nbsp;&nbsp;|&nbsp; 8.1&times;10<sup>&minus;19</sup>"
+        - "<span class='m-accent'>Th-229:</span> &nbsp;2.02 PHz &nbsp;|&nbsp; 148 nm &nbsp;&nbsp;|&nbsp; ~10<sup>&minus;20</sup>–10<sup>&minus;21</sup>*"
+      cite: "*Projected ultimate Th-229 stability. Refs: Aeppli et al., PRL (2024); USTC, Metrologia (Mar 2026); RIKEN (Apr 2025)."
+    full_table:
+      title: "Leading Optical &amp; Quantum Reference Clocks Around the World (2024 – 2026)"
+      headers:
+        - "Laboratory / Group"
+        - "Clock Architecture"
+        - "Fractional Accuracy"
+        - "Cosmic Equivalent &amp; Milestone"
+      rows:
+        - ["JILA / NIST (USA)", "Strontium-87 optical lattice", "8.1 &times; 10<sup>&minus;19</sup>", "~1 s in 40 Gyr (~3&times; universe age); 1 mm redshift"]
+        - ["USTC Hefei (China)", "Strontium-87 lattice (Mar 2026)", "~1.0 &times; 10<sup>&minus;18</sup>", "~1 s in 30 Gyr; field-ready metrological grade"]
+        - ["PTB (Germany) &amp; NPL (UK)", "Sr-87 &amp; Yb<sup>+</sup> optical network", "~1–2 &times; 10<sup>&minus;18</sup>", "Fiber-linked European relativistic geodesy"]
+        - ["RIKEN / U. Tokyo (Japan)", "Sr-87 lattice (Apr 2025)", "~1 &times; 10<sup>&minus;18</sup>", "World’s first commercial optical lattice clock"]
+    footer_label: "CHAPTER 03 • OPTICAL LATTICE PHYSICS & GEODESY"
+
+  - id: ch03-nuclear-2026
+    type: editorial_spread
+    theme: theme-p1
+    vernier:
+      pos: 0.15
+      label: "TH-229 • 2026 FRONTIER"
+    running_left: "PART I • CAPTURING THE RIVER"
+    running_right: "3.3 • NUCLEAR CLOCKS, CONTINUOUS UTC & LUNAR TIME"
+    kicker: "Section 3.3"
+    title: "The 2026 Frontier: Nuclear Clocks, Continuous UTC &amp; Lunar Time"
+    lead: "In October 2026, two historic milestones transformed horology in a single month: lasers locked onto an atomic nucleus, and nations voted to end the leap second."
+    cols:
+      left:
+        - subhead: "Locking Lasers onto an Atomic Nucleus"
+          text: "Even the finest optical lattice clocks rely on outer electrons, which remain vulnerable to stray electric and magnetic fields. Deep inside the atom lies a far sturdier pendulum: the <strong>atomic nucleus</strong>, 100,000 times smaller and tightly shielded by its electron shell. Most nuclear transitions demand violent gamma rays far beyond any laser—except one cosmic fluke. The isotope <strong>Thorium-229</strong> possesses an anomalously low-energy nuclear isomer state at just <strong>8.4 electron-volts</strong> (148 nm vacuum-ultraviolet light). In <strong>October 2026</strong>, teams at <strong>TU Wien</strong> and <strong>JILA</strong> reported in <em>Nature</em> the first functional <strong>Thorium-229 optical nuclear clocks</strong>—trapping trillions of nuclei inside solid calcium-fluoride crystals, earning <em>Physics World</em>’s 2026 Breakthrough of the Year and opening a path toward <strong>10<sup>&minus;20</sup>–10<sup>&minus;21</sup></strong> precision capable of testing whether nature’s fundamental constants slowly drift."
+      right:
+        - subhead: "Ending Leap Seconds &amp; Timing the Moon"
+          text: "That same month, on <strong>October 15, 2026</strong>, delegates at the <strong>28th General Conference on Weights and Measures (CGPM)</strong> in Versailles passed Resolution 5, formally abolishing the disruptive leap second. Since 1972, twenty-seven positive leap seconds had been manually inserted into UTC (leaving International Atomic Time 37 seconds ahead of UTC) to keep atomic clocks within 0.9 seconds of Earth’s erratic rotation—repeatedly crashing airline, trading, and satellite networks. Taking effect <strong>May 20, 2027</strong>, <strong>Continuous UTC</strong> widens the permitted offset <code>|UT1 &minus; UTC|</code> to <strong>3,600 seconds (1 hour)</strong>, securing smooth atomic time for centuries. Meanwhile, looking ahead to Artemis bases and the planned <strong>2030 optical redefinition of the SI second</strong>, the CGPM mandated <strong>Coordinated Lunar Time</strong>—essential because weaker lunar gravity causes clocks on the Moon to tick <strong>56 to 58 microseconds faster every single day</strong> than clocks on Earth."
+    linen_band:
+      brass: true
+      kicker: "October 2026 Metrological Watershed — Key Figures"
+      stats:
+        - val: "8.4 eV"
+          lbl: "Th-229 nuclear isomer energy (148 nm VUV laser)"
+          color: "var(--p6)"
+        - val: "20 May 2027"
+          lbl: "Continuous UTC launches (28th CGPM Res. 5)"
+          color: "var(--p1)"
+        - val: "3,600 s"
+          lbl: "New max |UT1 − UTC| tolerance (replaces 0.9 s)"
+          color: "var(--ink)"
+        - val: "+56–58 µs/d"
+          lbl: "Faster lunar clock tick rate due to lower gravity"
+          color: "var(--p4)"
+        - val: "2030"
+          lbl: "Target 29th CGPM optical SI second redefinition"
+          color: "var(--p2)"
+    xrefs:
+      - target: ch03-precision-atlas
+        kicker: "Next Page →"
+        title: "5,000-Year Precision Ladder"
+        desc: "Visualizing twenty orders of horological progress from Egyptian shadows to Thorium-229."
+      - target: ch14
+        kicker: "Gravity & Clocks →"
+        title: "Ch. 14: Gravity Bends Time"
+        desc: "Why 1 millimeter on Earth—and weaker gravity on the Moon—physically alters clock rates."
+      - target: reflect-1
+        kicker: "Pause & Reflect →"
+        title: "Pause & Reflect I"
+        desc: "Stepping back from nineteen decimal places to ask what uniform precision gave us—and cost us."
+    footer_label: "CHAPTER 03 • 2026 NUCLEAR CLOCKS & CONTINUOUS UTC"
+
+  - id: ch03-precision-atlas
+    type: visual_atlas
+    theme: theme-p1
+    vernier:
+      pos: 0.16
+      label: "20 ORDERS • LADDER"
+    running_left: "PART I • VISUAL SHOWCASE ATLAS"
+    running_right: "FIVE MILLENNIA OF CLOCK PRECISION"
+    kicker: "Part I Visual Atlas"
+    title: "The 5,000-Year Precision Ladder"
+    key_html: "<strong>20 Orders</strong> of Magnitude<br/>1500 BCE &rarr; Oct 2026"
+    svg_main: ch03_precision_ladder
+    bottom_notes:
+      - head: "Every Leap Changed the Oscillator"
+        body: "Precision never climbed smoothly by polishing old gears: each multi-order breakthrough replaced the physical rhythm itself—from falling water to gravity pendulums, hairsprings, piezoelectric quartz, microwave atoms, optical light, and atomic nuclei."
+      - head: "Crossing the Cosmic Threshold"
+        body: "Below 2.3 × 10<sup>&minus;18</sup> s/s (dashed brass horizon), a clock drifts by less than one second over the entire 13.787-billion-year history of the universe—a boundary first crossed by strontium optical lattices in 2015 and tripled by 2026."
+      - head: "When Clocks Outgrow the Planet"
+        body: "Once clocks surpassed Earth’s spinning stability in 1927, horology flipped its foundation: today Earth no longer tells our clocks the time—optical and nuclear clocks measure Earth’s wobbles, tides, and gravitational field."
+    footer_label: "PART I ATLAS • THE 5,000-YEAR PRECISION LADDER"

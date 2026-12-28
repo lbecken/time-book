@@ -1,0 +1,124 @@
+pages:
+  - id: ch20
+    type: chapter_hero
+    theme: theme-p6
+    vernier:
+      pos: 0.35
+      label: "CAUSALITY"
+    running_left: "PART VI  •  BENDING THE RIVER"
+    running_right: "CHAPTER 20"
+    ch_num: "20"
+    title: "Paradoxes &amp; the<br/>Guardians of Causality"
+    deck: "If closed time loops existed, logic itself would face mutiny—forcing physicists to choose among self-consistent loops, branching multiverses, and nature’s own chronology police."
+    left_paragraphs:
+      - "Whenever human imagination opens a door into yesterday, paradox rushes through first. Step back in time and accidentally prevent your own grandparents from meeting, and you erase the very lineage that produced your birth—meaning you could never have climbed into the time machine to interfere in the first place. Known since the 1940s as the <strong>Grandfather Paradox</strong>, this blunt logical self-destruction seems to slam the door on backward time travel."
+      - "Yet an eerier sibling lurks right beside it: the <strong>Bootstrap (or Ontological) Paradox</strong>, where no logical contradiction occurs at all, yet information appears out of nowhere. Carry a printed copy of Shakespeare’s Complete Works back to Elizabethan London, hand it to a young playwright, and watch him publish <em>Hamlet</em> word for word. Every causal link fits smoothly—yet who actually wrote the play?"
+    pullquote:
+      text: "“The laws of physics do not allow the appearance of closed timelike curves—making the world safe for historians.”"
+      cite: "Stephen Hawking, Chronology Protection Conjecture (1992)"
+    right_paragraphs:
+      - "Rather than shrugging off these riddles as parlor puzzles, theoretical physicists in the <strong>1980s</strong> and <strong>1990s</strong> translated them into crisp equations—using colliding billiard balls, quantum circuits, and semiclassical vacuum fields. Their investigations crystallized into <strong>three bold scientific verdicts</strong>, capped by Stephen Hawking’s unforgettable <strong>2009</strong> champagne party for time travelers."
+    metrics:
+      - value: "1980s"
+        label: "Igor Novikov formulates the Self-Consistency Principle for time loops"
+        gold: false
+      - value: "1991"
+        label: "David Deutsch resolves quantum CTC paradoxes via Many-Worlds branching"
+        gold: true
+      - value: "1992"
+        label: "Stephen Hawking proposes the Chronology Protection Conjecture"
+        gold: true
+      - value: "2009"
+        label: "Hawking hosts a champagne reception for time travelers; nobody arrives"
+        gold: false
+    footer_label: "CHAPTER 20  •  PARADOXES & THE GUARDIANS OF CAUSALITY"
+
+  - id: ch20-grandfather-bootstrap
+    type: editorial_spread
+    theme: theme-p6
+    vernier:
+      pos: 0.34
+      label: "PARADOX"
+    running_left: "CHAPTER 20  •  PARADOXES & THE GUARDIANS OF CAUSALITY"
+    running_right: "SECTION 20.1"
+    kicker: "Section 20.1"
+    title: "Contradictions vs. Authorless Loops"
+    lead: "Replacing human free will with a simple rolling billiard ball exposes exactly where classical mechanics breaks—and where eerie self-consistency survives."
+    cols:
+      left:
+        - subhead: "The Grandfather Contradiction"
+        - text: "Human dramas tangle time travel with messy questions of psychology and free will. To strip the Grandfather Paradox down to pure physics, <strong>Kip Thorne</strong> and his Caltech students replaced the murderous grandchild with a frictionless <strong>billiard ball</strong> rolling across a table equipped with two desynchronized wormhole mouths."
+        - text: "Aim the ball straight into Mouth A so that its older self emerges from Mouth B a second earlier—positioned right across its own incoming path to knock the younger ball <em>away</em> from Mouth A! If the younger ball never enters Mouth A, the older ball can never exit Mouth B to block it. Classical physics appears to hit a brick wall: a simple initial push yields an impossible history."
+        - subhead: "The Bootstrap / Ontological Enigma"
+        - text: "Even when no contradiction strikes, closed loops conjure an unsettling thermodynamic ghost. Hand young Shakespeare his own Complete Works, or slip a blueprint for a time machine back to your younger self, and the manuscript circles eternally without a moment of creation—seemingly bypassing the creative entropy cost of authoring a sonnet or designing a machine from scratch."
+      right:
+        - pullquote:
+            text: "“We tried every angle to force the billiard ball into a paradox—and to our astonishment, nature always found a glancing blow.”"
+            cite: "Kip S. Thorne, on the Caltech Billiard-Ball Problem"
+        - subhead: "When a Glancing Blow Saves History"
+        - text: "Thorne’s team expected the billiard-ball setup to have <em>zero</em> valid physical solutions. Instead, careful calculation delivered a shock. For every seemingly paradoxical initial aim, an alternative <strong>self-consistent trajectory</strong> existed: the older ball emerges from Mouth B slightly off-center and delivers not a blocking head-on collision, but a <strong>gentle glancing blow</strong>—nudging its younger self onto the exact revised angle into Mouth A required to produce that very same glancing strike!"
+        - text: "Stranger still, the equations often yielded <em>multiple</em> self-consistent solutions for a single starting push—one where the ball sails calmly past both mouths, another where it loops once, even solutions where it strikes itself twice. Classical determinism itself began to fracture, handing the verdict over to three rival theories of quantum and gravitational causality."
+    linen_band:
+      brass: true
+      kicker: "Taxonomy of Temporal Loops  •  Two Distinct Families of Paradox"
+      prose: "<strong>Logical Impossibility vs. Uncaused Information:</strong> The <em>Grandfather Paradox</em> creates an inconsistent truth value (<em>A</em> implies not-<em>A</em>), which no single classical timeline can host. The <em>Bootstrap Paradox</em> is logically consistent (<em>A</em> causes <em>A</em>), yet creates authorless “free-lunch” information that clashes sharply with thermodynamic entropy."
+    footer_label: "SECTION 20.1  •  CONTRADICTIONS VS. AUTHORLESS LOOPS"
+
+  - id: ch20-resolutions
+    type: editorial_spread
+    theme: theme-p6
+    vernier:
+      pos: 0.15
+      label: "QUANTUM"
+    running_left: "CHAPTER 20  •  PARADOXES & THE GUARDIANS OF CAUSALITY"
+    running_right: "SECTION 20.2"
+    kicker: "Section 20.2"
+    title: "Three Scientific Verdicts"
+    lead: "From self-editing timelines to branching quantum worlds and self-destructing wormholes, modern physics offers three disciplined answers to time’s ultimate riddle."
+    cols:
+      left:
+        - text: "<strong>1. Novikov’s Self-Consistency Principle (1980s):</strong> Russian astrophysicist <strong>Igor Novikov</strong> proposed that if CTCs exist, local laws of physics assign strictly <em>zero probability</em> to inconsistent histories. Just as the billiard ball finds a glancing strike, any would-be assassin traveling back to undo their own birth would invariably slip on a banana peel, misfire, or discover their interference actually caused the event they meant to stop. History happens only once."
+        - text: "<strong>2. Deutsch’s Quantum CTCs &amp; Many-Worlds (1991):</strong> Oxford quantum-computing pioneer <strong>David Deutsch</strong> analyzed qubits looping through wormholes and discovered that quantum mechanics dissolves the Grandfather Paradox effortlessly. Under Everett’s Many-Worlds view, stepping backward transfers the traveler into a <em>parallel quantum branch</em> where they can alter events freely without erasing their original birthplace."
+      right:
+        - text: "<strong>3. Hawking’s Chronology Protection Conjecture (1992):</strong> Yet <strong>Stephen Hawking</strong> suspected nature avoids both constrained free will and multiverse detours by outlawing macroscopic time machines altogether. Combining General Relativity with quantum field theory, Hawking analyzed what happens to ordinary quantum vacuum fluctuations the instant two wormhole mouths approach the threshold of forming a Closed Timelike Curve."
+        - text: "Long before any astronaut can dive inside, stray virtual photons slip through the throat, emerge moments earlier, re-enter the mouth, and pile atop themselves in an infinite relativistic feedback loop—turning the doorway into a searing wall of radiation that slams history shut."
+    svg_bottom: ch20_paradox_matrix
+    footer_label: "SECTION 20.2  •  THREE SCIENTIFIC VERDICTS"
+
+  - id: ch20-hawking-party
+    type: editorial_spread
+    theme: theme-p6
+    vernier:
+      pos: 0.08
+      label: "CAUCHY"
+    running_left: "CHAPTER 20  •  PARADOXES & THE GUARDIANS OF CAUSALITY"
+    running_right: "SECTION 20.3"
+    kicker: "Section 20.3"
+    title: "Making the World Safe for Historians"
+    lead: "Quantum vacuum back-reaction acts as spacetime’s automatic circuit breaker—backed by the most charming empirical test in modern physics."
+    cols:
+      left:
+        - subhead: "Death at the Cauchy Horizon"
+        - text: "Just as holding a microphone too close to a loudspeaker unleashes a deafening howl of acoustic feedback, bringing a wormhole’s mouths close enough to form a time loop creates an electromagnetic and gravitational feedback cavity across time itself. Each trip backward blue-shifts circulating quantum vacuum waves slightly higher in frequency."
+        - text: "Calculations by Kip Thorne, Sung-Won Kim, and Stephen Hawking showed that as the <strong>Cauchy horizon</strong> forms, the renormalized quantum stress–energy tensor diverges violently toward infinity within a Planck instant (~10<sup>&minus;43</sup> s)—vaporizing the exotic-matter throat before any macroscopic object could ever step into yesterday. Only a complete theory of <strong>quantum gravity</strong> can issue the absolute final ruling, yet nearly every semiclassical clue backs Hawking’s verdict."
+      right:
+        - pullquote:
+            text: "“I sat there a long time, but no one came. I have experimental evidence that time travel is not possible.”"
+            cite: "Stephen Hawking, on his June 28, 2009 Reception"
+        - subhead: "The Champagne Party Nobody Attended"
+        - text: "With characteristic British wit, Hawking decided not to rely solely on tensor calculus. On <strong>June 28, 2009</strong>, inside Gonville and Caius College at the University of Cambridge, he hosted an elegant champagne reception complete with hors d’oeuvres, balloons, and a banner reading <em>Welcome Time Travellers</em>."
+        - text: "Crucially, Hawking kept the gathering strictly secret until <em>after</em> it ended, printing engraved invitations with exact GPS coordinates and Greenwich timestamp only the following day—hoping they might survive in archival vaults for thousands of years until someone built a time machine and RSVP’d backward. Hawking waited politely amid chilled Krug champagne. The room remained empty. Whether barred by Hawking’s vacuum firewall or the unbreakable <em>t</em> &ge; <em>t</em><sub>0</sub> horizon, the river of time flows steadily onward—leading us into our final frontier: if we cannot turn time backward, what would it mean to live inside it forever?"
+    xrefs:
+      - kicker: "Part VI Meditation"
+        title: "Pause &amp; Reflect VI"
+        target: reflect-6
+        desc: "Why the impossibility of erasing yesterday lends human choices their quiet dignity."
+      - kicker: "Final Part"
+        title: "Part VII: Semi-Infinite Life"
+        target: part-7
+        desc: "Born at a definite moment, yet never dying—exploring eternity from the inside."
+      - kicker: "Quantum Gravity Link"
+        title: "Quantum Time &amp; Gravity"
+        target: ch17
+        desc: "Where the final verdict on Hawking’s Chronology Protection Conjecture ultimately waits."
+    footer_label: "SECTION 20.3  •  MAKING THE WORLD SAFE FOR HISTORIANS"

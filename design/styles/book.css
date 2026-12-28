@@ -1460,3 +1460,240 @@ a {
   color: var(--muted);
 }
 .colophon-box strong { color: var(--ink); }
+
+/* ==========================================================================
+   FULL-BOOK EXTENSION: SEVEN PART THEMES & UNIVERSAL SPREAD ARCHETYPES
+   ========================================================================== */
+.theme-p1 { --accent: var(--p1); }
+.theme-p2 { --accent: var(--p2); }
+.theme-p3 { --accent: var(--p3); }
+.theme-p4 { --accent: var(--p4); }
+.theme-p5 { --accent: var(--p5); }
+.theme-p6 { --accent: var(--p6); }
+.theme-p7 { --accent: var(--p7); }
+
+/* Panoramic Top-Third Feature Plate (Ch. 1, Ch. 13, Ch. 22) */
+.panorama-bleed-hero {
+  position: relative;
+  height: 92mm;
+  width: 100%;
+  overflow: hidden;
+  background: var(--obsidian);
+}
+.panorama-bleed-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+.panorama-caption-bar {
+  background: var(--obsidian);
+  color: #D8D4C9;
+  padding: 2.6mm 22mm 2.8mm 22mm;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.5pt;
+  line-height: 1.4;
+  border-bottom: 1.4pt solid var(--brass-light);
+}
+.panorama-caption-bar strong {
+  color: var(--brass-light);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 7.2pt;
+  margin-right: 4px;
+}
+.panorama-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.verso .panorama-body { padding: 7mm 18mm 14mm 23mm; }
+.recto .panorama-body { padding: 7mm 23mm 14mm 18mm; }
+.has-panorama .vernier-rail { top: 108mm; bottom: 20mm; }
+
+/* Universal Dark Floating Museum Specimen Stage (Harrison H4, Optical Lattice, Zircon, SCN Brain, Wormhole) */
+.specimen-stage {
+  position: relative;
+  width: 100%;
+  height: 164mm;
+  margin: 3mm 0 3.5mm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.specimen-photo {
+  width: 156mm;
+  height: 117mm;
+  object-fit: contain;
+  display: block;
+  -webkit-mask-image: radial-gradient(ellipse 48% 46% at 50% 50%, #000 72%, transparent 100%);
+  mask-image: radial-gradient(ellipse 48% 46% at 50% 50%, #000 72%, transparent 100%);
+}
+.specimen-photo.mask-wide {
+  width: 164mm;
+  height: 123mm;
+  -webkit-mask-image: radial-gradient(ellipse 49% 48% at 50% 50%, #000 76%, transparent 100%);
+  mask-image: radial-gradient(ellipse 49% 48% at 50% 50%, #000 76%, transparent 100%);
+}
+
+/* Compact Full-Book Table of Contents (All 7 Parts, 23 Chapters + 7 Reflects + Back Matter) */
+.toc-full .running-top { margin-bottom: 4.5mm; }
+.toc-full .contents-title { font-size: 34pt !important; margin-bottom: 1.2mm !important; }
+.toc-full .contents-deck { font-size: 11.2pt; margin-bottom: 4mm !important; }
+.toc-full .toc-columns { gap: 4mm 11mm; }
+.toc-full .toc-part-block { margin-bottom: 2.3mm; }
+.toc-full .toc-part-rule { height: 1.6pt; margin-bottom: 1.4mm; }
+.toc-full .toc-part-header { margin-bottom: 0.4mm; }
+.toc-full .toc-roman { font-size: 11pt; }
+.toc-full .toc-part-name { font-size: 9.8pt; }
+.toc-full .toc-part-q { font-size: 8.6pt; margin-bottom: 1.1mm; }
+.toc-full .toc-ch-row { padding: 0.85mm 0; font-size: 7.95pt; line-height: 1.32; }
+.toc-full .toc-ch-row:hover { color: var(--accent); }
+.toc-full .toc-reflect-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0.85mm 0;
+  border-top: 0.45pt dashed var(--rule);
+  font-family: 'DisplaySerif', serif;
+  font-style: italic;
+  font-size: 8.4pt;
+  line-height: 1.3;
+  color: var(--brass);
+}
+
+/* Inline Key Fact Callout Strip (Compact 3- or 4-column boxless strip) */
+.fact-strip-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6mm;
+  margin: 4mm 0;
+}
+.fact-strip-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5.5mm;
+  margin: 4mm 0;
+}
+.fact-strip-5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 4mm;
+}
+
+/* Editorial Subheadings inside Multi-Section Narrative Columns */
+.prose-subhead {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.6pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 3.8mm 0 1.6mm;
+  padding-top: 2mm;
+  border-top: 0.5pt solid var(--rule);
+}
+.prose-subhead:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+/* Back Matter: Glossary, Bibliography & Hyperlinked Index */
+.glossary-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm 10mm;
+}
+.glossary-entry {
+  padding-bottom: 2.6mm;
+  margin-bottom: 2.6mm;
+  border-bottom: 0.45pt solid var(--rule-faint);
+}
+.glossary-term {
+  font-family: 'BookSans', sans-serif;
+  font-size: 8.8pt;
+  font-weight: 700;
+  color: var(--ink);
+}
+.glossary-cat {
+  font-family: 'BookMono', monospace;
+  font-size: 7pt;
+  color: var(--brass);
+  margin-left: 6px;
+  text-transform: uppercase;
+}
+.glossary-def {
+  font-family: 'DisplaySerif', serif;
+  font-size: 9.8pt;
+  line-height: 1.44;
+  color: var(--ink-soft);
+  margin-top: 0.8mm;
+}
+
+.index-cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3mm 8mm;
+}
+.index-letter {
+  font-family: 'DisplaySC', serif;
+  font-size: 13pt;
+  color: var(--brass);
+  border-bottom: 0.8pt solid var(--ink);
+  margin: 2.8mm 0 1.4mm;
+  padding-bottom: 0.5mm;
+}
+.index-letter:first-child { margin-top: 0; }
+.index-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.9pt;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.index-row a { color: var(--accent); font-family: 'BookMono', monospace; font-size: 7.4pt; font-weight: 600; }
+
+/* Minimalist Obsidian Back Cover */
+.back-cover-inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 28mm 32mm 22mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle at 50% 35%, #141B2D 0%, #0A0D14 75%);
+  color: #EAE5DA;
+}
+.bc-emblem {
+  width: 34mm;
+  height: 34mm;
+  margin-bottom: 8mm;
+}
+.bc-blurb {
+  max-width: 140mm;
+  font-family: 'DisplaySerif', serif;
+  font-size: 12.2pt;
+  line-height: 1.66;
+  color: #DDD7CB;
+}
+.bc-blurb p { margin-bottom: 4.5mm; }
+.bc-meta {
+  width: 100%;
+  border-top: 0.5pt solid rgba(212, 175, 106, 0.3);
+  padding-top: 5mm;
+  display: flex;
+  justify-content: space-between;
+  font-family: 'BookMono', monospace;
+  font-size: 7.5pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #9E9B92;
+}
+

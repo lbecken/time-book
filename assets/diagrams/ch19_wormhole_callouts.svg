@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-label="Annotated anatomy of a Morris-Thorne traversable wormhole showing upper mouth, curved geodesic, exotic-matter throat, lower mouth, and spacetime sheet">
+<circle cx="392" cy="236" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="392" cy="236" r="2.6" fill="#FBF9F4"/>
+<polyline points="392,236 265,96 224,96" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="216" y="92" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">UPPER MOUTH A</text>
+<text x="216" y="108" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Spherical portal smoothly glued</text>
+<text x="216" y="122" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">to flat external spacetime (Region A)</text>
+<circle cx="498" cy="190" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="498" cy="190" r="2.6" fill="#FBF9F4"/>
+<polyline points="498,190 620,86 662,86" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="670" y="82" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">CURVED GEODESIC SHORTCUT</text>
+<text x="670" y="98" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Light &amp; travelers cross the throat</text>
+<text x="670" y="112" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">in moments vs. light-years outside</text>
+<circle cx="472" cy="305" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="472" cy="305" r="2.6" fill="#FBF9F4"/>
+<polyline points="472,305 634,298 666,298" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="674" y="294" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">EXOTIC-MATTER THROAT</text>
+<text x="674" y="310" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Negative energy density violates</text>
+<text x="674" y="324" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">ANEC, defying gravitational collapse</text>
+<circle cx="412" cy="368" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="412" cy="368" r="2.6" fill="#FBF9F4"/>
+<polyline points="412,368 260,512 224,512" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="216" y="508" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">LOWER MOUTH B</text>
+<text x="216" y="524" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Second mouth opening onto distant</text>
+<text x="216" y="538" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">space—or an earlier clock epoch</text>
+<circle cx="618" cy="415" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="618" cy="415" r="2.6" fill="#FBF9F4"/>
+<polyline points="618,415 658,512 682,512" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="690" y="508" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">EXTERNAL SPACETIME SHEET</text>
+<text x="690" y="524" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Ordinary long-way cosmos spanning</text>
+<text x="690" y="538" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">light-years between mouths A and B</text>
+</svg>

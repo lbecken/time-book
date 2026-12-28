@@ -1,0 +1,192 @@
+pages:
+  - id: ch06
+    type: plate_split_dark
+    theme: theme-p2
+    plate: siccar_point
+    plate_alt: "Geological cross-section of Hutton's angular unconformity at Siccar Point, Scotland"
+    kicker: "Plate 6.1 &bull; Hutton’s Unconformity, Siccar Point, Berwickshire, Scotland"
+    strata:
+      - num: "01"
+        title: "Silurian Greywacke (~435 Myr)"
+        desc: "Laid down flat on an ancient ocean floor, buried, compressed, and folded nearly vertical by colliding continents."
+      - num: "02"
+        title: "The 65-Myr Missing Chasm"
+        desc: "An entire mountain range rose and eroded flat—an unseen horizon where sixty-five million years vanished without rock."
+      - num: "03"
+        title: "Devonian Sandstone (~370 Myr)"
+        desc: "Fresh horizontal river sediments buried the beveled ancient strata, lithified, and tilted gently above the sea."
+      - num: "04"
+        title: "June 1788 • Human Witness"
+        desc: "Standing atop Holocene turf, James Hutton proved Earth was not thousands of years old—but unimaginably ancient."
+    scale_footer: "4.35 × 10⁸ YR • SILURIAN–DEVONIAN"
+
+  - id: ch06-hero
+    type: chapter_hero
+    theme: theme-p2
+    vernier:
+      pos: 0.39
+      label: "10⁸ YR • DEEP TIME"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "CHAPTER 06"
+    ch_num: "06"
+    title: "Our Razor-Thin<br/>Moment"
+    deck: "How humanity discovered the staggering abyss of Deep Time—and learned that all of recorded civilization occupies the closing heartbeat of the cosmic year."
+    left_paragraphs:
+      - "On a bright June morning in 1788, three Scotsmen steered a small rowboat past the sea stacks of Berwickshire toward a jagged coastal headland called <strong>Siccar Point</strong>. The eldest among them, a sixty-two-year-old physician turned farmer named <strong>James Hutton</strong>, had promised his companions—mathematician John Playfair and geologist Sir James Hall—that he would show them something capable of breaking the prevailing calendar of the world. Until that summer, most educated Europeans assumed Earth was roughly six thousand years old, barely older than the pyramids."
+      - "Stepping onto the wave-cut bench, the three men looked down at a geometric shock carved into stone. Rising steeply out of the North Sea were dark grey Silurian mudstones turned nearly vertical, like books shoved upright on a shelf. Resting directly atop their sheared-off edges lay thick, gently sloping beds of terracotta-red Devonian sandstone. Hutton immediately read the hidden epic: an ancient sea floor had turned to rock, crumpled into mountains, eroded flat over untold ages, sank again beneath fresh rivers, hardened a second time, and rose once more into coastal cliffs. Time was not a tidy corridor of a few thousand years—it was an ocean."
+    pullquote:
+      text: "“The mind seemed to grow giddy by looking so far into the abyss of time.”"
+      cite: "— John Playfair, 1805, recalling Siccar Point"
+    right_paragraphs:
+      - "Nearly two centuries later, writer <strong>John McPhee</strong> gave Hutton’s vertigo its modern name in <em>Basin and Range</em> (1981): <strong>Deep Time</strong>. Just as Copernicus had dislodged humanity from the geometric center of space, Siccar Point dislodged us from the chronological center of history. For the first time, human beings confronted an unsettling truth written straight into the bedrock beneath their boots: the world had been turning, eroding, and remaking itself across vast ages before a single human foot ever pressed its soil."
+    metrics:
+      - value: "13.787 Gyr"
+        label: "Age of the observable universe (±0.020 Gyr, Planck)"
+        gold: false
+      - value: "4.54 Gyr"
+        label: "Age of Earth, anchored by meteorites & 4.4-Gyr zircons"
+        gold: false
+      - value: "0.0022%"
+        label: "Share of cosmic history spanned by Homo sapiens (~300 kyr)"
+        gold: true
+      - value: "12 seconds"
+        label: "All recorded human history on the 365-day Cosmic Calendar"
+        gold: true
+    footer_label: "CHAPTER 06 • OUR RAZOR-THIN MOMENT"
+
+  - id: ch06-zircon
+    type: specimen_dark
+    theme: theme-p2
+    vernier:
+      pos: 0.41
+      label: "4.4 GYR • HADEAN"
+    running_left: "SPECIMEN 6.2 • HADEAN GEOCHRONOLOGY"
+    running_right: "JACK HILLS, WESTERN AUSTRALIA"
+    kicker: "Earth’s Oldest Surviving Witness"
+    title: "A Crystal Older Than Continents"
+    subtitle: "Viewed under cathodoluminescence microscopy, a sand-sized grain of zircon preserves an unbreakable atomic diary dating back 4.404 billion years—barely 140 million years after Earth formed."
+    plate: zircon
+    plate_alt: "Cathodoluminescence macro view of a 4.4-billion-year-old Jack Hills zircon crystal"
+    svg: ch06_zircon_anatomy
+    footnote_left: "<strong>Why zircon outlives mountains.</strong> Measuring less than 200 micrometres across—about twice the width of a human hair—zirconium silicate (ZrSiO<sub>4</sub>) survives weathering, subduction, and crustal remelting that erase every surrounding rock from Earth’s Hadean infancy."
+    footnote_right: "<strong>A planetary surprise.</strong> Heavy oxygen-18 ratios locked inside these crystals overturned the old portrait of a permanently molten “hellish” Hadean Earth, revealing cool crust and liquid oceans almost from the start."
+    footer_label: "4.404 × 10⁹ YR • URANIUM–LEAD"
+
+  - id: ch06-clocks
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.41
+      label: "4.54 GYR • EARTH"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "6.2 • NUCLEAR GEOCHRONOLOGY"
+    kicker: "Section 6.2"
+    title: "Diaries Written in Stone and Atoms"
+    lead: "How radioactivity overturned Lord Kelvin’s cooling clock and calibrated the true age of Earth."
+    cols:
+      left:
+        - text: "Hutton proved that Earth was unimaginably old, yet stone layers alone could only tell <em>relative</em> time—which rock came earlier, not how many millions of years had elapsed. Throughout the nineteenth century, geologists and physicists clashed bitterly over the planet’s true age. Charles Darwin needed hundreds of millions of years for natural selection to sculpt complex ecosystems, while Lord Kelvin insisted thermodynamics allowed no more than a few tens of millions."
+      right:
+        - text: "The decisive breakthrough arrived from deep inside the atomic nucleus. Following Henri Becquerel and Marie Curie’s discovery of radioactivity, Ernest Rutherford realized in 1904 that unstable isotopes decay at an unalterable statistical tempo—an internal quantum metronome unaffected by crushing pressure or volcanic heat. Guided by pioneer <strong>Arthur Holmes</strong> and perfected by geochemist <strong>Clair Patterson</strong>, who measured uranium-to-lead ratios in iron meteorites from Arizona’s Canyon Diablo crater in 1956, humanity finally read Earth’s birth certificate: <strong>4.54 &plusmn; 0.05 billion years</strong>. Even more astonishing, tiny sand-sized zircon grains recovered from Western Australia’s Jack Hills preserve intact mineral memory stretching back <strong>4.404 billion years</strong>—proving liquid water and cool continents existed almost immediately after Earth’s violent birth."
+    linen_band:
+      kicker: "Under the Hood &bull; The Self-Checking Uranium–Lead Concordia"
+      prose: "Radioactive nuclei decay with a quantum probability constant <strong>&lambda;</strong> utterly impervious to temperature, pressure, or chemistry. Because crystallizing zircon admits uranium (U<sup>4+</sup>) while rejecting lead (Pb<sup>2+</sup>), its initial daughter lead is effectively zero—and <strong>two independent uranium isotopes</strong> tick side by side inside the same grain. When both ratios agree, the clock is proven hermetically sealed."
+      cite: "Refs: C. Patterson (1956), Geochim. Cosmochim. Acta; S. A. Wilde et al. (2001), Nature 409; J. W. Valley et al. (2014), Nature Geoscience."
+      math_lines:
+        - "<span class=\"m-accent\">Decay Law:</span> &nbsp;N(t) = N<sub>0</sub> &middot; e<sup>&minus;<span style=\"font-family:'BookSans',sans-serif;\">&lambda;</span>t</sup> &nbsp;|&nbsp; t<sub>&frac12;</sub> = ln(2) / <span style=\"font-family:'BookSans',sans-serif;\">&lambda;</span>"
+        - "<span class=\"m-accent\">Age Formula:</span> t = (1 / <span style=\"font-family:'BookSans',sans-serif;\">&lambda;</span>) &middot; ln(1 + D / P)"
+        - "<span class=\"m-accent\">Clock 1:</span> &nbsp;&nbsp;&nbsp;&nbsp;<sup>238</sup>U &rarr; <sup>206</sup>Pb &nbsp;(t<sub>&frac12;</sub> = 4.468 Gyr)"
+        - "<span class=\"m-accent\">Clock 2:</span> &nbsp;&nbsp;&nbsp;&nbsp;<sup>235</sup>U &rarr; <sup>207</sup>Pb &nbsp;(t<sub>&frac12;</sub> = 0.704 Gyr)"
+    svg_bottom: ch06_radiometric_tufte
+    footer_label: "CHAPTER 06 • DIARIES IN STONE &amp; ATOMS"
+
+  - id: ch06-ascent
+    type: ch06_ascent_custom
+    theme: theme-p2
+    vernier:
+      pos: 0.38
+      label: "539 MYR • CAMBRIAN"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "6.3 • THE FOUR-BILLION-YEAR ASCENT"
+    s3_paragraphs:
+      - "Once radiometric clocks calibrated the strata, a startling asymmetry emerged. Carbon isotopes and fossil stromatolite mounds show single-celled microbes thriving nearly <strong>four billion years ago</strong>, barely half a billion years after Earth coalesced. Yet for the next <em>three billion years</em>—nearly eighty percent of life’s entire saga—our planet belonged exclusively to microscopic organisms."
+      - "That microbial prelude remade the world. Cyanobacteria infused an anoxic sky with free oxygen during the <strong>Great Oxidation Event</strong> (~2.4 Gyr ago), rusting iron from the seas, triggering Snowball Earth glaciations, and enabling high-energy aerobic cells. Only <strong>539 million years ago</strong>, in the sudden evolutionary burst of the <strong>Cambrian Explosion</strong>, did eyes, shells, predators, and nervous systems fill the oceans."
+      - "Everything familiar—forests, amphibians, dinosaurs, whales, and humans—compresses into the closing <strong>Phanerozoic Eon</strong>, the final twelve percent of Earth’s biography. Non-avian dinosaurs reigned for 165 million years until the Yucatán asteroid impact 66 million years ago. Hominins diverged from chimpanzees ~6 million years ago, genus <em>Homo</em> emerged ~2.8 million years ago, and <strong><em>Homo sapiens</em></strong> appeared across Africa roughly <strong>300,000 years ago</strong>."
+      - "Zoom in still further and civilization turns almost ghostly in its youth. For over ninety-five percent of our species’ existence, our ancestors lived as mobile hunter-gatherers without metal, cities, or script. Agriculture began ~12,000 years ago as the Ice Age receded; Mesopotamian cuneiform appeared barely 5,200 years ago. Every cathedral, symphony, telescope, and theorem balances atop the tip of a four-billion-year biological spire."
+    footer_label: "5.39 × 10⁸ YR — 3 × 10⁵ YR"
+
+  - id: ch06-calendar
+    type: visual_atlas
+    theme: theme-p2
+    vernier:
+      pos: 0.42
+      label: "13.8 GYR • 1 YEAR"
+    running_left: "PART II • VISUAL ATLAS"
+    running_right: "FIGURE 6.2 • THE COSMIC CALENDAR"
+    kicker: "Scale Compression • 13.787 Billion Years in 365 Days"
+    title: "The Cosmic Calendar"
+    key_html: "<strong>1 month</strong> = 1.15 Gyr &nbsp;&bull;&nbsp; <strong>1 day</strong> = 37.8 Myr<br/><strong>1 minute</strong> = 26,250 yr &nbsp;&bull;&nbsp; <strong>1 second</strong> = 437.5 yr"
+    svg_main: ch06_cosmic_calendar_atlas
+    sub_title: "Magnified ×525,600 &bull; The Final Sixty Seconds of December 31 (23:59:00 – 24:00:00)"
+    svg_sub: ch06_final_minute
+    footer_label: "UPDATED TO PLANCK 2018 COSMOLOGY (13.787 GYR)"
+
+  - id: ch06-scale
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.34
+      label: "10⁵ YR → 10⁰ S"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "6.4 • LINEAR TRUTH VS. LOGARITHMIC LENS"
+    kicker: "Section 6.4"
+    title: "Why Intuition Breaks in Deep Time"
+    lead: "Two honest geometries of the exact same 13.8-billion-year past—and what happens inside the closing second."
+    svg_top: ch06_linear_vs_log_tufte
+    cols:
+      left:
+        - text: "Why does Deep Time slip through our grasp even when we know the numbers? Cognitive neuroscientists find that human brains map large magnitudes logarithmically, much like loudness or light: the leap from 10 to 100 feels roughly equal to the leap from a million to ten million—even though the second span is one hundred thousand times wider."
+        - text: "Setting both geometries side by side cures that blind spot. On a <strong>true linear axis</strong> across 13.8 billion years, two-thirds of cosmic time elapses before Earth ignites, and 300,000 years of <em>Homo sapiens</em> occupy just <strong>0.0022 percent</strong>—thinner than ink. Switch to a <strong>logarithmic lens</strong>, and each factor of ten opens evenly, revealing how tightly horology and science cluster at the leading edge of time."
+      right_table:
+        title: "Inside the Final Second (23:59:59.00 – 24:00:00.00)"
+        headers: ["Dec 31 Clock", "Year", "Milestone"]
+        rows:
+          - ["23:59:59.00", "1589", "Gregorian calendar newly adopted; late Renaissance"]
+          - ["23:59:59.15", "1656", "Christiaan Huygens builds the pendulum clock"]
+          - ["23:59:59.46", "1788", "James Hutton stands over Siccar Point"]
+          - ["23:59:59.72", "1905", "Einstein’s Special Relativity shatters absolute time"]
+          - ["23:59:59.87", "1969", "Apollo 11 Moon landing; SI atomic second active"]
+          - ["23:59:59.99", "2026", "First Thorium-229 nuclear clocks; leap seconds retired"]
+    linen_band:
+      brass: true
+      kicker: "Under the Hood &bull; Dimensionless Cosmic Footprint (t<sub>U</sub> = 13.787 &plusmn; 0.020 Gyr)"
+      stats:
+        - val: "32.9%"
+          lbl: "Earth / Universe<br/>(1 part in 3)"
+          color: "var(--ink)"
+        - val: "3.91%"
+          lbl: "Animals / Universe<br/>(1 part in 26)"
+          color: "var(--ink)"
+        - val: "0.0022%"
+          lbl: "<em>H. sapiens</em> / Universe<br/>(1 in 46,000)"
+          color: "var(--brass)"
+        - val: "3.8&times;10<sup>&minus;7</sup>"
+          lbl: "Writing / Universe<br/>(1 in 2.65 million)"
+          color: "#8E242B"
+        - val: "5.8&times;10<sup>&minus;9</sup>"
+          lbl: "80-yr Life / Universe<br/>(5.8 parts per billion)"
+          color: "#8E242B"
+    xrefs:
+      - target: ch07
+        kicker: "Next Chapter →"
+        title: "The Deep Future"
+        desc: "Turn the telescope forward—from 10,000-year clocks to the five ages of the cosmos."
+      - target: ch06-zircon
+        kicker: "Revisit Specimen"
+        title: "4.4-Gyr Jack Hills Zircon"
+        desc: "See the microscopic mineral crystal that anchors Earth’s Hadean infancy."
+      - target: reflect-2
+        kicker: "Closing Part II"
+        title: "Pause &amp; Reflect II"
+        desc: "Why brief duration does not mean insignificance—Deep Time &amp; The Urantia Book."
+    footer_label: "CHAPTER 06 • LINEAR &amp; LOGARITHMIC SCALE"

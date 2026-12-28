@@ -1,0 +1,146 @@
+pages:
+  - id: ch19
+    type: chapter_hero
+    theme: theme-p6
+    vernier:
+      pos: 0.35
+      label: "CTC LOOP"
+    running_left: "PART VI  •  BENDING THE RIVER"
+    running_right: "CHAPTER 19"
+    ch_num: "19"
+    title: "Wormholes &amp; Closed<br/>Timelike Curves"
+    deck: "Einstein hoped his field equations would forbid journeys into the past—instead, mathematicians discovered exact geometries where light cones tilt until time curls into a ring."
+    left_paragraphs:
+      - "In 1949, as Albert Einstein celebrated his seventieth birthday in Princeton, his closest daily walking companion—Austrian logician <strong>Kurt Gödel</strong>—handed him a startling mathematical gift: an exact solution to Einstein’s own General Relativity field equations describing a universe filled with rotating dust. Inside Gödel’s cosmos, gravitational frame-dragging tilts every local light cone further and further sideways until a spacecraft flying in a wide arc returns to its starting point <em>before it left</em>."
+      - "Physicists call such a loop a <strong>Closed Timelike Curve (CTC)</strong>: a smooth, legal worldline along which a traveler’s own watch always ticks forward, yet spacetime geometry bends back into their past light cone. Einstein was visibly unsettled, confessing he had been disturbed by the possibility since building General Relativity—and hoped physical reality would eventually exclude such loops."
+    pullquote:
+      text: "“If spacetime can bend around mass, nothing in classical geometry alone prevents it from bending back into yesterday.”"
+      cite: "Relativistic Causality &amp; CTCs"
+    right_paragraphs:
+      - "Over the next four decades, theorists uncovered three further CTC spacetimes—culminating in <strong>1988</strong>, when Caltech physicists <strong>Michael Morris, Kip Thorne, and Ulvi Yurtsever</strong> sparked by Carl Sagan’s novel <em>Contact</em> designed a traversable wormhole that doubles as a time machine. Yet every blueprint comes stamped with fierce fine print: bizarre <strong>negative-energy exotic matter</strong> and an unbreakable causal floor (<strong><em>t</em> &ge; <em>t</em><sub>0</sub></strong>)."
+    metrics:
+      - value: "1949"
+        label: "Kurt Gödel discovers the first exact rotating-universe CTC solution"
+        gold: false
+      - value: "1988"
+        label: "Morris, Thorne &amp; Yurtsever publish traversable wormhole time-machine physics"
+        gold: true
+      - value: "ANEC"
+        label: "Averaged Null Energy Condition violated by negative-energy exotic matter"
+        gold: true
+      - value: "t ≥ t<sub>0</sub>"
+        label: "Causal floor: no wormhole can take travelers before its creation moment"
+        gold: false
+    footer_label: "CHAPTER 19  •  WORMHOLES & CLOSED TIMELIKE CURVES"
+
+  - id: ch19-ctc-solutions
+    type: editorial_spread
+    theme: theme-p6
+    vernier:
+      pos: 0.41
+      label: "COSMIC"
+    running_left: "CHAPTER 19  •  WORMHOLES & CLOSED TIMELIKE CURVES"
+    running_right: "SECTION 19.1"
+    kicker: "Section 19.1"
+    title: "Four Exact Time-Loop Spacetimes"
+    lead: "From rotating universes to whirling infinite cylinders and passing cosmic strings, General Relativity offers four classic routes to a Closed Timelike Curve—each paired with a ruthless catch."
+    cols:
+      left:
+        - subhead: "Rotating Universes &amp; Spinning Cylinders"
+        - text: "<strong>Kurt Gödel’s rotating universe (1949)</strong> proved once and for all that Einstein’s equations do not enforce global chronological order by themselves. Yet our real cosmos shows zero sign of overall rotation in the Cosmic Microwave Background—and expands rather than remaining static."
+        - text: "In <strong>1974</strong>, Tulane physicist <strong>Frank Tipler</strong> (building on Willem Jacob van Stockum’s 1937 solution) sought a localized time machine: an ultra-dense cylinder spinning at half light speed drags spacetime so severely that orbiting close to its surface coils light cones into CTCs. The fatal catch? Tipler’s cylinder must be <em>infinitely long</em>; Stephen Hawking later proved any finite rotating cylinder collapses into a singularity or demands negative energy."
+      right:
+        - subhead: "Cosmic Strings &amp; Traversable Wormholes"
+        - text: "In <strong>1991</strong>, Princeton astrophysicist <strong>J. Richard Gott</strong> found a remarkably clean spacetime requiring neither rotation nor exotic matter: two razor-thin, infinitely long <strong>cosmic strings</strong> (hypothetical high-density topological relics of the early universe) whipping past one another at 99.99 percent of light speed. Looping tightly around the passing pair lets a rocket arrive back before launch—yet finite string loops carry insufficient energy density to close the curve without collapsing into a black hole."
+        - text: "That left the <strong>Morris–Thorne–Yurtsever traversable wormhole (1988)</strong> as physics’ premier laboratory for testing causality: finite in size, navigable by human crews, and cleanly governed by the laws of Special and General Relativity—provided one can somehow thread its narrow throat with negative energy."
+    full_table:
+      title: "Catalog of Exact Solutions  •  Four General-Relativistic Closed Timelike Curve Blueprints"
+      headers: ["Spacetime Solution", "Year", "Geometric Mechanism", "Physical Catch / Barrier"]
+      rows:
+        - ["Gödel Rotating Universe", "1949", "Global cosmological spin tilts light cones", "Our universe expands &amp; does not globally rotate"]
+        - ["Tipler Spinning Cylinder", "1974", "Extreme frame-dragging around dense rod", "Must be infinitely long; finite rods collapse"]
+        - ["Gott Passing Cosmic Strings", "1991", "Deficit angles of two relativistic strings", "Needs infinite strings or unphysical energy"]
+        - ["Morris–Thorne Wormhole", "1988", "Topological shortcut + desynchronized mouths", "Requires ANEC-violating negative exotic matter"]
+    footer_label: "SECTION 19.1  •  FOUR EXACT TIME-LOOP SPACETIMES"
+
+  - id: ch19-wormhole-specimen
+    type: specimen_dark
+    theme: theme-p6
+    vernier:
+      pos: 0.05
+      label: "THROAT"
+    running_left: "CHAPTER 19  •  WORMHOLES & CLOSED TIMELIKE CURVES"
+    running_right: "SPECIMEN PLATE 19.2"
+    kicker: "Specimen Plate 19.2  •  Relativistic Geometry"
+    title: "Anatomy of a Morris–Thorne Traversable Wormhole"
+    subtitle: "An embedding diagram of a curved spacetime bridge connecting two distant cosmic regions—or two desynchronized moments in time."
+    plate: ch19_wormhole
+    plate_alt: "Scientific embedding diagram of a glowing violet-and-gold Morris-Thorne traversable wormhole throat linking two star-studded spacetime sheets with a golden geodesic ray passing through"
+    mask_wide: false
+    svg: ch19_wormhole_callouts
+    footnote_left: "<strong>Topological Bridge Without a Horizon:</strong> Unlike an Einstein–Rosen bridge inside a black hole—which pinches shut faster than light can cross—a Morris–Thorne wormhole replaces the one-way event horizon with a smooth, open two-way throat threaded by negative energy density."
+    footnote_right: "<strong>Engineering Requirements:</strong> Holding a human-sized 1-meter throat open against gravity demands negative stress–energy violating the Averaged Null Energy Condition (ANEC) on macroscopic scales—comparable in magnitude to Jupiter’s entire mass converted into negative energy."
+    footer_label: "SPECIMEN PLATE 19.2  •  MORRIS–THORNE TRAVERSABLE WORMHOLE"
+
+  - id: ch19-time-machine
+    type: editorial_spread
+    theme: theme-p6
+    vernier:
+      pos: 0.34
+      label: "8 YR GAP"
+    running_left: "CHAPTER 19  •  WORMHOLES & CLOSED TIMELIKE CURVES"
+    running_right: "SECTION 19.3"
+    kicker: "Section 19.3"
+    title: "How to Turn a Wormhole Into a Time Machine"
+    lead: "Combine a spatial shortcut with the Twin Paradox—and a bridge across space quietly transforms into a doorway across time."
+    cols:
+      left:
+        - text: "On its own, a newly built Morris–Thorne wormhole merely connects two places at the same date: step into Mouth A in 2050, step out of Mouth B in 2050 a few meters (or light-years) away. Yet Morris, Thorne, and Yurtsever noticed an extraordinary consequence of uniting wormhole topology with Einstein’s everyday <strong>Twin Paradox</strong>."
+        - text: "Keep Mouth A anchored in a terrestrial laboratory while towing Mouth B aboard a relativistic tugboat out at 98 percent of light speed and back—or simply park Mouth B beside the intense gravity of a neutron star. While ten years pass at Mouth A (2050 &rarr; 2060), time dilation ensures only two years elapse for Mouth B (2050 &rarr; 2052)."
+      right:
+        - text: "Crucially, clocks peered at <em>directly through the short throat</em> stay synchronized with each mouth’s own proper time. When the mouths reunite side-by-side, Mouth A sits in 2060 yet connects directly across a few meters of throat to Mouth B’s <strong>2052</strong>. Stepping into A and walking out of B lands you eight years earlier—creating a genuine Closed Timelike Curve."
+        - text: "Could nature supply the <strong>exotic negative energy</strong> needed to brace the throat open? Remarkably, quantum field theory already produces tiny pockets of negative energy density in the laboratory via the <strong>Casimir effect</strong> between closely spaced metal plates—yet scaling microscopic vacuum dips to starship widths collides with fierce quantum inequalities."
+    svg_bottom: ch19_wormhole_desync
+    footer_label: "SECTION 19.3  •  HOW TO TURN A WORMHOLE INTO A TIME MACHINE"
+
+  - id: ch19-horizon-limit
+    type: editorial_spread
+    theme: theme-p6
+    vernier:
+      pos: 0.35
+      label: "t ≥ t₀"
+    running_left: "CHAPTER 19  •  WORMHOLES & CLOSED TIMELIKE CURVES"
+    running_right: "SECTION 19.4"
+    kicker: "Section 19.4"
+    title: "Why Dinosaurs Are Safe From Time Tourists"
+    lead: "Every relativistic time machine carries an unbreakable chronological floor—and explains why the past is not crowded with visitors from tomorrow."
+    cols:
+      left:
+        - subhead: "The Creation Horizon Boundary"
+        - text: "Popular science fiction imagines time machines as winged chariots able to drop a tourist into Cretaceous fern forests or Renaissance Florence at the twist of a dial. General Relativity enforces a far stricter rule: <strong>no wormhole or relativistic time machine can ever transport you earlier than the moment the machine was first switched on (<em>t</em> &ge; <em>t</em><sub>0</sub>).</strong>"
+        - text: "Trace our desynchronized mouths backward to 2050: before Mouth B took its relativistic voyage, both mouths shared the exact same date and no Closed Timelike Curve existed. The first instant a loop closes marks a sharp null boundary called the <strong>Cauchy horizon</strong>—a locked gate barring all earlier centuries."
+      right:
+        - subhead: "Fermi’s Quiet Answer for Time Travelers"
+        - text: "That hard causal floor instantly resolves a charming puzzle: if future civilizations ever build a wormhole time machine in the year 3000, why haven’t futuristic tourists already flooded the twenty-first century? Because our era sits <em>before</em> the first machine’s creation date <em>t</em><sub>0</sub>! Unless an alien species built a traversable wormhole millions of years ago—or nature forged primordial microscopic loops in the Big Bang—dinosaurs, Cleopatra, and the twentieth century remain sealed safely behind the horizon."
+        - text: "Yet suppose an advanced civilization <em>does</em> complete a wormhole in 2050 and steps backward from 2060 to 2052. Instantly, physics faces its fiercest philosophical trial: what stops a traveler from sabotaging their own departure?"
+    linen_band:
+      kicker: "Exotic-Matter Barrier  •  Quantum Energy Conditions &amp; Casimir Limits"
+      prose: "<strong>Why Wormholes Resist Engineering:</strong> Classical matter always pulls light rays inward (focusing). Defocusing rays out the far mouth requires negative radial pressure exceeding energy density (<em>&rho;c</em><sup>2</sup> + <em>p</em> &lt; 0), violating the <strong>Averaged Null Energy Condition (ANEC)</strong>. Ford–Roman quantum inequalities restrict negative vacuum energy to sub-atomic strips paid back rapidly by surrounding positive energy."
+      math_lines:
+        - '<span class="m-accent">Throat flare requires:</span>  &rho;c<sup>2</sup> + p<sub>r</sub> &lt; 0  (Exotic matter)'
+        - '<span class="m-accent">Casimir vacuum (plates d):</span>  &rho; = &minus;&pi;<sup>2</sup>ħc / (720 d<sup>4</sup>)'
+        - '<span class="m-accent">Causal floor:</span>  t<sub>arrival</sub> &ge; t<sub>0</sub>  (Machine creation epoch)'
+    xrefs:
+      - kicker: "Next Chapter"
+        title: "Paradoxes &amp; Causality"
+        target: ch20
+        desc: "Grandfather paradoxes, Novikov consistency, quantum branches, and Hawking’s veto."
+      - kicker: "Part VI Meditation"
+        title: "Pause &amp; Reflect VI"
+        target: reflect-6
+        desc: "If you could rewind one single day of your life, would you truly wish to?"
+      - kicker: "Forward Relativity"
+        title: "One-Way Tickets Ahead"
+        target: ch18
+        desc: "Revisit the Twin Paradox engine that powers wormhole desynchronization."
+    footer_label: "SECTION 19.4  •  WHY DINOSAURS ARE SAFE FROM TIME TOURISTS"

@@ -1,0 +1,120 @@
+pages:
+  - id: ch10
+    type: chapter_hero
+    theme: theme-p3
+    vernier:
+      pos: 0.289
+      label: "80 ms – 80 yr"
+    running_left: "PART III • THE ELASTIC CLOCK"
+    running_right: "CHAPTER 10 • PSYCHOLOGICAL &amp; NEURAL TIME"
+    ch_num: "10"
+    title: "Why Time Flies,<br/>Drags, and Freezes"
+    deck: "Inside the human brain, no single brass pendulum ticks away the seconds. Instead, distributed neural networks—fueled by dopamine, attention, and memory—stretch terror into eternity and collapse routine decades into a blink."
+    left_paragraphs:
+      - "Wait five minutes for a delayed train on a cold platform, and every tick of the station clock feels carved from wet concrete. Spend five hours absorbed in a vibrant conversation or a first visit to an unfamiliar city, and dusk arrives as an ambush. Physics insists both intervals obeyed the same caesium standard; consciousness laughs at the claim."
+      - "Modern neuroscience explains why our felt clock bends so wildly. Whereas the brain’s midline SCN handles 24-hour circadian cycles, milliseconds-to-minutes timing emerges from a <strong>distributed network</strong> linking the <strong>basal ganglia</strong>, supplementary motor area, cerebellum, and the <strong>insular cortex</strong>—which integrates our heartbeat and bodily state into a continuous sense of passing duration. As neuroscientist <strong>Dean Buonomano</strong> argues, neural circuits themselves act as intrinsic timekeepers through evolving waves of synaptic activity."
+    pullquote:
+      text: "“In general, a time filled with varied and interesting experiences seems short in passing, but long as we look back. On the other hand, a tract of time empty of experiences seems long in passing, but in retrospect short.”"
+      cite: "— William James, The Principles of Psychology (1890)"
+    right_paragraphs:
+      - "Because subjective time depends on both <em>how closely we watch the present</em> and <em>how densely the brain writes new memories</em>, our inner river is perpetually elastic. Fear floods memory circuits, eye movements quietly back-date perception, and aging changes the very arithmetic by which we measure a year."
+    metrics:
+      - value: "~80 ms"
+        label: "Multisensory binding window fusing sight and sound into one unified Now"
+        gold: false
+      - value: "+36%"
+        label: "Retrospective duration inflation during Eagleman’s 31-meter free-fall drop"
+        gold: true
+      - value: "Ages 15–25"
+        label: "The “reminiscence bump”—peak lifelong density of novel memory encoding"
+        gold: false
+      - value: "~1.15 s"
+        label: "Apparent first tick of a clock hand during the stopped-clock illusion"
+        gold: true
+    footer_label: "CHAPTER 10 • THE ELASTICITY OF HUMAN TIME"
+
+  - id: ch10-holiday-janet
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.345
+      label: "Days – Decades"
+    running_left: "CHAPTER 10 • WHY TIME FLIES, DRAGS, AND FREEZES"
+    running_right: "SECTION 10.1 • MEMORY &amp; AGING"
+    kicker: "Section 10.1"
+    title: "The Holiday Paradox &amp; Why Years Accelerate"
+    lead: "Our brains use two rival yardsticks for duration—one powered by present attention, the other by the sheer shelf-space of recalled memories."
+    cols:
+      left:
+        - subhead: "Prospective vs. Retrospective Time"
+          text: "Psychologist <strong>Claudia Hammond</strong> named William James’s puzzle the <strong>Holiday Paradox</strong>. While living inside a novel week abroad, your attention stays absorbed by new streets, flavors, and faces, leaving little mental bandwidth to watch the clock—so <em>prospective</em> time flies. Yet when you unpack at home and look backward, your brain counts a dense archive of fresh episodic landmarks, making the week feel expansively long in <em>retrospective</em> memory. Monotonous commutes invert the rule: agonizingly slow while endured, instantly erased in hindsight."
+      right:
+        - subhead: "Why Decades Quicken as We Grow Older"
+          text: "Three converging mechanisms explain why childhood summers felt endless while adult years vanish. First, French philosopher <strong>Paul Janet (1877)</strong> proposed a logarithmic ratio: one year represents 20 percent of a five-year-old’s lived existence, yet only 2 percent at age fifty. Second, novelty decays as routine habits automate—leaving our densest lifelong memories clustered inside the <strong>reminiscence bump</strong> (ages 15–25). Third, physicist <strong>Adrian Bejan (2019)</strong> suggested that slowing neural pathways and fewer rapid eye saccades per second reduce the mental “frames” captured in each aging clock year."
+    svg_bottom: ch10_holiday_paradox_janet
+    footer_label: "SECTION 10.1 • THE HOLIDAY PARADOX &amp; JANET’S LAW"
+
+  - id: ch10-crisis
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.282
+      label: "80 ms – 3 s"
+    running_left: "CHAPTER 10 • WHY TIME FLIES, DRAGS, AND FREEZES"
+    running_right: "SECTION 10.2 • CRISIS &amp; GLITCHES"
+    kicker: "Section 10.2"
+    title: "Time in Crisis &amp; Everyday Glitches"
+    lead: "Does mortal danger really shift the brain into cinematic slow motion—or does terror trick us only after the danger has passed?"
+    cols:
+      left:
+        - subhead: "Eagleman’s 31-Meter Drop Tower Test"
+          text: "Survivors of car crashes and rock-climbing falls universally report watching the catastrophe unfold in eerie slow motion. In 2007, neuroscientist <strong>David Eagleman</strong>, together with Chess Stetson and Matthew Fiesta, tested whether fear truly accelerates visual perception. Volunteers free-fell backward <strong>31 meters</strong> (over 100 feet) into a suspended net while staring at a wrist-mounted LED “perceptual chronometer” flashing numbers just above their normal flicker-fusion limit."
+        - text: "If terror worked like a high-speed camera, falling jumpers should have read the rapid digits effortlessly. They could not—their real-time visual resolution improved by <strong>zero percent</strong>. Yet immediately afterward, participants judged their 2.5-second drop to have lasted <strong>36 percent longer</strong> than other jumpers’ falls. When crisis strikes, the brain’s <strong>amygdala</strong> lays down unusually rich, high-resolution memories; replaying that overpacked archive seconds later generates the powerful retrospective illusion of slow motion."
+      right:
+        - subhead: "The Stopped-Clock Illusion &amp; 80 ms “Now”"
+          text: "Even ordinary Tuesday afternoons hide remarkable neural editing. Glance swiftly across a room toward a wall clock with a sweeping second hand, and the very first tick often seems to freeze for longer than a second. In 2001, <strong>Kielan Yarrow</strong> and colleagues solved this <strong>chronostasis</strong> glitch: during a rapid eye saccade, the brain blanks out motion blur, then retroactively back-dates the sharp post-saccadic image of the clock hand across the blind gap—stretching the first perceived second to roughly <strong>1.15 seconds</strong>."
+        - text: "Similarly, light from a snapping finger across a room reaches your eyes almost instantaneously while its sound lags tens of milliseconds behind. To preserve a coherent world, the brain fuses sights, sounds, and touches arriving within an <strong>~80-millisecond temporal binding window</strong> into a single seamless present—meaning “Now” is always a carefully edited broadcast delayed slightly behind physical reality."
+    svg_bottom: ch10_eagleman_droptower
+    footer_label: "SECTION 10.2 • EAGLEMAN’S DROP TOWER, CHRONOSTASIS &amp; BINDING"
+
+  - id: ch10-neural-models
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.289
+      label: "100 ms – Hours"
+    running_left: "CHAPTER 10 • WHY TIME FLIES, DRAGS, AND FREEZES"
+    running_right: "SECTION 10.3 • NEURAL TIMING MODELS"
+    kicker: "Section 10.3"
+    title: "How Neurons Keep Time Without a Single Gear"
+    lead: "From pacemaker-accumulators and striatal beat detectors to dopamine speed dials and the timeless absorption of Flow."
+    cols:
+      left:
+        - subhead: "Three Competing Neural Clockwork Theories"
+          text: "How do silent electrical spikes measure three seconds versus ten? Early cognitive models led by <strong>John Gibbon (1977)</strong> proposed <strong>Scalar Expectancy Theory</strong>: an internal pacemaker emitting pulses into an accumulator whenever attention opens a switch. Later, <strong>Matthew Matell</strong> and <strong>Warren Meck (2004)</strong> grounded that metaphor in anatomy with the <strong>Striatal Beat-Frequency</strong> model: millions of cortical neurons oscillate at distinct rhythms while basal ganglia neurons detect unique coincidence “chords” marking specific durations. <strong>Dean Buonomano</strong> goes further still, showing that almost any recurrent cortical network naturally encodes elapsed time as a reproducible wave of state-dependent neural trajectories."
+      right:
+        - subhead: "Dopamine Speed Dials &amp; Flow"
+          text: "Neurochemistry acts as the throttle on these circuits. Raising <strong>dopamine</strong> with stimulants—or fever—speeds internal timing so external clocks appear slow; dopamine depletion in <strong>Parkinson’s disease</strong> slows internal estimation and impairs rhythmic precision. Conversely, when challenge matches skill in psychologist <strong>Mihaly Csíkszentmihályi’s</strong> state of <strong>Flow</strong>, prefrontal self-monitoring quiets completely: hours evaporate without clock-watching, yet leave behind luminous, richly textured memories."
+    full_table:
+      title: "Five Everyday Illusions of the Human Elastic Clock"
+      headers: ["Phenomenon", "Observed Distortion", "Primary Neural &amp; Cognitive Mechanism"]
+      rows:
+        - ["Oddball Effect", "Novel flash feels ~10–20% longer", "Predictive-coding surprise boosts visual cortical response"]
+        - ["Chronostasis", "First clock tick lingers ~1.15 s", "Post-saccadic image back-dated across ~50–150 ms eye movement"]
+        - ["Kappa Effect", "Wider spatial gap feels longer in time", "Brain assumes constant velocity when linking space &amp; duration"]
+        - ["Crisis Slow-Mo", "2.5 s fall recalled +36% longer", "Amygdala intensifies memory density (no faster visual frame rate)"]
+        - ["Flow State", "Hours pass effortlessly in moments", "Total task absorption starves prospective clock-monitoring circuits"]
+    xrefs:
+      - kicker: "Next Chapter"
+        target: ch11
+        title: "Time Across Cultures and Language"
+        desc: "How grammar, gesture, and social rhythm reshape the brain’s built-in temporal intuitions."
+      - kicker: "Contemplative Interlude"
+        target: reflect-3
+        title: "Pause &amp; Reflect III: Stretching a Life"
+        desc: "Using the Holiday Paradox and novelty to expand our felt lifespan."
+      - kicker: "Deep Extrapolation"
+        target: ch22
+        title: "Six Epochs of an Immortal Mind"
+        desc: "How Janet’s Law and finite cortical memory behave across centuries of unbroken life."
+    footer_label: "SECTION 10.3 • NEURAL TIMING MODELS, DOPAMINE &amp; FLOW"

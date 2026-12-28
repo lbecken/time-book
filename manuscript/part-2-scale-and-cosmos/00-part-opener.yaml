@@ -1,0 +1,43 @@
+pages:
+  - id: part-2
+    type: part_plate
+    theme: theme-p2
+    plate: part2_opener
+    plate_alt: "Cosmic river of light unfurling through galaxies toward pale blue Earth and geological strata"
+    roman: "II"
+    caption: "<strong>Plate II.0 — The Cosmic River.</strong> Across 13.8 billion years, primordial starlight cooled into spiral galaxies, heavy-element nebulae, rocky planets, and finally a thin living crust on one pale blue world."
+    scale_footer: "10<sup>&minus;44</sup> s &mdash; 10<sup>100</sup> yr"
+
+  - id: part-2-intro
+    type: part_intro
+    theme: theme-p2
+    vernier:
+      pos: 0.40
+      label: "10¹⁰ YR • COSMIC"
+    roman: "II"
+    title: "The Grand<br/>Scale"
+    subtitle: "From the Planck Tick to Deep Time"
+    epigraph_quote: "“The result, therefore, of our present enquiry is, that we find no vestige of a beginning,—no prospect of an end.”"
+    epigraph_cite: "— James Hutton, Theory of the Earth (1788)"
+    intro_paragraphs:
+      - "Human intuition evolved to navigate a narrow strip of duration: the beat of a heart, the turn of a season, the span of three remembered generations. Outside that cozy corridor, time stretches downward into subatomic flashes too quick for light to cross a molecule, and upward into cosmic epochs that reduce mountain ranges to ripples on water."
+      - "Part II maps the full architecture of cosmic scale. After climbing sixty-five orders of magnitude from the Planck tick, tracing the Big Bang to Cosmic Dawn, and measuring how startlingly thin humanity’s presence truly is inside the biography of Earth, we cast our instruments forward into the deep future—ten millennia, five billion years, and the distant evaporation of the last black holes."
+    directory:
+      - num: "04"
+        label: "The Ladder of Duration — 65 Orders of Magnitude"
+        target: ch04
+      - num: "05"
+        label: "The Birth of Time and the Cosmic Story"
+        target: ch05
+      - num: "06"
+        label: "Our Razor-Thin Moment — Humanity Inside Deep Time"
+        target: ch06
+      - num: "07"
+        label: "The Deep Future — Calendars Beyond Humanity"
+        target: ch07
+      - num: "II"
+        label: "Pause &amp; Reflect II — Small in Duration, Vast in Witness"
+        target: reflect-2
+    svg: ch06_ladder_locator
+    svg_title: "Part II Sweep Across 152 Orders of Cosmic Magnitude"
+    footer_label: "SCALE &amp; DEEP TIME"

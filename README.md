@@ -39,20 +39,26 @@ time-book/
 
 ## Current Status
 
-- [x] Deep interdisciplinary research across horology, cosmology, neuroscience, relativity, thermodynamics, quantum foundations, time travel, *The Urantia Book*, and philosophy of immortality ([`docs/RESEARCH_DOSSIER.md`](docs/RESEARCH_DOSSIER.md))
-- [x] Complete Master Book Plan, visual design system, diagram inventory, and publishing pipeline ([`docs/BOOK_PLAN.md`](docs/BOOK_PLAN.md))
-- [x] **Phase 1 (v2 Grand Folio Redesign): Sample Edition Proof** — 14-page (`245 × 295 mm`) *Horological Observatory Atlas* sample spanning Cover, Epigraph & Vernier Key, Architectural Contents, Part II Opener Spread, Chapter 6 (*Our Razor-Thin Moment* with floating 4.4-Gyr Zircon & Cambrian Trilobite specimens, borderless Tufte/DK diagrams, and Cosmic Calendar Atlas), Nocturnal *Pause & Reflect II*, and Sources & Colophon:
-  - Print-Grade Interactive PDF: [`dist/sample_chapter_ch06.pdf`](dist/sample_chapter_ch06.pdf) (14 pages, 15 `/Type0` CIDFonts, `0` `/Type3`, 23 verified `/GoTo /XYZ` links, hierarchical `/Outlines`, `0px` clipping)
-  - Web Editions: [`dist/sample_chapter_ch06.html`](dist/sample_chapter_ch06.html) & standalone [`dist/sample_chapter_ch06_standalone.html`](dist/sample_chapter_ch06_standalone.html)
-- [ ] Editorial review & approval of Grand Folio Sample Edition
-- [ ] Phase 2–8: Part-by-Part Writing, Diagram Generation & Art Direction
-- [ ] Phase 9: Final Print-Grade Interactive PDF & Web Edition Release
+- [x] Deep interdisciplinary research across horology, optical lattice & Thorium-229 nuclear clocks, cosmology, midline brain SCN/pineal & cellular circadian biology, animal CFF, psychology, relativity, thermodynamics, quantum arrows, time travel, *The Urantia Book*, and philosophy of the semi-infinite life ([`docs/RESEARCH_DOSSIER.md`](docs/RESEARCH_DOSSIER.md))
+- [x] Master Book Plan & Grand Folio *Horological Observatory Atlas* design system ([`docs/BOOK_PLAN.md`](docs/BOOK_PLAN.md))
+- [x] **Complete First Edition Built & QA-Verified (140 Pages, `245 × 295 mm` Grand Folio):**
+  - **7 Parts, 23 Chapters, 7 Nocturnal *Pause & Reflect* Interludes, Front Matter & Complete Back Matter** (Master Reference & Equations Atlas, 42-Term Illustrated Glossary, 3-Page Primary Bibliography, Hyperlinked 73-Entry Thematic Index, Picture Credits & Production Colophon, Hardcover Back Cover)
+  - **21 Bespoke Editorial Art Plates & Floating Museum Specimens** (`assets/plates/`)
+  - **42 Programmatic Borderless Tufte/DK Vector SVG Diagrams** (`assets/diagrams/`)
+  - **Print-Grade Interactive PDF:** [`dist/the_unstoppable_river.pdf`](dist/the_unstoppable_river.pdf) — **140 pages**, **19 `/Type0` CIDFonts**, **`0` `/Type3` fonts**, **354 verified `/GoTo /XYZ` internal links**, full hierarchical PDF `/Outlines`, **`0px` vertical clipping**
+  - **Web Edition:** [`dist/the_unstoppable_river.html`](dist/the_unstoppable_river.html)
+  - **Phase 1 Sample Proof (preserved):** [`dist/sample_chapter_ch06.pdf`](dist/sample_chapter_ch06.pdf)
 
-## Building the Grand Folio Sample Edition
+## Building the Complete Book
 
 ```bash
-python3 scripts/generate_ch06_diagrams.py
-python3 scripts/build_sample.py
-python3 scripts/verify_pdf.py
+# Regenerate all 42 programmatic vector SVG diagrams across Parts I–VII & Back Matter
+python3 scripts/generate_all_diagrams.py
+
+# Compile the full 140-page Grand Folio HTML + Chromium/pikepdf-verified interactive PDF
+python3 scripts/build_book.py
+
+# Run strict automated PDF publishing QA gates (0 Type3, /GoTo /XYZ links, Poppler checks)
+python3 scripts/verify_book.py
 ```
 

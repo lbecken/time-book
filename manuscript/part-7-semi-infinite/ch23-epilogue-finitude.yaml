@@ -1,0 +1,175 @@
+pages:
+  - id: ch23
+    type: chapter_hero
+    theme: theme-p7
+    vernier:
+      pos: 0.975
+      label: "CH. 23 • ~4,000 WK"
+    running_left: "PART VII • CHAPTER 23"
+    running_right: "EPILOGUE • WHY FINITUDE MAKES US HUMAN"
+    ch_num: "23"
+    title: "Epilogue: Why Finitude<br/>Makes Us Human"
+    deck: "Stepping back from the far rim of infinity into our own four thousand weeks—whether viewed as our one precious mortal span or the opening vestibule of a vaster story."
+    left_paragraphs:
+      - "After walking alongside an imaginary immortal across millennia and stars, returning to an ordinary Tuesday morning feels startlingly sharp—like stepping from a darkened planetarium back into crisp autumn sunlight. Our actual human allotment is neither a ten-thousand-year Punxsutawney loop nor a cosmic eon. If fortune smiles, an eighty-year life spans roughly <strong>four thousand weeks</strong>, or <strong>2.5 billion seconds</strong>."
+      - "Seen through the wide lens of Part II’s Cosmic Calendar, eighty years is less than a fifth of a cosmic second. Seen from the intimate vantage of a dining table, a workbench, or a child’s bedtime story, it is vast enough to hold a whole world of music, grief, forgiveness, and wonder."
+    pullquote:
+      text: "“To live more intensely in the present, at the same time escaping from the limitations of the present.”"
+      cite: "The Urantia Book • Paper 118:1.6"
+    right_paragraphs:
+      - "That paradox unites every strand of this book. Whether you hold Martin Hägglund’s secular faith that mortal finitude is our solitary, priceless flame—or view earthly birth at <strong>t₀</strong> as the opening vestibule of a progressive cosmic ascent—both visions converge on the exact same urgent truth."
+      - "This hour matters irreducibly. Finitude is not a design flaw to resent; it is the chisel that carves attention, courage, and tenderness out of drifting stone."
+    metrics:
+      - value: "~4,000 wk"
+        label: "Typical 80-year human lifespan—our tangible mortal horizon"
+        gold: false
+      - value: "2.5×10⁹ s"
+        label: "Seconds and resting heartbeats entrusted to one human witness"
+        gold: false
+      - value: "7 Parts"
+        label: "Clocks, scale, mind, spacetime, entropy, causality & infinity"
+        gold: true
+      - value: "Now"
+        label: "The single luminous aperture where memory meets free choice"
+        gold: true
+    footer_label: "CHAPTER 23 • EPILOGUE: WHY FINITUDE MAKES US HUMAN"
+
+  - id: ch23-4000-weeks
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.978
+      label: "80 SUMMERS"
+    running_left: "CHAPTER 23 • SECTION 23.1"
+    running_right: "THE ARITHMETIC OF A MORTAL LIFE"
+    kicker: "Section 23.1"
+    title: "The Arithmetic of a Mortal Life"
+    lead: "Eighty harvests, twenty-nine thousand dawns, two and a half billion heartbeats—why scarcity sharpens love without demanding panic."
+    cols:
+      left:
+        - subhead: "The Visceral Measure of Eighty Summers"
+          text: "Numbers often numb us until we translate them into seasons. Eighty years sounds spacious in the abstract; <strong>eighty summers</strong> lands in the chest. Once childhood passes, a parent may share only a dozen unhurried holidays with adult children, or read a few thousand books out of the millions printed since Gutenberg. Every yes to one city, craft, or companion quietly whispers no to a thousand alternatives."
+        - text: "That constraint explains why Martin Hägglund’s argument resonates so deeply inside ordinary life. Because our weeks can actually run out, keeping a promise, finishing a difficult work, or sitting beside a sick friend carries unmistakable weight. Scarcity turns mere duration into devotion."
+        - pullquote:
+            text: "Meaning is never measured by the raw span of years—it is measured by the depth of attention brought to the hours we are given."
+            cite: "The Arithmetic of Finitude • Section 23.1"
+      right:
+        - subhead: "How Infinity Heals Mortal Panic"
+          text: "Yet visiting the semi-infinite ray in Chapters 21 and 22 offers an equally liberating gift: it cures the frantic myth that a good life requires conquering everything before the bell rings. Even an immortal with ten thousand years eventually discovers that hurry produces emptiness, while unhurried presence produces joy."
+        - text: "You do not need an extra century to experience the wisdom of Epoch III’s intrinsic craft or Epoch IV’s tender stewardship. A finite life is not a defective version of eternity—it is the concentrated classroom where we learn what is worth carrying forever."
+        - text: "Whether viewed as our solitary luminous flame or as the opening vestibule of an ascending cosmic career, four thousand weeks is long enough to learn patience, to ask forgiveness, to master a craft, and to love deeply without holding back."
+    linen_band:
+      brass: true
+      kicker: "One Mortal Span by the Numbers • Finite Time Teaching Eternal Lessons"
+      stats:
+        - val: "80"
+          lbl: "Earth orbits & harvests in a full mortal life"
+          color: "var(--accent)"
+        - val: "~4,000"
+          lbl: "Weeks from cradle to closing horizon"
+          color: "var(--ink)"
+        - val: "~29,200"
+          lbl: "Sunrises resetting the brain’s SCN clock"
+          color: "var(--brass)"
+        - val: "2.5×10⁹"
+          lbl: "Heartbeats & seconds of lived witness"
+          color: "var(--ink)"
+        - val: "80 ms"
+          lbl: "Neural window binding sight & sound into Now"
+          color: "var(--accent)"
+    footer_label: "SECTION 23.1 • THE ARITHMETIC OF A MORTAL LIFE"
+
+  - id: ch23-seven-threads
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.98
+      label: "SEVEN THREADS"
+    running_left: "CHAPTER 23 • SECTION 23.2"
+    running_right: "SEVEN THREADS WOVEN INTO ONE RIVER"
+    kicker: "Section 23.2"
+    title: "Seven Threads Woven Into One River"
+    lead: "Reuniting twenty-three chapters of horology, cosmology, neuroscience, physics, and philosophy into a single portrait of Time."
+    cols:
+      left:
+        - text: "Looking back from the far bank of Part VII, the apparent fragmentation of time resolves into harmony. The brass escapement ticking in a medieval tower, the strontium lattice sensing a millimeter of gravity, the melanopsin cells waking your hypothalamus at dawn, and the thermodynamic slope leading down from the Big Bang are not rival subjects."
+      right:
+        - text: "They are seven vantage points on one unstoppable river. Physics reveals the astonishing architecture of clocks, light cones, and entropy; biology and philosophy reveal why conscious beings care that the river flows at all."
+    full_table:
+      title: "Grand Synthesis • The Seven Parts of The Unstoppable River"
+      headers:
+        - "Part"
+        - "Domain"
+        - "Core Scientific or Philosophical Discovery"
+        - "Gift to Everyday Living"
+      rows:
+        - - "Part I"
+          - "Horology & Metrology"
+          - "15 orders of precision gain—from shadow sticks to 2026 Sr-87 lattices & Th-229 nuclear clocks."
+          - "Remember clocks are tools we built to serve life, never masters to enslave it."
+        - - "Part II"
+          - "Cosmic & Deep Time"
+          - "65 orders from Planck tick to Dark Era; all history sits in the Cosmic Calendar’s last 12 seconds."
+          - "Honor nature’s evolutionary “time governor” with ecological & moral patience."
+        - - "Part III"
+          - "Biology & Mind"
+          - "Midline SCN + cellular clocks; CFF animal worlds; Holiday Paradox & memory-driven flow."
+          - "Break autopilot with novelty, morning daylight, and undivided sensory focus."
+        - - "Part IV"
+          - "Relativity & 4D"
+          - "No universal “Now”; velocity and gravity warp proper time (GPS +38.7 µs/day; 1-mm redshift)."
+          - "Hold humility: every traveler carries their own faithful worldline through spacetime."
+        - - "Part V"
+          - "Entropy & Quantum"
+          - "Past Hypothesis drives the seven arrows; quantum entanglement & gravity probe time’s roots."
+          - "Love what entropy makes fragile—irreversibility is the price of memory and creation."
+        - - "Part VI"
+          - "Time Travel & Causality"
+          - "Forward travel is real (Krikalev); backward CTCs face Novikov, quantum, and Hawking barriers."
+          - "Stop bargaining with yesterday; freedom operates forward from this unrepeatable hour."
+        - - "Part VII"
+          - "Semi-Infinite Life"
+          - "On [t₀, ∞), repeatable joys, subtotals & widening time-units conquer Makropulos tedium."
+          - "Practice Epoch VI now: make attention, growth, and service your daily wealth."
+    footer_label: "SECTION 23.2 • SEVEN THREADS WOVEN INTO ONE RIVER"
+
+  - id: ch23-luminous-now
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.985
+      label: "LUMINOUS NOW"
+    running_left: "CHAPTER 23 • SECTION 23.3"
+    running_right: "INHABITING THE LUMINOUS PRESENT"
+    kicker: "Section 23.3"
+    title: "Inhabiting the Luminous Present"
+    lead: "Four grounded practices distilled from physics, neuroscience, deep history, and contemplative wisdom for living well inside time."
+    cols:
+      left:
+        - subhead: "1. Cultivate Novelty to Stretch Memory (Part III)"
+          text: "Because retrospective time expands in proportion to fresh episodic memories, routine silently shrinks our years. Learning an unfamiliar instrument, walking an untraveled street, or listening without rehearsing your reply lays down dense temporal anchors—widening a single season in memory without adding a day to the calendar."
+        - subhead: "2. Honor Nature’s Time Governor (Part II)"
+          text: "Geological slowness once cushioned planetary change so ecosystems and ethics could mature alongside power. In an age of rapid artificial intelligence, biotechnology, and climate alteration, deliberate restraint must step in where deep time’s natural brake once stood guard."
+      right:
+        - subhead: "3. Cherish What Entropy Makes Brief (Parts IV–V)"
+          text: "Without the thermodynamic arrow descending from the Big Bang, stars could not shine, memories could not form, and coffee would never warm our hands. Irreversibility guarantees loss, yet it is the exact precondition for music, biography, and courage."
+        - subhead: "4. Widen Your Time-Unit Without Leaving Today (Part VII)"
+          text: "You need not live a thousand years to practice cosmic patience. Every time you plant trees for grandchildren you will never meet, safeguard a watershed, or offer unhurried kindness across a kitchen table, you stretch your time-unit across generations while inhabiting this very instant to the hilt."
+    linen_band:
+      brass: true
+      kicker: "Closing Cadence • Wonder Without Illusion"
+      prose: "From St. Augustine’s candid bewilderment in the fourth century to Professor Jim Al-Khalili’s 2026 Royal Institution lectures, science has never shrunk the mystery of time—it has made the mystery deeper, cleaner, and more luminous. We do not stand outside the river watching it pass. We are the river waking up to wonder at its own current."
+    xrefs:
+      - kicker: "Turn the Page"
+        title: "Pause & Reflect VII: Final Meditation"
+        target: reflect-7
+        desc: "Close the journey beneath turning stars on our final nocturnal spread."
+      - kicker: "Reference Apparatus"
+        title: "Master Scale & Equations Atlas"
+        target: atlas-ref
+        desc: "Consult five millennia of clocks, 65 orders of scale, and 12 key equations."
+      - kicker: "Return to the Beginning"
+        title: "Prologue: On Standing Inside a River"
+        target: prologue
+        desc: "Revisit Augustine’s paradox and the Five Faces of Time with new eyes."
+    footer_label: "SECTION 23.3 • INHABITING THE LUMINOUS PRESENT"

@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 695" width="900" height="695" role="img" aria-label="The Six Epochs of an Immortal Mind: meaning trajectories and comparative synthesis matrix">
+<text x="0" y="13" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.2" font-weight="700" letter-spacing="1.4" fill="#2A5B47">A. TRAJECTORIES OF VITAL MEANING ACROSS UNBOUNDED TIME (LOGARITHMIC EPOCH AXIS)</text>
+<text x="900" y="13" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#6E6A60">Static tedium vs. repeatable joy &amp; progressive subtotals</text>
+<line x1="52.0" y1="30" x2="52.0" y2="182" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="121.7" y="197" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#141821">Epoch I · Euphoria</text>
+<text x="121.7" y="209" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">30–120 yr</text>
+<rect x="191.3" y="30" width="139.3" height="152" fill="#F2ECE0" opacity="0.65"/>
+<line x1="191.3" y1="30" x2="191.3" y2="182" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="261.0" y="197" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#141821">Epoch II · Urgency Crisis</text>
+<text x="261.0" y="209" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">120–300 yr</text>
+<line x1="330.7" y1="30" x2="330.7" y2="182" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="400.3" y="197" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#141821">Epoch III · Mastery</text>
+<text x="400.3" y="209" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">300–1,000 yr</text>
+<rect x="470.0" y="30" width="139.3" height="152" fill="#F2ECE0" opacity="0.65"/>
+<line x1="470.0" y1="30" x2="470.0" y2="182" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="539.7" y="197" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#141821">Epoch IV · Mayfly Love</text>
+<text x="539.7" y="209" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">10³–10⁴ yr</text>
+<line x1="609.3" y1="30" x2="609.3" y2="182" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="679.0" y="197" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#141821">Epoch V · Memory Horizon</text>
+<text x="679.0" y="209" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">10⁴–10⁷ yr</text>
+<rect x="748.7" y="30" width="139.3" height="152" fill="#F2ECE0" opacity="0.65"/>
+<line x1="748.7" y1="30" x2="748.7" y2="182" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="818.3" y="197" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#141821">Epoch VI · Cosmic Patience</text>
+<text x="818.3" y="209" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">Deep Time → ∞</text>
+<line x1="52" y1="159.2" x2="888" y2="159.2" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="44" y="162.2" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">Low</text>
+<line x1="52" y1="106.0" x2="888" y2="106.0" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="44" y="109.0" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">Mid</text>
+<line x1="52" y1="48.2" x2="888" y2="48.2" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="44" y="51.2" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">High</text>
+<line x1="52" y1="30" x2="52" y2="182" stroke="#141821" stroke-width="1.1"/>
+<line x1="52" y1="182" x2="888" y2="182" stroke="#141821" stroke-width="1.1"/>
+<text x="14" y="106.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="600" fill="#6E6A60" transform="rotate(-90 14 106.0)">Vital Meaning &amp; Horizon</text>
+<polyline points="52.0,118.2 65.9,106.7 79.9,95.7 93.8,85.9 107.7,77.8 121.7,71.6 135.6,67.8 149.5,66.5 163.5,69.1 177.4,72.9 191.3,77.4 205.3,82.3 219.2,87.6 233.1,93.3 247.1,99.2 261.0,105.4 274.9,111.9 288.9,118.5 302.8,125.4 316.7,132.4 330.7,139.7 344.6,147.1 358.5,154.6 372.5,154.9 386.4,155.1 400.3,155.4 414.3,155.6 428.2,155.8 442.1,156.1 456.1,156.3 470.0,156.6 483.9,156.8 497.9,157.0 511.8,157.3 525.7,157.5 539.7,157.8 553.6,158.0 567.5,158.2 581.5,158.5 595.4,158.7 609.3,159.0 623.3,159.2 637.2,159.4 651.1,159.7 665.1,159.9 679.0,160.2 692.9,160.4 706.9,160.6 720.8,160.9 734.7,161.1 748.7,161.4 762.6,161.6 776.5,161.8 790.5,162.1 804.4,162.3 818.3,162.6 832.3,162.8 846.2,163.0 860.1,163.3 874.1,163.5 888.0,163.8" fill="none" stroke="#8E242B" stroke-width="2.0" stroke-dasharray="6 4"/>
+<polyline points="52.0,118.2 65.1,112.0 78.3,105.9 91.4,99.7 104.5,93.6 117.7,87.4 130.8,81.3 144.0,75.2 157.1,78.6 170.2,88.8 183.4,98.7 196.5,107.9 209.6,116.3 222.8,123.6 235.9,129.7 249.1,134.4 262.2,137.6 275.3,139.2 288.5,133.4 301.6,123.0 314.7,114.2 327.9,106.9 341.0,100.7 354.2,95.6 367.3,91.3 380.4,87.8 393.6,84.8 406.7,82.3 419.8,80.2 433.0,78.4 446.1,77.0 459.3,75.7 472.4,74.7 485.5,73.9 498.7,73.2 511.8,72.6" fill="none" stroke="#9E6F21" stroke-width="2.1" stroke-dasharray="2.5 3"/>
+<circle cx="511.8" cy="72.6" r="3.6" fill="#9E6F21"/>
+<polyline points="52.0,118.2 59.0,112.4 65.9,106.7 72.9,101.1 79.9,95.7 86.8,90.7 93.8,85.9 100.8,81.6 107.7,77.8 114.7,74.4 121.7,71.6 128.6,69.4 135.6,67.8 142.6,66.8 149.5,66.5 156.5,71.0 163.5,75.4 170.4,79.8 177.4,84.1 184.4,88.2 191.3,92.1 198.3,95.8 205.3,99.2 212.2,102.4 219.2,105.3 226.2,107.8 233.1,110.0 240.1,111.8 247.1,113.3 254.0,114.3 261.0,114.9 268.0,115.1 274.9,111.6 281.9,108.4 288.9,105.4 295.8,102.9 302.8,100.9 309.8,99.4 316.7,98.4 323.7,97.9 330.7,97.6 337.6,97.6 344.6,97.6 351.6,97.5 358.5,97.1 365.5,96.4 372.5,95.3 379.4,93.8 386.4,91.8 393.4,89.5 400.3,86.9 407.3,84.3 414.3,81.6 421.2,79.1 428.2,77.0 435.2,75.2 442.1,74.0 449.1,73.2 456.1,72.9 463.0,73.1 470.0,73.5 477.0,74.1 483.9,74.8 490.9,75.3 497.9,75.5 504.8,75.4 511.8,74.9 518.8,73.9 525.7,72.5 532.7,70.7 539.7,68.6 546.6,66.4 553.6,64.3 560.6,62.3 567.5,60.6 574.5,59.3 581.5,58.5 588.4,58.1 595.4,58.3 602.4,58.8 609.3,59.6 616.3,60.6 623.3,61.6 630.2,62.5 637.2,63.1 644.2,63.3 651.1,63.1 658.1,62.4 665.1,61.3 672.0,59.8 679.0,58.1 686.0,56.2 692.9,54.3 699.9,52.6 706.9,51.1 713.8,50.1 720.8,49.5 727.8,49.4 734.7,49.8 741.7,50.5 748.7,51.6 755.6,52.8 762.6,54.0 769.6,55.1 776.5,55.9 783.5,56.3 790.5,56.3 797.4,55.8 804.4,54.9 811.4,53.6 818.3,52.0 825.3,50.2 832.3,48.5 839.2,47.0 846.2,45.7 853.2,44.8 860.1,44.3 867.1,44.4 874.1,44.9 881.0,45.8 888.0,47.0" fill="none" stroke="#2A5B47" stroke-width="2.6"/>
+<circle cx="407.3" cy="80.2" r="4.3" fill="#FBF9F4" stroke="#9E6F21" stroke-width="2.0"/>
+<text x="407.3" y="72.2" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#2A5B47">S₁</text>
+<circle cx="546.6" cy="63.4" r="4.3" fill="#FBF9F4" stroke="#9E6F21" stroke-width="2.0"/>
+<text x="546.6" y="55.4" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#2A5B47">S₂</text>
+<circle cx="686.0" cy="52.8" r="4.3" fill="#FBF9F4" stroke="#9E6F21" stroke-width="2.0"/>
+<text x="686.0" y="44.8" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#2A5B47">S₃</text>
+<circle cx="825.3" cy="45.2" r="4.3" fill="#FBF9F4" stroke="#9E6F21" stroke-width="2.0"/>
+<text x="825.3" y="37.2" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#2A5B47">S₄ → ∞</text>
+<text x="876.9" y="81.7" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#2A5B47">Fischer Repeatable Joy &amp; Urantia Progressive Subtotals</text>
+<text x="449.1" y="112.1" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="600" fill="#9E6F21">Groundhog Day loop mastery</text>
+<text x="876.9" y="152.7" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#8E242B">Williams’s Makropulos Collapse (fixed desires → tedium)</text>
+<line x1="0" y1="232" x2="900" y2="232" stroke="#141821" stroke-width="1.2"/>
+<text x="0" y="249" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.2" font-weight="700" letter-spacing="1.4" fill="#2A5B47">B. THE SIX PSYCHOLOGICAL EPOCHS &amp; EXPANDING TIME-UNITS MATRIX</text>
+<text x="0" y="266" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.1" fill="#6E6A60">EPOCH &amp; SPAN</text>
+<text x="136" y="266" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.1" fill="#6E6A60">INNER SHIFT</text>
+<text x="322" y="266" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.1" fill="#6E6A60">SECULAR PHILOSOPHY &amp; LITERATURE</text>
+<text x="538" y="266" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.1" fill="#6E6A60">URANTIA BOOK SYNTHESIS</text>
+<text x="780" y="266" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.1" fill="#6E6A60">TIME-UNIT SCALE</text>
+<line x1="0" y1="272" x2="900" y2="272" stroke="#141821" stroke-width="0.9"/>
+<rect x="0" y="281.0" width="3.2" height="58.5" fill="#15605E"/>
+<line x1="0" y1="344.5" x2="900" y2="344.5" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="11" y="298.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="0.6" fill="#15605E">EPOCH I</text>
+<text x="11" y="313.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#3B404C">Years 30–120</text>
+<text x="136" y="296.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#141821">Euphoria of Margin</text>
+<text x="136" y="310.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">Death of hurry &amp; FOMO;</text>
+<text x="136" y="323.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">fearless career pivots.</text>
+<text x="322" y="296.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Phil Connors’ early binge;</text>
+<text x="322" y="309.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">freedom from biological</text>
+<text x="322" y="323.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">deadlines &amp; regret.</text>
+<text x="538" y="296.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Mortal life as “vestibule”</text>
+<text x="538" y="309.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">(112:0.1): initial arena for</text>
+<text x="538" y="323.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">free-will moral choice.</text>
+<text x="780" y="297.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" font-weight="600" fill="#15605E">Days → Years</text>
+<rect x="780" y="304.0" width="116" height="7" fill="#E4DEC9"/>
+<rect x="780" y="304.0" width="20.9" height="7" fill="#15605E"/>
+<text x="780" y="325.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#6E6A60">Immediate impulse</text>
+<rect x="0" y="349.5" width="3.2" height="58.5" fill="#8E242B"/>
+<line x1="0" y1="413.0" x2="900" y2="413.0" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="11" y="366.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="0.6" fill="#8E242B">EPOCH II</text>
+<text x="11" y="381.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#3B404C">Years 120–300</text>
+<text x="136" y="364.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#141821">Collapse of Urgency</text>
+<text x="136" y="378.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">Decade-long delay;</text>
+<text x="136" y="391.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">first sting of tedium.</text>
+<text x="322" y="364.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Williams (1973) Makropulos</text>
+<text x="322" y="378.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">dilemma; Hägglund (2019):</text>
+<text x="322" y="391.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">scarcity fuels devotion.</text>
+<text x="538" y="364.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Warning against stagnation:</text>
+<text x="538" y="378.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">“All static, dead, concepts</text>
+<text x="538" y="391.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">are potentially evil” (118).</text>
+<text x="780" y="365.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" font-weight="600" fill="#8E242B">Decades</text>
+<rect x="780" y="372.5" width="116" height="7" fill="#E4DEC9"/>
+<rect x="780" y="372.5" width="37.1" height="7" fill="#8E242B"/>
+<text x="780" y="393.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#6E6A60">Deferred urgency</text>
+<rect x="0" y="418.0" width="3.2" height="58.5" fill="#9E6F21"/>
+<line x1="0" y1="481.5" x2="900" y2="481.5" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="11" y="435.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="0.6" fill="#9E6F21">EPOCH III</text>
+<text x="11" y="450.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#3B404C">Years 300–1,000</text>
+<text x="136" y="433.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#141821">Crucible of Mastery</text>
+<text x="136" y="447.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">Status fades; pure craft,</text>
+<text x="136" y="460.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">music, science &amp; poetry.</text>
+<text x="322" y="433.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Groundhog Day turning point:</text>
+<text x="322" y="446.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">piano, ice sculpture &amp; service</text>
+<text x="322" y="460.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">pursued for intrinsic beauty.</text>
+<text x="538" y="433.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Infinite-series “subtotals”</text>
+<text x="538" y="446.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">(118:0.12): full joy at each</text>
+<text x="538" y="460.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">stage awakens next horizon.</text>
+<text x="780" y="434.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" font-weight="600" fill="#9E6F21">Centuries</text>
+<rect x="780" y="441.0" width="116" height="7" fill="#E4DEC9"/>
+<rect x="780" y="441.0" width="55.7" height="7" fill="#9E6F21"/>
+<text x="780" y="462.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#6E6A60">Craft horizon</text>
+<rect x="0" y="486.5" width="3.2" height="58.5" fill="#B5472A"/>
+<line x1="0" y1="550.0" x2="900" y2="550.0" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="11" y="503.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="0.6" fill="#B5472A">EPOCH IV</text>
+<text x="11" y="518.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#3B404C">10³–10⁴ Years</text>
+<text x="136" y="501.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#141821">Mayfly Paradox</text>
+<text x="136" y="515.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">Surviving loved ones;</text>
+<text x="136" y="528.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">numbness → tender care.</text>
+<text x="322" y="501.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Beauvoir (1946) Fosca’s grief;</text>
+<text x="322" y="515.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">learning to cherish mortals</text>
+<text x="322" y="528.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">precisely for their brevity.</text>
+<text x="538" y="501.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Time as insulating medium</text>
+<text x="538" y="515.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">(118:9.1) &amp; widening circle</text>
+<text x="538" y="528.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">of evolutionary fellowship.</text>
+<text x="780" y="502.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" font-weight="600" fill="#B5472A">Civilizations</text>
+<rect x="780" y="509.5" width="116" height="7" fill="#E4DEC9"/>
+<rect x="780" y="509.5" width="75.4" height="7" fill="#B5472A"/>
+<text x="780" y="530.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#6E6A60">Multi-generational</text>
+<rect x="0" y="555.0" width="3.2" height="58.5" fill="#1E356B"/>
+<line x1="0" y1="618.5" x2="900" y2="618.5" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="11" y="572.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="0.6" fill="#1E356B">EPOCH V</text>
+<text x="11" y="587.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#3B404C">10⁴–10⁷ Years</text>
+<text x="136" y="570.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#141821">Memory Horizon</text>
+<text x="136" y="584.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">Finite cortical synapses;</text>
+<text x="136" y="597.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">serial Ship of Theseus.</text>
+<text x="322" y="570.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Borges (Funes, The Immortal);</text>
+<text x="322" y="583.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">Janet (1877) log compression;</text>
+<text x="322" y="597.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">curating external archives.</text>
+<text x="538" y="570.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Enlarging perception (130:7):</text>
+<text x="538" y="583.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">mind outgrows narrow sequence</text>
+<text x="538" y="597.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">toward panoramic wholeness.</text>
+<text x="780" y="571.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" font-weight="600" fill="#1E356B">Geological Eras</text>
+<rect x="780" y="578.0" width="116" height="7" fill="#E4DEC9"/>
+<rect x="780" y="578.0" width="95.1" height="7" fill="#1E356B"/>
+<text x="780" y="599.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#6E6A60">Archival memory</text>
+<rect x="0" y="618.5" width="900" height="68.5" fill="#F2ECE0"/>
+<rect x="0" y="623.5" width="3.2" height="58.5" fill="#2A5B47"/>
+<line x1="0" y1="687.0" x2="900" y2="687.0" stroke="#E4DEC9" stroke-width="0.8"/>
+<text x="11" y="640.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="0.6" fill="#2A5B47">EPOCH VI</text>
+<text x="11" y="655.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#3B404C">Deep Time → ∞</text>
+<text x="136" y="638.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#141821">Cosmic Patience</text>
+<text x="136" y="652.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">Attention, growth &amp;</text>
+<text x="136" y="665.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" fill="#3B404C">service become infinite.</text>
+<text x="322" y="638.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#141821">Fischer (1994, 2023): deep</text>
+<text x="322" y="652.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">repeatable joys inside an</text>
+<text x="322" y="665.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">open, ever-changing cosmos.</text>
+<text x="538" y="638.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="600" fill="#2A5B47">Time Unit of Maturity (118:1):</text>
+<text x="538" y="652.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">live more intensely in Now</text>
+<text x="538" y="665.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="400" fill="#3B404C">while escaping its narrowness.</text>
+<text x="780" y="639.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" font-weight="600" fill="#2A5B47">Panoramic Now</text>
+<rect x="780" y="646.5" width="116" height="7" fill="#E4DEC9"/>
+<rect x="780" y="646.5" width="116.0" height="7" fill="#2A5B47"/>
+<text x="780" y="667.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#6E6A60">Past + Present + Future</text>
+</svg>

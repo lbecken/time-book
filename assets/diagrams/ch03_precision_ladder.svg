@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 585" width="900" height="585" role="img" aria-label="Logarithmic precision ladder spanning 5,000 years of horology from sundials to 2026 optical lattice and thorium nuclear clocks">
+<rect x="76" y="428.7" width="650" height="79.3" fill="#F2ECE0"/>
+<line x1="76" y1="428.7" x2="726" y2="428.7" stroke="#A16D1A" stroke-width="1.3" stroke-dasharray="5 3"/>
+<text x="86" y="422.7" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" letter-spacing="0.9" fill="#A16D1A">COSMOLOGICAL THRESHOLD — 1 S DRIFT / 13.787 GYR (AGE OF UNIVERSE)</text>
+<line x1="76" y1="59.6" x2="726" y2="59.6" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="59.6" x2="76" y2="59.6" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="62.8" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−2</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="59.6" x2="731" y2="59.6" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="62.8" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="400" fill="#6E6A60">±15 min / day</text>
+<line x1="76" y1="106.8" x2="726" y2="106.8" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="106.8" x2="76" y2="106.8" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="110.0" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−4</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="106.8" x2="731" y2="106.8" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="110.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="400" fill="#6E6A60">±10 sec / day</text>
+<line x1="76" y1="154.0" x2="726" y2="154.0" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="154.0" x2="76" y2="154.0" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="157.2" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−6</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="154.0" x2="731" y2="154.0" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="157.2" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="400" fill="#6E6A60">±0.1 sec / day</text>
+<line x1="76" y1="201.2" x2="726" y2="201.2" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="201.2" x2="76" y2="201.2" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="204.4" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−8</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="201.2" x2="731" y2="201.2" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="204.4" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="400" fill="#6E6A60">1 sec / 3 years</text>
+<line x1="76" y1="248.4" x2="726" y2="248.4" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="248.4" x2="76" y2="248.4" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="251.6" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−10</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="248.4" x2="731" y2="248.4" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="251.6" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="400" fill="#6E6A60">1 sec / 300 years</text>
+<line x1="76" y1="295.6" x2="726" y2="295.6" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="295.6" x2="76" y2="295.6" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="298.8" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−12</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="295.6" x2="731" y2="295.6" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="298.8" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="400" fill="#6E6A60">1 sec / 30,000 yr</text>
+<line x1="76" y1="342.8" x2="726" y2="342.8" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="342.8" x2="76" y2="342.8" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="346.0" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−14</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="342.8" x2="731" y2="342.8" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="346.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="400" fill="#6E6A60">1 sec / 3 Myr</text>
+<line x1="76" y1="390.0" x2="726" y2="390.0" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="390.0" x2="76" y2="390.0" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="393.2" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−16</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="390.0" x2="731" y2="390.0" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="393.2" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="400" fill="#6E6A60">1 sec / 300 Myr</text>
+<line x1="76" y1="437.2" x2="726" y2="437.2" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="437.2" x2="76" y2="437.2" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="440.4" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−18</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="437.2" x2="731" y2="437.2" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="440.4" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="600" fill="#A16D1A">1 sec / 30 Gyr</text>
+<line x1="76" y1="484.4" x2="726" y2="484.4" stroke="#E4DEC9" stroke-width="0.75"/>
+<line x1="71" y1="484.4" x2="76" y2="484.4" stroke="#141821" stroke-width="0.9"/>
+<text x="67" y="487.6" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">10<tspan dy="-3.3" font-size="6.4">−20</tspan><tspan dy="3.3"></tspan></text>
+<line x1="726" y1="484.4" x2="731" y2="484.4" stroke="#CFC9BC" stroke-width="0.9"/>
+<text x="736" y="487.6" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="600" fill="#A16D1A">1 sec / 3,000 Gyr</text>
+<text x="68" y="24" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.0" fill="#6E6A60">DRIFT (s/s)</text>
+<text x="736" y="24" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.0" fill="#6E6A60">EQUIVALENT CLOCK ERROR</text>
+<text x="221.0" y="24" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" letter-spacing="1.2" fill="#A16D1A">ASTRONOMICAL &amp; MECHANICAL ERA</text>
+<text x="550.0" y="24" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" letter-spacing="1.2" fill="#1E356B">QUANTUM, OPTICAL &amp; NUCLEAR ERA (1920 – 2030)</text>
+<line x1="76" y1="36" x2="76" y2="508" stroke="#141821" stroke-width="1.1"/>
+<line x1="76" y1="508" x2="364.0" y2="508" stroke="#141821" stroke-width="1.1"/>
+<line x1="378.0" y1="508" x2="726" y2="508" stroke="#141821" stroke-width="1.1"/>
+<line x1="367.0" y1="36" x2="367.0" y2="508" stroke="#CFC9BC" stroke-width="0.7" stroke-dasharray="3 3"/>
+<line x1="375.0" y1="36" x2="375.0" y2="508" stroke="#CFC9BC" stroke-width="0.7" stroke-dasharray="3 3"/>
+<line x1="361.0" y1="514" x2="369.0" y2="502" stroke="#141821" stroke-width="1.1"/>
+<line x1="371.0" y1="514" x2="379.0" y2="502" stroke="#141821" stroke-width="1.1"/>
+<line x1="88.0" y1="508" x2="88.0" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="88.0" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">1500 BCE</text>
+<line x1="146.5" y1="508" x2="146.5" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="146.5" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">1088</text>
+<line x1="194.4" y1="508" x2="194.4" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="194.4" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">1386</text>
+<line x1="252.9" y1="508" x2="252.9" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="252.9" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">1656</text>
+<line x1="300.8" y1="508" x2="300.8" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="300.8" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">1761</text>
+<line x1="408.2" y1="508" x2="408.2" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="408.2" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">1927</text>
+<line x1="489.2" y1="508" x2="489.2" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="489.2" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">1955</text>
+<line x1="561.6" y1="508" x2="561.6" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="561.6" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">1980</text>
+<line x1="633.9" y1="508" x2="633.9" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="633.9" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">2005</text>
+<line x1="694.6" y1="508" x2="694.6" y2="513" stroke="#141821" stroke-width="0.9"/>
+<text x="694.6" y="526" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">2026</text>
+<polyline points="88.0,57.2 146.5,80.8 252.9,102.1 300.8,144.6" fill="none" stroke="#A16D1A" stroke-width="2.0"/>
+<line x1="300.8" y1="144.6" x2="408.2" y2="201.2" stroke="#CFC9BC" stroke-width="1.4" stroke-dasharray="4 3"/>
+<polyline points="408.2,201.2 489.2,224.8 524.0,283.8 616.5,378.2 662.8,430.1 691.8,439.3" fill="none" stroke="#1E356B" stroke-width="2.2"/>
+<line x1="691.8" y1="439.3" x2="697.0" y2="489.1" stroke="#4C2A85" stroke-width="1.8" stroke-dasharray="4 3"/>
+<circle cx="88.0" cy="57.2" r="4.0" fill="#FBF9F4" stroke="#A16D1A" stroke-width="2.0"/>
+<line x1="88.0" y1="57.2" x2="94.0" y2="42.2" stroke="#A16D1A" stroke-width="0.7" opacity="0.65"/>
+<text x="98.0" y="45.2" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#A16D1A">Sundial &amp; Clepsydra</text>
+<text x="98.0" y="56.4" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">~15–30 min/day</text>
+<circle cx="146.5" cy="80.8" r="4.0" fill="#FBF9F4" stroke="#A16D1A" stroke-width="2.0"/>
+<line x1="146.5" y1="80.8" x2="96.5" y2="109.8" stroke="#A16D1A" stroke-width="0.7" opacity="0.65"/>
+<text x="100.5" y="112.8" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#A16D1A">Su Song Cosmic Engine</text>
+<text x="100.5" y="124.0" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Kaifeng • ~1–2 min/day</text>
+<circle cx="194.4" cy="59.6" r="3.6" fill="#FBF9F4" stroke="#6E6A60" stroke-width="1.5"/>
+<line x1="194.4" y1="59.6" x2="200.4" y2="38.6" stroke="#6E6A60" stroke-width="0.7" opacity="0.65"/>
+<text x="204.4" y="41.6" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#6E6A60">Cathedral Turret Clocks</text>
+<text x="204.4" y="52.8" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Verge &amp; foliot • equal hours</text>
+<circle cx="252.9" cy="102.1" r="4.0" fill="#FBF9F4" stroke="#A16D1A" stroke-width="2.0"/>
+<line x1="252.9" y1="102.1" x2="262.9" y2="89.1" stroke="#A16D1A" stroke-width="0.7" opacity="0.65"/>
+<text x="266.9" y="92.1" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#A16D1A">Huygens Pendulum</text>
+<text x="266.9" y="103.3" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">60× leap • ~15 s → 1 s/day</text>
+<circle cx="300.8" cy="144.6" r="4.0" fill="#FBF9F4" stroke="#A16D1A" stroke-width="2.0"/>
+<line x1="300.8" y1="144.6" x2="292.8" y2="157.6" stroke="#A16D1A" stroke-width="0.7" opacity="0.65"/>
+<text x="288.8" y="160.6" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#A16D1A">Harrison H4 Chronometer</text>
+<text x="288.8" y="171.8" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">5.1 s in 81 days at sea</text>
+<circle cx="408.2" cy="201.2" r="4.0" fill="#FBF9F4" stroke="#3C6487" stroke-width="2.0"/>
+<line x1="408.2" y1="201.2" x2="414.2" y2="188.2" stroke="#3C6487" stroke-width="0.7" opacity="0.65"/>
+<text x="418.2" y="191.2" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#3C6487">Quartz Crystal</text>
+<text x="418.2" y="202.4" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Bell Labs • 32,768 Hz</text>
+<circle cx="489.2" cy="224.8" r="4.0" fill="#FBF9F4" stroke="#1E356B" stroke-width="2.0"/>
+<line x1="489.2" y1="224.8" x2="497.2" y2="211.8" stroke="#1E356B" stroke-width="0.7" opacity="0.65"/>
+<text x="501.2" y="214.8" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#1E356B">NPL Caesium-133</text>
+<text x="501.2" y="226.0" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Essen &amp; Parry • 1 s / 300 yr</text>
+<circle cx="524.0" cy="283.8" r="4.0" fill="#FBF9F4" stroke="#1E356B" stroke-width="2.0"/>
+<line x1="524.0" y1="283.8" x2="532.0" y2="272.8" stroke="#1E356B" stroke-width="0.7" opacity="0.65"/>
+<text x="536.0" y="275.8" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#1E356B">SI Second Redefined</text>
+<text x="536.0" y="287.0" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">9,192,631,770 Hz</text>
+<circle cx="616.5" cy="378.2" r="4.0" fill="#FBF9F4" stroke="#15605E" stroke-width="2.0"/>
+<line x1="616.5" y1="378.2" x2="606.5" y2="375.2" stroke="#15605E" stroke-width="0.7" opacity="0.65"/>
+<text x="602.5" y="378.2" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#15605E">Cs Atomic Fountains</text>
+<text x="602.5" y="389.4" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Laser-cooled • 1 s / 100 Myr</text>
+<circle cx="662.8" cy="430.1" r="4.0" fill="#FBF9F4" stroke="#15605E" stroke-width="2.0"/>
+<line x1="662.8" y1="430.1" x2="622.8" y2="405.1" stroke="#15605E" stroke-width="0.7" opacity="0.65"/>
+<text x="618.8" y="408.1" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#15605E">Sr-87 Optical Lattice (2015)</text>
+<text x="618.8" y="419.3" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Passes 13.8 Gyr cosmic age</text>
+<circle cx="691.8" cy="439.3" r="6.8" fill="none" stroke="#8E242B" stroke-width="1.0" opacity="0.55"/>
+<circle cx="691.8" cy="439.3" r="4.2" fill="#8E242B"/>
+<line x1="691.8" y1="439.3" x2="677.8" y2="448.3" stroke="#8E242B" stroke-width="0.7" opacity="0.65"/>
+<text x="673.8" y="451.3" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#8E242B">JILA / USTC Sr-87 (2024–26)</text>
+<text x="673.8" y="462.5" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">8.1 × 10<tspan dy="-3.0" font-size="6.2">−19</tspan><tspan dy="3.0"></tspan> • 1 s / 40 Gyr</text>
+<circle cx="697.0" cy="489.1" r="6.8" fill="none" stroke="#4C2A85" stroke-width="1.0" opacity="0.55"/>
+<circle cx="697.0" cy="489.1" r="4.2" fill="#4C2A85"/>
+<line x1="697.0" y1="489.1" x2="683.0" y2="483.1" stroke="#4C2A85" stroke-width="0.7" opacity="0.65"/>
+<text x="679.0" y="486.1" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" font-weight="700" fill="#4C2A85">Th-229 Nuclear Clock (Oct 2026)</text>
+<text x="679.0" y="497.3" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">TU Wien &amp; JILA • target 10<tspan dy="-3.0" font-size="6.2">−20</tspan><tspan dy="3.0"></tspan>–10<tspan dy="-3.0" font-size="6.2">−21</tspan><tspan dy="3.0"></tspan></text>
+<line x1="76" y1="548" x2="224" y2="548" stroke="#A16D1A" stroke-width="2.0"/>
+<text x="76" y="562" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.0" fill="#A16D1A">I. SKY &amp; WATER</text>
+<text x="76" y="574" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#6E6A60">Sun shadow &amp; gravity flow</text>
+<line x1="238" y1="548" x2="400" y2="548" stroke="#A16D1A" stroke-width="2.0"/>
+<text x="238" y="562" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.0" fill="#A16D1A">II. MECHANICAL</text>
+<text x="238" y="574" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#6E6A60">Pendulum &amp; spiral spring</text>
+<line x1="414" y1="548" x2="592" y2="548" stroke="#1E356B" stroke-width="2.0"/>
+<text x="414" y="562" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.0" fill="#1E356B">III. CRYSTAL &amp; MICROWAVE</text>
+<text x="414" y="574" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#6E6A60">Quartz 32 kHz → Cs 9.2 GHz</text>
+<line x1="606" y1="548" x2="802" y2="548" stroke="#4C2A85" stroke-width="2.0"/>
+<text x="606" y="562" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.0" fill="#4C2A85">IV. OPTICAL &amp; NUCLEAR</text>
+<text x="606" y="574" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#6E6A60">Sr-87 429 THz → Th-229 nucleus</text>
+</svg>

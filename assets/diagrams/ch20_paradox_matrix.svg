@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-label="Three scientific verdicts on backward time travel: Novikov Self-Consistency, Deutsch Quantum CTCs, and Hawking Chronology Protection">
+<line x1="0" y1="0.8" x2="900" y2="0.8" stroke="#141821" stroke-width="1.2"/>
+<text x="0" y="19" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" letter-spacing="1.5" fill="#4C2A85">FIGURE 20.1  •  THREE SCIENTIFIC VERDICTS ON CLOSED TIMELIKE CURVES &amp; CAUSAL PARADOXES</text>
+<line x1="0" y1="40" x2="282" y2="40" stroke="#15605E" stroke-width="2.2"/>
+<text x="0" y="56" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" letter-spacing="1.0" fill="#15605E">VERDICT I  •  1980s</text>
+<text x="0" y="73" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.0" fill="#141821">Novikov Self-Consistency</text>
+<line x1="309" y1="40" x2="591" y2="40" stroke="#4C2A85" stroke-width="2.2"/>
+<text x="309" y="56" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" letter-spacing="1.0" fill="#4C2A85">VERDICT II  •  1991</text>
+<text x="309" y="73" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.0" fill="#141821">Deutsch Quantum CTCs</text>
+<line x1="618" y1="40" x2="900" y2="40" stroke="#8E242B" stroke-width="2.2"/>
+<text x="618" y="56" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" letter-spacing="1.0" fill="#8E242B">VERDICT III  •  1992</text>
+<text x="618" y="73" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.0" fill="#141821">Hawking Chronology Protection</text>
+<line x1="295.5" y1="40" x2="295.5" y2="262" stroke="#CFC9BC" stroke-width="0.75"/>
+<line x1="604.5" y1="40" x2="604.5" y2="262" stroke="#CFC9BC" stroke-width="0.75"/>
+<rect x="0" y="84" width="282" height="120" fill="#F2ECE0" opacity="0.45"/>
+<circle cx="228" cy="126" r="14" fill="#FBF9F4" stroke="#15605E" stroke-width="1.8"/>
+<text x="228" y="129" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" font-weight="600" fill="#15605E">A</text>
+<circle cx="92" cy="108" r="14" fill="#FBF9F4" stroke="#15605E" stroke-width="1.8"/>
+<text x="92" y="111" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" font-weight="600" fill="#15605E">B</text>
+<line x1="24" y1="184" x2="140" y2="152" stroke="#141821" stroke-width="1.8"/>
+<line x1="140" y1="152" x2="212" y2="131" stroke="#15605E" stroke-width="2.0"/>
+<polygon points="214,130 205,129 208,136" fill="#15605E"/>
+<line x1="104" y1="118" x2="140" y2="152" stroke="#9E6F21" stroke-width="2.0" stroke-dasharray="4 2"/>
+<line x1="140" y1="152" x2="220" y2="188" stroke="#9E6F21" stroke-width="1.6" stroke-dasharray="4 2"/>
+<circle cx="140" cy="152" r="5.5" fill="#FBF9F4" stroke="#15605E" stroke-width="2"/>
+<text x="24" y="197" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" fill="#6E6A60">Younger ball</text>
+<text x="108" y="142" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" fill="#15605E">Glancing nudge</text>
+<text x="156" y="101" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.7" fill="#9E6F21">Older self exits B</text>
+<text x="0" y="224" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" fill="#15605E">Single self-consistent timeline:</text>
+<text x="0" y="238" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#3B404C">Only non-contradictory loops have nonzero</text>
+<text x="0" y="252" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#3B404C">probability; paradoxes cannot occur.</text>
+<rect x="309" y="84" width="282" height="120" fill="#F2ECE0" opacity="0.45"/>
+<line x1="326" y1="114" x2="574" y2="114" stroke="#1E356B" stroke-width="2.0"/>
+<text x="328" y="106" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.1" font-weight="700" fill="#1E356B">BRANCH 1 (Original History)</text>
+<line x1="392" y1="174" x2="574" y2="174" stroke="#4C2A85" stroke-width="2.2"/>
+<path d="M 358,114 Q 375,174 392,174" fill="none" stroke="#4C2A85" stroke-width="1.6" stroke-dasharray="3 2"/>
+<text x="412" y="190" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.1" font-weight="700" fill="#4C2A85">BRANCH 2 (Altered Reality)</text>
+<path d="M 526,114 C 526,154 426,136 398,170" fill="none" stroke="#9E6F21" stroke-width="2.0"/>
+<polygon points="395,173 404,171 399,164" fill="#9E6F21"/>
+<circle cx="526" cy="114" r="4.2" fill="#FBF9F4" stroke="#1E356B" stroke-width="2"/>
+<circle cx="394" cy="174" r="4.2" fill="#FBF9F4" stroke="#4C2A85" stroke-width="2"/>
+<text x="498" y="159" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" font-weight="700" fill="#9E6F21">CTC jump</text>
+<text x="534" y="106" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.6" fill="#6E6A60">Departs</text>
+<text x="309" y="224" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" fill="#4C2A85">Quantum multiverse resolution:</text>
+<text x="309" y="238" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#3B404C">Exiting into an orthogonal quantum branch</text>
+<text x="309" y="252" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#3B404C">preserves birth in Branch 1 without clash.</text>
+<rect x="618" y="84" width="282" height="120" fill="#F2ECE0" opacity="0.45"/>
+<line x1="788" y1="90" x2="788" y2="196" stroke="#8E242B" stroke-width="1.8" stroke-dasharray="4 2"/>
+<text x="794" y="102" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" fill="#8E242B">CAUCHY</text>
+<text x="794" y="113" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" fill="#8E242B">HORIZON</text>
+<ellipse cx="666" cy="148" rx="22" ry="18" fill="none" stroke="#8E242B" stroke-width="1.1" opacity="0.45"/>
+<ellipse cx="710" cy="148" rx="26" ry="24" fill="none" stroke="#8E242B" stroke-width="1.7" opacity="0.72"/>
+<ellipse cx="754" cy="148" rx="24" ry="30" fill="none" stroke="#8E242B" stroke-width="2.2" opacity="1.0"/>
+<polyline points="634.0,192.0 637.8,192.0 641.7,192.0 645.5,192.0 649.4,192.0 653.2,192.0 657.1,192.0 660.9,191.9 664.8,191.9 668.6,191.8 672.5,191.7 676.3,191.6 680.2,191.4 684.0,191.1 687.8,190.8 691.7,190.4 695.5,190.0 699.4,189.4 703.2,188.7 707.1,187.8 710.9,186.8 714.8,185.6 718.6,184.2 722.5,182.6 726.3,180.8 730.2,178.7 734.0,176.3 737.8,173.6 741.7,170.6 745.5,167.2 749.4,163.4 753.2,159.2 757.1,154.5 760.9,149.4 764.8,143.7 768.6,137.4 772.5,130.6 776.3,123.1 780.2,114.9 784.0,106.0" fill="none" stroke="#8E242B" stroke-width="2.4"/>
+<circle cx="784" cy="106" r="4.5" fill="#8E242B"/>
+<text x="634" y="104" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" fill="#8E242B">Vacuum stress → ∞</text>
+<text x="634" y="116" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.7" fill="#3B404C">Virtual photons pile up</text>
+<text x="794" y="168" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" fill="#141821">Throat</text>
+<text x="794" y="180" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" fill="#141821">vaporized</text>
+<text x="618" y="224" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" fill="#8E242B">Quantum back-reaction veto:</text>
+<text x="618" y="238" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#3B404C">Diverging vacuum fluctuations destroy any</text>
+<text x="618" y="252" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#3B404C">nascent CTC, keeping history safe.</text>
+</svg>

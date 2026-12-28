@@ -1,0 +1,128 @@
+pages:
+  - id: ch09
+    type: chapter_hero
+    theme: theme-p3
+    vernier:
+      pos: 0.275
+      label: "4 ms – 1.4 s"
+    running_left: "PART III • THE ELASTIC CLOCK"
+    running_right: "CHAPTER 09 • COMPARATIVE SENSORY TIME"
+    ch_num: "09"
+    title: "Animal Time:<br/>Slow Motion &amp; Fast Forward"
+    deck: "A rolled-up newspaper descends like lightning to a human eye—yet to a housefly sampling visual reality four times faster, our swatter drifts across the air like a lumbering cloud."
+    left_paragraphs:
+      - "Everyone who has tried to swat a kitchen fly has confronted an evolutionary mismatch in clock speed. Even when your hand flashes downward in a fraction of a second, the insect calmly launches backward before the breeze arrives. The fly does not possess superhuman muscles so much as a radically finer temporal microscope: its photoreceptors and wing-steering neurons refresh roughly <strong>250 times every second</strong>, slicing each human blink into dozens of distinct frames."
+      - "Biologists quantify this visual sampling ceiling using <strong>Critical Flicker Fusion (CFF)</strong>—the lowest flash rate at which a pulsing light appears steady rather than strobing. For humans, flicker fuses near <strong>60 Hz</strong>, which is why 24-frame cinema and 60-hertz screens melt into continuous motion. Across the animal kingdom, however, CFF spans more than two orders of magnitude—from <strong>0.7 Hz</strong> in a reef starfish to <strong>146 Hz</strong> in small songbirds and over <strong>250 Hz</strong> in fast aerial insects."
+    pullquote:
+      text: "“Without a living subject, there can be neither space nor time… Every animal carries its own sensory bubble—its Umwelt—governed by its own unmistakable measure of the moment.”"
+      cite: "— Jakob von Uexküll, A Foray into the Worlds of Animals and Humans (1934)"
+    right_paragraphs:
+      - "Step outside the human frequency band and familiar rooms transform immediately. To a domestic dog (~75–80 Hz), an older 50-hertz fluorescent bulb flickers distractingly like a strobe lamp; to a leatherback sea turtle gliding through dim oceans (~15 Hz), rapid ripples dissolve into languid swells. Nature never agreed on a single frame rate for reality."
+    metrics:
+      - value: "~250 Hz"
+        label: "Housefly &amp; blowfly visual flicker fusion (~4 ms per sensory frame)"
+        gold: true
+      - value: "146 Hz"
+        label: "Pied flycatcher CFF—highest recorded vertebrate temporal resolution"
+        gold: false
+      - value: "~60 Hz"
+        label: "Human visual flicker fusion (~16.7 ms temporal sampling interval)"
+        gold: false
+      - value: "0.7 Hz"
+        label: "Crown-of-thorns starfish—more than 350× slower than a housefly"
+        gold: true
+    footer_label: "CHAPTER 09 • CRITICAL FLICKER FUSION &amp; UMWELT"
+
+  - id: ch09-cff-atlas
+    type: visual_atlas
+    theme: theme-p3
+    vernier:
+      pos: 0.275
+      label: "0.7 – 250 Hz"
+    running_left: "ATLAS 9.1 • COMPARATIVE SENSORY TIME"
+    running_right: "CRITICAL FLICKER FUSION"
+    kicker: "Visual Atlas 9.1 • Temporal Resolution Across Species"
+    title: "Critical Flicker Fusion Across the Animal Kingdom"
+    key_html: "<strong>METRIC:</strong> CFF (Hz)<br/>Healy 2013 &middot; Boström 2016"
+    svg_main: ch09_animal_cff_atlas
+    bottom_notes:
+      - head: "Why High CFF Costs Energy"
+        body: "Fast photoreceptors burn immense metabolic ATP resetting ion gradients hundreds of times per second. Only agile, brightly lit flyers and small prey species can afford a 140–250 Hz visual shutter."
+      - head: "Cinema Through Other Eyes"
+        body: "At 24 frames per second, a movie appears smooth to humans (~60 Hz) thanks to motion blur and multi-flash shutters, yet dogs (~75–80 Hz) and birds (>100 Hz) often see older screens flicker as disjoint slides."
+      - head: "Resolution vs. Felt Duration"
+        body: "A high CFF grants finer temporal grain for intercepting rapid motion, not automatically a stretched inner sense of boredom or longing—ecology and brain architecture shape how each species uses its frames."
+    footer_label: "ATLAS 9.1 • CRITICAL FLICKER FUSION SPECTRUM"
+
+  - id: ch09-ecology
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.285
+      label: "10 ms – 24 hr"
+    running_left: "CHAPTER 09 • ANIMAL TIME"
+    running_right: "SECTION 9.2 • ECOLOGY &amp; SCALING"
+    kicker: "Section 9.2"
+    title: "Body Size, Metabolism &amp; Ecological Nuance"
+    lead: "Small, high-metabolism creatures tend to sample vision faster—yet habitat light and hunting style matter just as deeply as body weight."
+    cols:
+      left:
+        - subhead: "The Metabolic Tempo Hypothesis"
+          text: "In a landmark comparative study across thirty-four vertebrate species, <strong>Kevin Healy</strong> and colleagues (<em>Animal Behaviour</em>, 2013) demonstrated a striking evolutionary trend: smaller animals with higher mass-specific metabolic rates systematically evolve higher Critical Flicker Fusion thresholds. Three years later, <strong>Jannika Boström</strong> and colleagues (<em>PLOS ONE</em>, 2016) confirmed that small insect-hunting songbirds such as the <strong>pied flycatcher</strong> (<em>Ficedula hypoleuca</em>) reach <strong>146 Hz</strong>—more than double human vision—enabling them to pluck darting midges out of sunlit forest gaps."
+        - text: "For tiny animals, maneuverability is survival. A ground squirrel weighing two hundred grams must spot a stooping hawk milliseconds earlier than an elephant ever needs to react, while its shorter nerve pathways transmit signals across millimeters rather than meters."
+      right:
+        - subhead: "Vital Nuance: Sampling Rate Is Not Subjective Time"
+          text: "Popular accounts sometimes caricature CFF as a literal slow-motion slider—claiming a fly lives four times longer in its head than a human. Sensory neuroscientists urge crisp caution here. CFF measures <strong>retinal and visual-pathway temporal resolution</strong>, not higher-order conscious duration. Ecology shapes CFF just as strongly as size: nocturnal owls and cave-dwelling mammals trade speed for photon sensitivity, integrating dim light over longer exposures so they can see at all."
+        - subhead: "How Dogs Smell the Passing Afternoon"
+          text: "Nor is vision nature’s only clock. How does a dog know, almost to the quarter-hour, when its owner is due home? Beyond internal circadian cues, canine cognition researcher <strong>Alexandra Horowitz</strong> notes that dogs inhabit an <em>olfactory timeline</em>: as your morning scent molecules steadily dissipate through the house at predictable diffusion rates, a dog literally smells how much of the day has elapsed."
+    linen_band:
+      kicker: "Allometric Scaling &amp; Visual Ecology • Three Forces Setting an Animal’s Shutter Speed"
+      prose: "Evolution calibrates each species’ temporal sampling ceiling by balancing metabolic budget against sensory niche. Fast photoreceptors consume enormous ATP, so species invest in ultra-high CFF only when bright sunlight and rapid mid-air pursuit reward millisecond precision; dark-habitat and sedentary animals trade speed for sensitivity."
+      math_lines:
+        - "<span class=\"m-accent\">METABOLISM</span> Smaller mass → faster nerve conduction &amp; higher CFF"
+        - "<span class=\"m-accent\">LIGHT FLUX</span> Bright diurnal flyers (146–250 Hz) vs. dim/pelagic (14–15 Hz)"
+        - "<span class=\"m-accent\">ECOLOGY</span> Aerial pursuit vs. ambush/sedentary (starfish 0.7 Hz)"
+      cite: "Healy et al. (2013, Animal Behaviour); Boström et al. (2016, PLOS ONE); Potier et al. (2020)."
+    footer_label: "SECTION 9.2 • METABOLIC SCALING &amp; SENSORY ECOLOGY"
+
+  - id: ch09-motion-vs-value
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.305
+      label: "ms – Seasons"
+    running_left: "CHAPTER 09 • ANIMAL TIME"
+    running_right: "SECTION 9.3 • MOTION VS. MEANING"
+    kicker: "Section 9.3"
+    title: "Sensing Motion vs. Remembering Meaning"
+    lead: "Predator-prey arms races push animal timing to astonishing physical extremes—yet sensing sequence is not the same as inhabiting historical time."
+    cols:
+      left:
+        - subhead: "Evolution’s High-Speed Arms Races"
+          text: "Every ecosystem hosts an escalating contest over milliseconds. A <strong>dragonfly</strong> predicts a mosquito’s flight vector using internal forward-motion models, intercepting prey with a 95 percent capture rate. <strong>Hummingbirds</strong> beat their wings up to eighty times per second while memorizing exact nectar-refill intervals across dozens of blossoms. Beneath tropical reefs, a <strong>peacock mantis shrimp</strong> unleashes a spring-loaded raptorial strike in under three milliseconds—so fast it boils water into cavitation bubbles."
+      right:
+        - subhead: "From Motion-Awareness to Conscious Time"
+          text: "Yet cognitive neuroscience draws a subtle boundary between exquisite biological timing and human <em>mental time travel</em>. Most animals track rhythms, intervals, and motion superbly, yet remain anchored largely in an extended present. Humans weave autobiographical memory, present attention, and imagined futures into enduring meaning—a distinction that echoes <strong><em>The Urantia Book</em></strong> (Paper 118:3), which observes that animals sense <em>motion</em> and sequence, whereas reflective minds awaken to <em>time</em> by uniting memory, choice, and conscious value."
+    full_table:
+      title: "Nature’s Non-Human Chronometers: Five Biological Timing Strategies"
+      headers: ["Species", "Timing Mechanism", "Timescale &amp; Ecological Advantage"]
+      rows:
+        - ["Dragonfly", "Predictive motion-interception circuits", "Tens of milliseconds — calculates future prey trajectories mid-flight"]
+        - ["Rufous Hummingbird", "Episodic-like floral interval timing", "Minutes to hours — revisits flowers precisely after nectar refills"]
+        - ["Domestic Dog", "Circadian rhythm + olfactory scent decay", "Hours — tracks owner absence via fading volatile odor plumes"]
+        - ["Monarch Butterfly", "Antennal circadian clock + sun compass", "Days to months — compensates for solar drift across 4,000 km migration"]
+        - ["Periodical Cicada", "Prime-number root-sap seasonal counting", "13 or 17 years — synchronized mass emergence overwhelms predators"]
+    xrefs:
+      - kicker: "Next Chapter"
+        target: ch10
+        title: "Why Time Flies, Drags, and Freezes"
+        desc: "How the human brain turns memory, dopamine, and fear into subjective time warps."
+      - kicker: "Culture &amp; Language"
+        target: ch11
+        title: "Time Across Cultures and Language"
+        desc: "From biological instincts to mythic cycles, calendars, and spatial metaphors."
+      - kicker: "Philosophical Horizon"
+        target: ch22
+        title: "Six Epochs of an Immortal Mind"
+        desc: "What happens when human time-consciousness stretches beyond a mortal lifespan."
+    footer_label: "SECTION 9.3 • BIOLOGICAL TIMING &amp; CONSCIOUS TIME"

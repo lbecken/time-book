@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 275" width="900" height="275" role="img" aria-label="Minkowski spacetime light cones showing causal past, causal future, and elsewhere alongside Roger Penrose's Andromeda Paradox">
+<line x1="0" y1="0.8" x2="900" y2="0.8" stroke="#141821" stroke-width="1.2"/>
+<text x="0" y="19" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" letter-spacing="1.5" fill="#15605E">FIGURE 13.1  •  MINKOWSKI LIGHT CONES &amp; ROGER PENROSE’S ANDROMEDA PARADOX</text>
+<text x="0" y="38" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" fill="#141821">A. Causal geometry of every spacetime event</text>
+<polygon points="198,152 106,60 290,60" fill="#E6F0EF" opacity="0.9"/>
+<polygon points="198,152 106,244 290,244" fill="#E9EEF7" opacity="0.9"/>
+<line x1="22" y1="152" x2="374" y2="152" stroke="#141821" stroke-width="1.0"/>
+<polygon points="378,152 371,148.5 371,155.5" fill="#141821"/>
+<line x1="198" y1="256" x2="198" y2="50" stroke="#141821" stroke-width="1.0"/>
+<polygon points="198,46 194.5,53 201.5,53" fill="#141821"/>
+<text x="205" y="56" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.0" font-weight="700" fill="#141821">Time (ct)</text>
+<text x="374" y="145" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" fill="#141821">Space (x)</text>
+<line x1="106" y1="244" x2="290" y2="60" stroke="#9E6F21" stroke-width="2.0"/>
+<line x1="106" y1="60" x2="290" y2="244" stroke="#9E6F21" stroke-width="2.0"/>
+<path d="M 170,242 C 182,198 193,170 198,152 C 208,124 232,94 248,64" fill="none" stroke="#8E242B" stroke-width="2.1"/>
+<polyline points="242,80 294,80" fill="none" stroke="#8E242B" stroke-width="0.9"/>
+<circle cx="242" cy="80" r="2.8" fill="#8E242B"/>
+<text x="298" y="83" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" fill="#8E242B">Worldline (v &lt; c)</text>
+<rect x="152" y="87" width="92" height="27" fill="#E6F0EF" opacity="0.92"/>
+<text x="198" y="98" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" letter-spacing="0.6" fill="#15605E">CAUSAL FUTURE</text>
+<text x="198" y="110" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.7" fill="#3B404C">Events you can reach</text>
+<rect x="150" y="197" width="96" height="27" fill="#E9EEF7" opacity="0.92"/>
+<text x="198" y="208" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="700" letter-spacing="0.6" fill="#1E356B">CAUSAL PAST</text>
+<text x="198" y="220" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.7" fill="#3B404C">Signals able to reach you</text>
+<text x="64" y="138" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" letter-spacing="0.8" fill="#6E6A60">ELSEWHERE</text>
+<text x="64" y="149" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.6" fill="#6E6A60">Spacelike (ds² &gt; 0)</text>
+<text x="334" y="167" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" letter-spacing="0.8" fill="#6E6A60">ELSEWHERE</text>
+<text x="334" y="178" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.6" fill="#6E6A60">No signal can link</text>
+<text x="102" y="72" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" fill="#9E6F21">Light ray</text>
+<text x="102" y="82" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.6" fill="#9E6F21">ds² = 0</text>
+<circle cx="198" cy="152" r="5.0" fill="#9E6F21" stroke="#FBF9F4" stroke-width="1.8"/>
+<rect x="164" y="161" width="68" height="13" fill="#FBF9F4" opacity="0.92"/>
+<text x="198" y="171" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" font-weight="700" letter-spacing="0.6" fill="#141821">HERE &amp; NOW</text>
+<line x1="406" y1="30" x2="406" y2="267" stroke="#CFC9BC" stroke-width="0.8"/>
+<text x="428" y="38" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" fill="#141821">B. Two passing walkers disagree by days across 2.5 million light-years</text>
+<line x1="486" y1="248" x2="772" y2="248" stroke="#6E6A60" stroke-width="0.9"/>
+<line x1="486" y1="244" x2="486" y2="252" stroke="#6E6A60" stroke-width="0.9"/>
+<line x1="772" y1="244" x2="772" y2="252" stroke="#6E6A60" stroke-width="0.9"/>
+<rect x="551.0" y="241" width="156" height="14" fill="#FBF9F4"/>
+<text x="629.0" y="251.5" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" font-weight="600" fill="#141821">d = 2.5 million light-years</text>
+<line x1="486" y1="238" x2="486" y2="66" stroke="#15605E" stroke-width="2.0"/>
+<polygon points="486,62 482.5,69 489.5,69" fill="#15605E"/>
+<text x="486" y="57" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#15605E">EARTH</text>
+<line x1="772" y1="238" x2="772" y2="66" stroke="#1E356B" stroke-width="2.0"/>
+<polygon points="772,62 768.5,69 775.5,69" fill="#1E356B"/>
+<text x="772" y="57" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#1E356B">ANDROMEDA GALAXY</text>
+<line x1="476" y1="226" x2="504" y2="120" stroke="#8E242B" stroke-width="1.6" stroke-dasharray="4 2.5"/>
+<polygon points="486,188 772,188 772,114" fill="#F6E8EA" opacity="0.68"/>
+<line x1="486" y1="188" x2="772" y2="188" stroke="#15605E" stroke-width="2.0"/>
+<text x="621.0" y="201" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" fill="#15605E">Walker A’s “Now” (standing still)</text>
+<line x1="486" y1="188" x2="772" y2="114" stroke="#8E242B" stroke-width="2.2"/>
+<text x="623.0" y="144.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" fill="#8E242B" transform="rotate(-14.5 623.0 144.0)">Walker B’s “Now” (5 km/h toward Andromeda)</text>
+<line x1="772" y1="114" x2="637" y2="70" stroke="#9E6F21" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="632" y="77" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#9E6F21">Light arrives on Earth</text>
+<text x="632" y="87" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#9E6F21">2.5 million years later</text>
+<circle cx="486" cy="188" r="4.8" fill="#9E6F21" stroke="#FBF9F4" stroke-width="1.6"/>
+<text x="477" y="185" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" font-weight="700" fill="#141821">Sidewalk</text>
+<text x="477" y="196" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#6E6A60">crossing</text>
+<circle cx="772" cy="188" r="4.4" fill="#15605E" stroke="#FBF9F4" stroke-width="1.5"/>
+<circle cx="772" cy="114" r="4.4" fill="#8E242B" stroke="#FBF9F4" stroke-width="1.5"/>
+<text x="782" y="186" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" fill="#15605E">Monday</text>
+<text x="782" y="197" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" fill="#3B404C">Council still debating</text>
+<text x="782" y="112" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.4" font-weight="700" fill="#8E242B">Thursday</text>
+<text x="782" y="123" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" fill="#3B404C">Fleet already launched</text>
+<line x1="784" y1="130" x2="784" y2="174" stroke="#9E6F21" stroke-width="1.3"/>
+<text x="791" y="152.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#9E6F21">Δt ≈ 3–5 days</text>
+<text x="791" y="163.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.6" fill="#6E6A60">(Δt = v·d / c²)</text>
+<text x="428" y="268" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-style="italic" fill="#6E6A60">Tilt angle v/c exaggerated for clarity; neither walker can observe or alter Andromeda’s choice until its light arrives 2.5 Myr later.</text>
+</svg>

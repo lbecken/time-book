@@ -69,19 +69,19 @@ flowchart LR
   - Galileo's swinging chandelier and Christiaan Huygens' 1656 pendulum clock (a 60× leap in precision).
   - The 1714 Longitude Crisis and John Harrison's H1–H4 marine chronometers (the 1761 Jamaica sea trial losing just 5.1 seconds in 81 days).
   - How the clock conquered society: monastic bells → factory schedules → Great Western Railway Time (1840) → the 1884 International Meridian Conference (Greenwich & 24 time zones).
-- **Chapter 3: Crystals, Atoms, and Nuclei**
+- **Chapter 3: Crystals, Atoms, Optical Lattices, and Nuclei**
   - Quartz piezoelectric oscillators (Bell Labs, 1927) and why wristwatches tick at $32{,}768 = 2^{15}\,\text{Hz}$.
   - Louis Essen & Jack Parry's 1955 Caesium-133 atomic clock (NPL, UK) and the 1967 SI redefinition of the second ($9{,}192{,}631{,}770$ cycles).
+  - **Featured Museum Specimen — Strontium-87 Optical Lattice Clocks:** Hidetoshi Katori's magic-wavelength laser lattice trapping thousands of ultracold atoms ticking at 429 THz (~46,000× faster than caesium microwaves)—reaching <1 second drift in **13.8 to 40 billion years** (JILA/NIST $8.1 \times 10^{-19}$, NPL UK, PTB, USTC Mar 2026 ~30 Gyr, first commercial optical lattice clock Apr 2025), enabling relativistic geodesy across 1 millimeter and anchoring the 2030 SI redefinition.
   - **2026 Frontier Metrology:**
     - The October 15, 2026 CGPM historic vote to **abolish leap seconds** (Continuous UTC effective May 20, 2027) and establish **Coordinated Lunar Time** (clocks on the Moon tick ~56 µs/day faster!).
-    - Strontium-87 optical lattice clocks (JILA, $8 \times 10^{-19}$ uncertainty — losing 1 second in ~40 billion years) and the 2030 SI redefinition roadmap.
     - **The October 2026 Thorium-229 Optical Nuclear Clock Breakthrough** (TU Wien & JILA, *Nature* Oct 2026) — locking lasers onto an atomic nucleus itself.
 - **Visual Showcase Spread:** *The 5,000-Year Precision Ladder* (logarithmic chart from ±15 min/day to $10^{-19}$ s/s) + **Pause & Reflect I:** *When We Invented Uniform Time, What Did We Lose?*
 
 ---
 
 ### PART II: THE GRAND SCALE — From the Planck Tick to Deep Time
-*Accent Palette: Deep Cosmic Indigo (`#2B3A8A`) • ~26 pages*  
+*Accent Palette: Observatory Ultramarine (`#1E356B`) • 22 pages*  
 *(Maps to your requests on the scale of time comparison & cosmic/human evolutionary timeline)*
 
 - **Chapter 4: The Ladder of Duration — 65 Orders of Magnitude**
@@ -104,13 +104,14 @@ flowchart LR
 ---
 
 ### PART III: THE ELASTIC CLOCK — Biology, Mind, and Subjective Time
-*Accent Palette: Warm Terracotta & Neural Coral (`#C44D2D`) • ~24 pages*  
+*Accent Palette: Neural Terracotta (`#B5472A`) • 20 pages*  
 *(Maps to RI Lecture E01 & your request on the human/psychological feeling of passing time)*
 
-- **Chapter 8: The Clocks Inside Every Cell**
-  - Circadian biology: how life internalized Earth's spin. The Suprachiasmatic Nucleus (SCN), melanopsin light pathways, and the 2017 Nobel Prize `CLOCK/BMAL1–PER/CRY` molecular feedback loop.
-  - Chronotypes, jet lag, and why teenagers genuinely inhabit a ~2-hour delayed biological time zone.
-  - Ultradian, infradian, and epigenetic aging clocks (Horvath DNA methylation clock).
+- **Chapter 8: The Master Brain Clock & the Clocks Inside Every Cell**
+  - **The Dual-Clock Architecture (Featured Midline Brain Specimen Spread):**
+    - *Clock System 1 — The Master Conductor in the Midline Brain:* The paired **Suprachiasmatic Nuclei (SCN)** (~20,000 neurons) situated along the midline between the two hemispheres directly atop the **optic chiasm**; specialized **melanopsin ipRGCs** in the retina (~480 nm blue light) feeding daylight straight down the **retinohypothalamic tract** to the SCN; and the SCN governing the midline **pineal gland** to suppress or release **melatonin** for sleep.
+    - *Clock System 2 — Peripheral Cellular Clocks:* The 2017 Nobel Prize `CLOCK/BMAL1–PER/CRY` molecular feedback loop ticking autonomously inside liver, heart, gut, and muscle cells.
+  - **Jet Lag as Internal Desynchrony:** Why crossing time zones shifts the light-driven SCN faster than slower peripheral organ clocks, plus blue-light screen disruption, chronotypes, adolescent ~2-hour biological phase delay, and Horvath's epigenetic DNA methylation clock.
 - **Chapter 9: Animal Time — Worlds in Slow Motion and Fast Forward**
   - **Critical Flicker Fusion (CFF)** across the animal kingdom: why houseflies (~250 Hz) and pied flycatchers (146 Hz) watch the world unfold in ultra-high-speed slow motion while leatherback turtles (15 Hz) and starfish (0.7 Hz) perceive time rushing past—with rigorous discussion of ecological niche and scientific caveats (visual resolution vs. higher-order duration judgment).
   - How pets sense dinner time (olfactory decay, circadian cues, anticipation), predator-prey temporal arms races, and the philosophical distinction between sensing *motion* vs. integrating *past, present, and future value* (echoed in both cognitive neuroscience and *The Urantia Book*, Paper 118:3).

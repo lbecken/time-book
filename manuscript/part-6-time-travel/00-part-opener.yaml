@@ -1,0 +1,40 @@
+pages:
+  - id: part-6
+    type: part_plate
+    theme: theme-p6
+    plate: part6_opener
+    plate_alt: "Luminous gold-and-violet gravitational vortex curving spacetime coordinate grids down toward a dark relativistic throat"
+    roman: "VI"
+    caption: "<strong>Plate VI — Bending the Current.</strong> General Relativity reveals that spacetime is not a rigid stage but a supple manifold that warps around mass, spin, and energy. Push curvature hard enough, and Einstein’s own equations whisper of shortcuts across the cosmos—and closed loops back into yesterday."
+    scale_footer: "CLOSED TIMELIKE CURVES • GR"
+
+  - id: part-6-intro
+    type: part_intro
+    theme: theme-p6
+    vernier:
+      pos: 0.35
+      label: "RELATIVITY"
+    roman: "VI"
+    title: "Bending<br/>the River"
+    subtitle: "Is Time Travel Science Fiction—or Lawful Physics?"
+    epigraph_quote: "“Time travel was once solely the domain of science fiction, yet Einstein’s equations do not forbid it outright—forcing physics to confront the deepest boundary between geometry, quantum mechanics, and cause and effect.”"
+    epigraph_cite: "After Kip S. Thorne — Black Holes and Time Warps (1994)"
+    intro_paragraphs:
+      - "Ask a physicist whether time travel is possible, and the honest answer divides sharply down the middle. <strong>Travel into the future is not speculation—it is an experimentally verified fact of engineering.</strong> Every GPS satellite, cosmic-ray muon, and orbital astronaut slips through time at a different rate from clocks on Earth. With relativistic rockets or supermassive black holes, nature freely issues one-way passports centuries or millions of years ahead."
+      - "Travel into the <strong>past</strong> is another frontier altogether. Astonishingly, Einstein’s Field Equations admit exact mathematical spacetimes containing <strong>Closed Timelike Curves</strong>—from rotating universes to traversable wormholes. In Part VI we test those blueprints against exotic-matter limits, the Grandfather and Bootstrap paradoxes, quantum multiverses, and Stephen Hawking’s Chronology Protection Conjecture—asking whether nature ultimately guards history against interference."
+    directory:
+      - num: "18"
+        label: "One-Way Tickets to the Future"
+        target: ch18
+      - num: "19"
+        label: "Wormholes & Closed Timelike Curves"
+        target: ch19
+      - num: "20"
+        label: "Paradoxes & the Guardians of Causality"
+        target: ch20
+      - num: "P·VI"
+        label: "Pause & Reflect VI — If You Could Rewind One Day, Would You?"
+        target: reflect-6
+    svg: p6_ladder_locator
+    svg_title: "Cosmic Time Scale Locator — Part VI (Orbital Milliseconds to Intergalactic Voyages)"
+    footer_label: "BENDING THE RIVER"

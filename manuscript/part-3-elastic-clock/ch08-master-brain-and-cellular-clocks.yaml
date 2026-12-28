@@ -1,0 +1,146 @@
+pages:
+  - id: ch08
+    type: chapter_hero
+    theme: theme-p3
+    vernier:
+      pos: 0.322
+      label: "24.2 hr (SCN)"
+    running_left: "PART III • THE ELASTIC CLOCK"
+    running_right: "CHAPTER 08 • BIOLOGICAL CLOCKS"
+    ch_num: "08"
+    title: "The Master Brain Clock<br/>&amp; Cellular Clocks"
+    deck: "Long before humans built sundials or caesium oscillators, evolution installed two tightly coupled timing systems inside the body: a light-wired midline conductor in the brain and trillions of molecular clocks ticking inside every organ."
+    left_paragraphs:
+      - "Sealed inside a dark bunker with no wristwatch, no sunrise, and no calendar, a human being does not dissolve into temporal chaos. Body temperature still rises toward dusk and dips before dawn; blood pressure climbs before waking; hunger returns in tidy waves. Every living tissue carries a built-in chemical timepiece sculpted by three billion years under a rotating sky."
+      - "Yet our physiology does not run on a single gear. Instead, the human body operates a remarkable <strong>dual-clock architecture</strong>. Perched right along the geometric midline between the left and right cerebral hemispheres sits our light-driven master conductor—the paired <strong>suprachiasmatic nuclei (SCN)</strong> linked directly to the eyes and to the midline <strong>pineal gland</strong>. Downstream, virtually every cell in the liver, heart, lungs, gut, and muscles houses its own autonomous <strong>peripheral molecular clock</strong>."
+    pullquote:
+      text: "“Your body is not a single wristwatch; it is a symphony orchestra of thirty trillion cellular clocks held in tune by one tiny light-wired conductor at the center of the brain.”"
+      cite: "Chronobiology’s Dual-Clock Principle"
+    right_paragraphs:
+      - "When sunlight, sleep, and meals agree, the midline brain pacemaker conducts this cellular orchestra into effortless harmony. When rapid jet flight or midnight screen glare tears the conductor away from its peripheral players, the resulting discord makes itself felt in every organ—a visceral proof that biological time lives in flesh, not merely on the wall."
+    metrics:
+      - value: "~20,000"
+        label: "Pacemaker neurons forming the paired midline SCN in the hypothalamus"
+        gold: false
+      - value: "480 nm"
+        label: "Peak sky-blue wavelength detected by non-visual melanopsin retinal cells"
+        gold: true
+      - value: "24.2 hr"
+        label: "Intrinsic free-running human circadian period without daily sunrise reset"
+        gold: false
+      - value: "~1 hr/day"
+        label: "Typical speed at which the SCN shifts across eastward time zones"
+        gold: true
+    footer_label: "CHAPTER 08 • THE DUAL CIRCADIAN ARCHITECTURE"
+
+  - id: ch08-brain-specimen
+    type: specimen_dark
+    theme: theme-p3
+    vernier:
+      pos: 0.322
+      label: "24.2 hr (SCN)"
+    running_left: "SPECIMEN 8.1 • NEUROANATOMY"
+    running_right: "THE MIDLINE MASTER CLOCK"
+    kicker: "Anatomical Specimen 8.1 • Sagittal Midline Cutaway"
+    title: "The Midline Master Clock: Eye, SCN &amp; Pineal"
+    subtitle: "Positioned between both brain hemispheres, a non-visual sky-blue light channel links the retina directly to our circadian conductor and nightly melatonin gate."
+    plate: ch08_brain_scn
+    plate_alt: "Sagittal midline cutaway of the human brain illustrating sky-blue light entering the eye, traveling along the optic nerve and retinohypothalamic tract to the glowing golden suprachiasmatic nucleus, and curving along a golden neural pathway to the midline pineal gland"
+    mask_wide: true
+    svg: ch08_brain_scn_callouts
+    footnote_left: "<strong>Non-Visual Light Detection (ipRGCs → RHT → SCN):</strong> Around 2000–2002, Provencio, Berson, and Hattar uncovered <em>intrinsically photosensitive retinal ganglion cells</em> carrying <strong>melanopsin</strong> (peak ~480 nm sky blue). Working independently of image-forming rods and cones—so many people with outer-retinal blindness still entrain—their axons branch at the <strong>optic chiasm</strong> straight into the midline <strong>SCN</strong>."
+    footnote_right: "<strong>Conducting Night and Organs:</strong> Perched between both hemispheres, the SCN sends a multi-synaptic arc to a second midline organ—the <strong>pineal gland</strong>. Daylight silences melatonin; dusk unlocks it, signaling biological night body-wide while descending autonomic nerves, temperature waves, and cortisol synchronize peripheral clocks in liver, heart, and gut."
+    footer_label: "SPECIMEN 8.1 • THE EYE–SCN–PINEAL AXIS"
+
+  - id: ch08-cellular-loop
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.322
+      label: "24 hr (TTFL)"
+    running_left: "CHAPTER 08 • MASTER BRAIN &amp; CELLULAR CLOCKS"
+    running_right: "SECTION 8.2 • PERIPHERAL CLOCKS"
+    kicker: "Section 8.2"
+    title: "Trillions of Peripheral Clocks Inside Every Cell"
+    lead: "Remove a handful of human skin or liver cells into a laboratory dish, and their genes continue keeping 24-hour time all on their own."
+    cols:
+      left:
+        - text: "For decades, biologists assumed only the brain kept circadian time. That view shattered after <strong>Jeffrey C. Hall</strong>, <strong>Michael Rosbash</strong>, and <strong>Michael W. Young</strong> decoded the self-sustaining molecular gearwork inside fruit-fly cells—work honored with the <strong>2017 Nobel Prize in Physiology or Medicine</strong>. Nearly identical clock genes tick inside virtually every human organ: liver, heart, lungs, kidneys, pancreas, gut, and skeletal muscle."
+      right:
+        - text: "Inside each cell’s nucleus, two activator proteins—<strong>CLOCK</strong> and <strong>BMAL1</strong>—switch on the <em>Period</em> (<strong>PER</strong>) and <em>Cryptochrome</em> (<strong>CRY</strong>) genes at biological dawn. Over the day, PER and CRY proteins build up in the cytoplasm, pair together, and re-enter the nucleus at dusk to shut off CLOCK and BMAL1. Overnight, cellular enzymes dismantle the repressor complex, freeing the loop to ignite anew roughly twenty-four hours later."
+    linen_band:
+      kicker: "Molecular Kinetics • Why Peripheral Clocks Still Need the Brain’s Conductor"
+      prose: "Individual human cells oscillate autonomously with slightly different intrinsic periods averaging <strong>~24.2 hours</strong>. Left isolated in a petri dish, neighboring cells slowly drift out of phase like uncoordinated musicians. Inside a living body, the brain’s midline <strong>SCN</strong> acts as conductor—using neural timing cues, core temperature rhythms (~0.5–1 °C daily swing), and hormonal waves to lock trillions of local metabolic, immune, and DNA-repair schedules into step."
+      math_lines:
+        - "<span class=\"m-accent\">ACTIVATION</span> CLOCK:BMAL1 → E-box → PER / CRY mRNA"
+        - "<span class=\"m-accent\">REPRESSION</span> PER:CRY dimer inhibits CLOCK:BMAL1 (~10 hr lag)"
+        - "<span class=\"m-accent\">PERIOD (T)</span> ~24.2 hr intrinsic; reset daily by 480 nm light"
+      cite: "Hall, Rosbash &amp; Young (Nobel Prize 2017); Takahashi circadian transcriptional network."
+    svg_bottom: ch08_ttfl_molecular_clock
+    footer_label: "SECTION 8.2 • CELLULAR TRANSCRIPTION–TRANSLATION FEEDBACK LOOP"
+
+  - id: ch08-jetlag-desynchrony
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.322
+      label: "1–8 Days"
+    running_left: "CHAPTER 08 • MASTER BRAIN &amp; CELLULAR CLOCKS"
+    running_right: "SECTION 8.3 • INTERNAL DESYNCHRONY"
+    kicker: "Section 8.3"
+    title: "Jet Lag, Blue Light &amp; Internal Desynchrony"
+    lead: "Crossing eight time zones in a single flight tears the brain’s light-driven conductor apart from the slower metabolic clocks inside your organs."
+    cols:
+      left:
+        - subhead: "Your Brain in Tokyo, Your Stomach in Zurich"
+          text: "Why does flying east from Europe to Japan feel far harsher than simple sleep deprivation? Because your two clock systems shift at incompatible speeds. Morning sunlight immediately hits melanopsin cells in the retina and nudges the brain’s midline <strong>SCN</strong> forward by roughly <strong>1 to 1.5 hours per day</strong>. Because the intrinsic human clock already runs slightly slower than 24 hours (~24.2 hr), shortening the day eastward is biologically harder than stretching it westward."
+        - text: "Meanwhile, peripheral clocks in the <strong>liver, pancreas, and gut</strong> respond not only to the SCN but also to <em>when you eat</em>. For three to six days after landing, your brain’s master clock is already settling into Tokyo morning while your digestive enzymes, insulin sensitivity, and core temperature remain stubbornly stuck on Zurich night. Jet lag is literally <strong>internal temporal desynchrony</strong>—an orchestra playing two symphonies at once."
+      right:
+        - subhead: "Artificial Daylight &amp; Social Jet Lag"
+          text: "You need never board an airplane to fracture your dual clocks. For hundreds of thousands of years, the only abundant source of 480-nanometer sky-blue photons was the daytime sky; firelight and candlelight glowed mostly warm amber-red, leaving melanopsin receptors calm after sunset."
+        - text: "Modern LED lighting, phones, and laptops flood the retina with short-wavelength blue light long after dusk. Those photons fool the non-visual <strong>ipRGC → SCN</strong> axis into signaling midday, suppressing pineal melatonin secretion and pushing the biological sleep gate back by <strong>1.5 to 2 hours</strong>. Millions of urban commuters consequently suffer chronic “social jet lag”—oscillating every weekend between biological time and Monday’s alarm clock."
+    svg_bottom: ch08_jetlag_desynchrony
+    footer_label: "SECTION 8.3 • JET LAG &amp; MELANOPSIN LIGHT POLLUTION"
+
+  - id: ch08-lifespan-clocks
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.351
+      label: "90 min – 80 yr"
+    running_left: "CHAPTER 08 • MASTER BRAIN &amp; CELLULAR CLOCKS"
+    running_right: "SECTION 8.4 • CHRONOTYPES &amp; AGING"
+    kicker: "Section 8.4"
+    title: "Chronotypes, Teen Time Zones &amp; Epigenetic Clocks"
+    lead: "From 90-minute sleep cycles to adolescent biological phase delays and chemical marks on DNA, living clocks evolve across an entire human lifetime."
+    cols:
+      left:
+        - subhead: "Larks, Owls &amp; Adolescent Phase Delay"
+          text: "Chronobiologist <strong>Till Roenneberg</strong> showed that human circadian phases span a wide genetic bell curve—from early “larks” to late “owls”—shifted further by age. During puberty, as sleep researcher <strong>Mary Carskadon</strong> documented, biological melatonin onset shifts later by <strong>1.5 to 2 hours</strong>. Asking a sixteen-year-old to sit an algebra exam at 7:30 AM is physiologically equivalent to forcing an adult to test at 5:30 AM."
+      right:
+        - subhead: "Ultradian Cycles &amp; Horvath’s DNA Clock"
+          text: "Nested inside the 24-hour circadian wave run faster <strong>ultradian rhythms</strong>—most visibly our ~90-minute nocturnal alternation between deep slow-wave sleep and dreaming REM sleep. On the grander scale of decades, biostatistician <strong>Steve Horvath (2013)</strong> discovered an <strong>epigenetic clock</strong>: predictable chemical methylation tags accumulating across hundreds of DNA sites that measure a tissue’s true biological age independently of calendar birthdays."
+    full_table:
+      title: "The Synchronized 24-Hour Human Physiological Clock (Typical Entrained Adult)"
+      headers: ["Local Time", "Master SCN &amp; Hormonal Signal", "Peripheral Organ &amp; Cognitive Peak"]
+      rows:
+        - ["02:00 – 04:30", "Peak pineal melatonin; core body temperature trough (~36.1 °C)", "Deepest nocturnal cellular repair &amp; lowest reaction vigilance"]
+        - ["06:30 – 08:30", "Cortisol awakening surge; melatonin shuts off at dawn light", "Sharp rise in blood pressure; gut motility &amp; bowel clock activate"]
+        - ["10:00 – 12:00", "High sympathetic alertness &amp; ascending core temperature", "Peak short-term memory, analytical focus &amp; insulin sensitivity"]
+        - ["14:30 – 17:30", "Peak circadian drive counteracting midday sleep pressure", "Fastest reaction times, peak cardiovascular &amp; muscle strength"]
+        - ["19:00 – 21:00", "Core body temperature peaks (~37.1 °C), then starts falling", "Dim-light melatonin onset (DLMO) opens the evening sleep gate"]
+        - ["22:30 – 01:00", "Sustained pineal melatonin wave across bloodstream", "First 90-min deep slow-wave sleep cycles; growth-hormone pulse"]
+    xrefs:
+      - kicker: "Next Chapter"
+        target: ch09
+        title: "Animal Time: Slow Motion &amp; Fast Forward"
+        desc: "How houseflies, songbirds, dogs, and sea turtles sample each clock second at wildly different rates."
+      - kicker: "Psychological Time"
+        target: ch10
+        title: "Why Time Flies, Drags, and Freezes"
+        desc: "From 24-hour circadian chemistry to millisecond neural clocks, dopamine, and the Holiday Paradox."
+      - kicker: "Contemplative Interlude"
+        target: reflect-3
+        title: "Pause &amp; Reflect III: Stretching a Life"
+        desc: "Aligning circadian rhythm, novelty, and mindful attention to expand felt lifespan."
+    footer_label: "SECTION 8.4 • CHRONOTYPES, ULTRADIAN &amp; EPIGENETIC CLOCKS"

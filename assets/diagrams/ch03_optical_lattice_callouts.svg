@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-label="Annotated museum cutaway of a Strontium-87 magic-wavelength optical lattice atomic clock">
+<circle cx="450" cy="308" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="450" cy="308" r="2.6" fill="#FBF9F4"/>
+<polyline points="450,308 268,138 232,138" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="224" y="134" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">STRONTIUM-87 CLOUD</text>
+<text x="224" y="150" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Thousands of neutral atoms laser-</text>
+<text x="224" y="164" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">cooled to microkelvin stillness</text>
+<circle cx="346" cy="362" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="346" cy="362" r="2.6" fill="#FBF9F4"/>
+<polyline points="346,362 260,320 232,320" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="224" y="316" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">698 NM CLOCK LASER</text>
+<text x="224" y="332" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Ultra-pure red beam probes the</text>
+<text x="224" y="346" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">429 THz optical tick transition</text>
+<circle cx="372" cy="412" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="372" cy="412" r="2.6" fill="#FBF9F4"/>
+<polyline points="372,412 274,494 232,494" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="224" y="490" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">ULTRA-HIGH-VACUUM CELL</text>
+<text x="224" y="506" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Octagonal fused-silica chamber</text>
+<text x="224" y="520" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">blocks stray air &amp; thermal noise</text>
+<circle cx="476" cy="192" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="476" cy="192" r="2.6" fill="#FBF9F4"/>
+<polyline points="476,192 624,138 664,138" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="672" y="134" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">MAGNETIC TRAP COILS</text>
+<text x="672" y="150" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Copper Helmholtz windings confine</text>
+<text x="672" y="164" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">atoms during Doppler cooling</text>
+<circle cx="500" cy="276" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="500" cy="276" r="2.6" fill="#FBF9F4"/>
+<polyline points="500,276 630,314 664,314" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="672" y="310" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">813 NM MAGIC LATTICE</text>
+<text x="672" y="326" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Standing-wave optical egg carton</text>
+<text x="672" y="340" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">traps atoms without shifting ticks</text>
+<circle cx="578" cy="374" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="578" cy="374" r="2.6" fill="#FBF9F4"/>
+<polyline points="578,374 634,494 664,494" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="672" y="490" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">PARALLEL READOUT</text>
+<text x="672" y="506" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Averaging thousands of atoms cuts</text>
+<text x="672" y="520" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">drift below 1 s in 40 billion yr</text>
+</svg>

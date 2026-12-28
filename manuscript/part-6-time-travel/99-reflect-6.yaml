@@ -1,0 +1,38 @@
+pages:
+  - id: reflect-6
+    type: nocturne_reflect
+    theme: theme-p6
+    vernier:
+      pos: 0.35
+      label: "ONE DAY"
+    plate: reflect_observatory
+    plate_alt: "Quiet hilltop astronomical observatory dome bathed in deep twilight beneath luminous golden celestial arcs and a starry midnight sky"
+    kicker: "Pause &amp; Reflect  •  Part VI"
+    title: "If You Could Rewind One Day, Would You?"
+    subtitle: "Why the impossibility of editing yesterday is not a prison sentence—it is the source of moral weight, courage, and forgiveness."
+    left_sections:
+      - heading: "The Seduction of the Undo Key"
+        paragraphs:
+          - "Deep down, almost none of us dream of wormholes to watch dinosaurs graze or see Caesar cross the Rubicon. When human beings ache for a time machine, we usually want twenty-four hours back: one sharp word unsaid in anger; one phone call returned in time; one crossroads taken down the sunlit road."
+          - "Every modern screen spoils us with an Undo button—Ctrl-Z wipes a clumsy sentence or a broken brushstroke cleanly off the canvas. No wonder Hawking’s austere Chronology Protection Conjecture can feel unforgiving. Why does the universe refuse us a second draft?"
+      - heading: "The Weight of Unrepeatable Choice"
+        paragraphs:
+          - "Pause inside that wish for a quiet minute, however, and watch what dissolves if every day came equipped with a rewind dial. If every promise could be quietly unmade and every wound erased before it ever happened, our choices would lose their gravity—thinning into weightless rehearsals."
+    right_top:
+      heading: "Dignity Written in Permanent Ink"
+      paragraphs:
+        - "Sculptors know marble owes its majesty to resistance: a chisel strike cannot be glued back onto the block, which is why every blow demands attention, humility, and craft. Irreversibility performs the same service for a life. Because yesterday stands etched in permanent ink behind the causal horizon, kindness offered in a fragile moment truly <em>matters</em>—it cannot be undone, and neither can courage."
+        - "Even regret plays a wiser role than we credit. We cannot step back into last autumn to erase a mistake, yet we carry its lesson forward into tomorrow’s open branches—where causality still bends to every gentle choice we make today."
+    quote:
+      text: "“Because we cannot rewrite the pages already turned, every word we choose on today’s blank sheet carries the full dignity of permanence.”"
+      cite: "Part VI Nocturne  •  The Unstoppable River"
+    right_bottom:
+      - "As we step from wormholes toward Part VII—imagining a life without end—notice what Hawking’s silent champagne table quietly gifts us: a world safe not only for historians, but for real forgiveness and growth."
+    questions:
+      - num: "01"
+        text: "Think of a single day you have longed to rewind—what unexpected resilience, wisdom, or relationship in your present life might vanish if that day were edited out?"
+      - num: "02"
+        text: "If backward time travel were freely available to everyone, how would trust, promises, and human courage change?"
+      - num: "03"
+        text: "Since we truly can send choices into the future, what quiet gift could you send today to the person you will become ten years from now?"
+    footer_label: "PAUSE & REFLECT VI  •  IRREVERSIBILITY & MORAL WEIGHT"

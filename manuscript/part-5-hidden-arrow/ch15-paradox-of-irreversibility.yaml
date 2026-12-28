@@ -1,0 +1,137 @@
+pages:
+  - id: ch15
+    type: chapter_hero
+    theme: theme-p5
+    vernier:
+      pos: 0.29
+      label: "1 SEC"
+    running_left: "PART V  •  THE HIDDEN ARROW"
+    running_right: "CHAPTER 15"
+    ch_num: "15"
+    title: "The Paradox of<br/>Irreversibility"
+    deck: "Microscopic physics runs backward without a single protest—yet cream never unmixes, eggs never unscramble, and every broken teacup points back to the birth of the cosmos."
+    left_paragraphs:
+      - "Pour a ribbon of cold cream into black coffee and watch it blossom into marbling eddies until the mug turns uniformly pale brown. Stir backward for an hour and the cream refuses to retreat into its pitcher. Every human life unfolds inside this stubborn asymmetry: ice melts, iron rusts, embers cool to ash, and wrinkles deepen in the mirror. Yet when nineteenth-century physicists inspected the equations governing individual atoms, the one-way arrow vanished."
+      - "Newton’s laws of motion, Maxwell’s equations of light, Einstein’s General Relativity, and the Schrödinger equation of quantum mechanics all possess <strong>time-reversal symmetry</strong> (<em>T</em>-symmetry). Replace the time coordinate <em>t</em> with <em>&minus;t</em>—reversing every particle’s velocity—and every trajectory remains an equally legal solution. Nothing in the laws of collisions forbids ten trillion air molecules from rushing into one corner of a room."
+    pullquote:
+      text: "“The law that entropy always increases holds, I think, the supreme position among the laws of Nature.”"
+      cite: "Arthur Eddington, 1927"
+    right_paragraphs:
+      - "In 1865, German physicist <strong>Rudolf Clausius</strong> named the stubborn bookkeeping quantity behind one-way heat flow <strong>entropy</strong> (<em>S</em>), from the Greek for transformation, framing the <strong>Second Law of Thermodynamics</strong>: in any isolated system, entropy never decreases (&Delta;<em>S</em> &ge; 0). A decade later, Austrian visionary <strong>Ludwig Boltzmann</strong> cracked open what entropy actually counts—launching one of the fiercest debates in the history of science, and revealing that our everyday sense of past and future is an echo of cosmic origins."
+    metrics:
+      - value: "S = k<sub>B</sub> ln Ω"
+        label: "Boltzmann’s statistical entropy carved upon his Vienna tombstone"
+        gold: true
+      - value: "1876"
+        label: "Year Josef Loschmidt exposed the microscopic reversal paradox"
+        gold: false
+      - value: "10<sup>123</sup>"
+        label: "Exponent in Penrose’s odds against our smooth Big Bang (1 in 10^(10¹²³))"
+        gold: true
+      - value: "ΔS ≥ 0"
+        label: "Second Law of Thermodynamics for every isolated macroscopic system"
+        gold: false
+    footer_label: "CHAPTER 15  •  THE PARADOX OF IRREVERSIBILITY"
+
+  - id: ch15-boltzmann
+    type: editorial_spread
+    theme: theme-p5
+    vernier:
+      pos: 0.22
+      label: "MICROSTATE"
+    running_left: "CHAPTER 15  •  THE PARADOX OF IRREVERSIBILITY"
+    running_right: "SECTION 15.1"
+    kicker: "Section 15.1"
+    title: "Counting Ways to Be Messy"
+    lead: "Boltzmann’s statistical stroke of genius turned an iron thermodynamic decree into a law of staggering combinatorial odds."
+    cols:
+      left:
+        - text: "Why does heat always migrate from a hot skillet into a cool countertop, never the reverse? <strong>Ludwig Boltzmann</strong> answered by distinguishing two levels of description. A <strong>microstate</strong> records the exact position and velocity of every single molecule; a <strong>macrostate</strong> records only coarse bulk properties such as temperature, pressure, and density."
+        - text: "Crucially, vastly different numbers of microstates produce the same outward appearance. There is only <em>one</em> way for a hundred gas molecules to crowd exclusively inside the left half of a box, yet roughly <strong>10<sup>29</sup> distinct arrangements</strong> split them evenly fifty-fifty. Macroscopic “messiness” is not a mysterious force—it is simply a bigger target in phase space."
+      right:
+        - text: "Boltzmann’s masterstroke was to define entropy as the logarithm of that multiplicity: <strong><em>S</em> = <em>k</em><sub>B</sub> ln &Omega;</strong>. Because a roomful of air contains roughly 10<sup>25</sup> molecules, equilibrium microstates outnumber unmixed states by ratios so colossal that nature’s random molecular shuffling walks blindly downhill toward equilibrium."
+        - text: "The Second Law is therefore not an absolute prohibition like energy conservation, but an <strong>overwhelming statistical certainty</strong>. An unscrambled egg is mathematically allowed by Newton’s laws, yet waiting for molecules to reassemble it would outlast trillions of cosmic lifetimes."
+    linen_band:
+      kicker: "Statistical Mechanics  •  Boltzmann’s Tombstone Equation"
+      prose: "<strong>Microstate Multiplicity:</strong> Taking the natural logarithm ensures that combining two independent subsystems (multiplying their accessible states &Omega;<sub>1</sub> &times; &Omega;<sub>2</sub>) simply <em>adds</em> their entropies (<em>S</em><sub>1</sub> + <em>S</em><sub>2</sub>). Boltzmann’s constant <em>k</em><sub>B</sub> bridges atomic counting to everyday temperature."
+      math_lines:
+        - '<span class="m-accent">S = k<sub>B</sub> ln &Omega;</span>  (Entropy from microstates)'
+        - 'k<sub>B</sub> = 1.380649 &times; 10<sup>&minus;23</sup> J / K'
+        - '&Omega;<sub>eq</sub> / &Omega;<sub>corner</sub> &approx; 2<sup>N</sup>  (for N gas molecules)'
+      cite: "Engraved in the form S = k log W on Ludwig Boltzmann’s memorial, Zentralfriedhof, Vienna (1906)."
+    svg_bottom: ch15_boltzmann_entropy
+    footer_label: "SECTION 15.1  •  COUNTING WAYS TO BE MESSY"
+
+  - id: ch15-loschmidt
+    type: editorial_spread
+    theme: theme-p5
+    vernier:
+      pos: 0.94
+      label: "10¹⁰⁰ YR"
+    running_left: "CHAPTER 15  •  THE PARADOX OF IRREVERSIBILITY"
+    running_right: "SECTION 15.2"
+    kicker: "Section 15.2"
+    title: "Loschmidt’s Reversal &amp; the Symmetry Trap"
+    lead: "Pure probability cannot distinguish tomorrow from yesterday—and even a clever demon pays an entropic tax to forget."
+    cols:
+      left:
+        - subhead: "The Double-Sided Arrow Objection"
+        - text: "Boltzmann’s statistical explanation quickly drew a devastating objection from his friend and Viennese colleague <strong>Josef Loschmidt</strong> in 1876. If every microscopic collision is truly time-reversible, Loschmidt argued, then pausing an expanding gas and instantaneously flipping every molecular velocity backward must send the gas marching neatly back into its corner—driving entropy <em>down</em>."
+        - text: "Worse still, pure statistical reasoning is completely blind to time’s direction. Pick a half-melted ice cube floating in a warm glass at noon without looking at any clock. Knowing only that equilibrium states vastly outnumber ordered ones, Boltzmann’s counting predicts that the ice should be more melted at 12:05—<strong>and equally more melted at 11:55!</strong> Left to symmetric statistics alone, entropy ought to rise into <em>both</em> the future and the past."
+        - subhead: "Poincaré’s Eternal Recurrence"
+        - text: "In 1890, mathematician <strong>Henri Poincaré</strong> sharpened the challenge further: any finite, isolated mechanical system confined to bounded energy will eventually wander arbitrarily close to its initial state. For a speck of gas, this <strong>Poincaré recurrence time</strong> dwarfs 10<sup>10<sup>23</sup></sup> years—rendering reversal irrelevant in practice, yet proving that irreversibility cannot come from microscopic dynamics alone."
+      right:
+        - pullquote:
+            text: "“Information is physical—erasing a single bit of memory unavoidably dumps k<sub>B</sub>T ln 2 of heat into the universe.”"
+            cite: "Rolf Landauer, 1961 (Exorcising Maxwell’s Demon)"
+        - subhead: "Maxwell’s Demon &amp; the Cost of Forgetting"
+        - text: "Even earlier, in 1867, <strong>James Clerk Maxwell</strong> had imagined a tiny intelligent guardian operating a frictionless trapdoor between two air chambers. Whenever a fast hot molecule approached from the left, the demon opened the gate; slow cold molecules were turned back. Without doing mechanical work, the demon sorted warm gas from cold, seemingly lowering total entropy and breaking the Second Law."
+        - text: "The puzzle stood for nearly a century until <strong>Leo Szilard</strong> (1929), <strong>Rolf Landauer</strong> (1961), and <strong>Charles Bennett</strong> (1982) traced the hidden bill to the demon’s own memory. Measuring each molecule need not cost energy, but the demon’s finite brain soon fills up. To keep sorting, it must reset and <em>erase</em> old records. By <strong>Landauer’s principle</strong>, erasing one bit of information irreversibly releases at least <strong><em>k</em><sub>B</sub><em>T</em> ln 2</strong> of waste heat into the environment—raising net entropy by at least as much as the demon lowered it. The Second Law survives intact, binding thermodynamics forever to information."
+    linen_band:
+      brass: true
+      kicker: "Information Thermodynamics  •  Landauer’s Erasure Bound"
+      prose: "Confirmed in optical-tweezer colloidal traps (Bérut et al., <em>Nature</em> 2012) and nanomagnetic logic gates: logically reversible computation can approach zero dissipation, whereas <strong>irreversible bit erasure</strong> carries a hard thermodynamic floor proportional to ambient temperature <em>T</em>."
+      math_lines:
+        - '<span class="m-accent">&Delta;Q<sub>min</sub> = k<sub>B</sub> T ln 2</span>  (Heat per erased bit)'
+        - 'At T = 300 K:  &Delta;Q<sub>min</sub> &approx; 2.87 &times; 10<sup>&minus;21</sup> J / bit'
+    footer_label: "SECTION 15.2  •  LOSCHMIDT’S REVERSAL & MAXWELL’S DEMON"
+
+  - id: ch15-past-hypothesis
+    type: editorial_spread
+    theme: theme-p5
+    vernier:
+      pos: 0.41
+      label: "13.8 GYR"
+    running_left: "CHAPTER 15  •  THE PARADOX OF IRREVERSIBILITY"
+    running_right: "SECTION 15.3"
+    kicker: "Section 15.3"
+    title: "The Past Hypothesis"
+    lead: "Every melting ice cube and fading memory inherits its direction from one cosmic fact: the universe began unimaginably ordered."
+    cols:
+      left:
+        - text: "How do we escape Loschmidt’s symmetry trap and explain why our ice cube was <em>larger</em> at 11:55 rather than already melted? Because the ice cube did not appear out of random fluctuations: it came from a freezer powered by electricity, generated from sunlight stored in ancient coal or rushing rivers, traced back to hydrogen fusion inside the Sun, which condensed out of an earlier interstellar cloud."
+        - text: "Follow that unbroken causal chain backward and every arrow on Earth converges on a single cosmological boundary condition dubbed by philosopher <strong>David Albert</strong>—and championed by physicist <strong>Sean Carroll</strong>—the <strong>Past Hypothesis</strong>: 13.8 billion years ago, our universe began in an extraordinarily low-entropy macrostate."
+      right:
+        - text: "At first glance, the early cosmos looks <em>high</em>-entropy: the Cosmic Microwave Background glows as a nearly uniform thermal plasma at 3,000 K. Why wasn’t that already heat death? Because <strong>gravity reverses the entropy intuition of an ordinary gas</strong>. Gas molecules maximize entropy by spreading out smoothly, whereas self-gravitating matter maximizes entropy by <em>clumping</em> into stars, galaxies, and ultimately black holes."
+        - text: "A smooth primordial universe with almost zero gravitational clumping (vanishing Weyl curvature) was therefore coiled like a spring of cosmic order. Mathematician <strong>Roger Penrose</strong> calculated the phase-space odds of hitting such a pristine Big Bang by chance: roughly <strong>1 in 10<sup>10<sup>123</sup></sup></strong>—a number so vast that even writing a zero on every proton in the observable universe could not begin to print it."
+    full_table:
+      title: "Why Smooth Gravity Was Low Entropy  •  Gas vs. Gravitational Thermodynamics"
+      headers: ["Physical Regime", "Low-Entropy State (Ordered)", "Natural Evolution (ΔS > 0)", "Maximum-Entropy Endpoint"]
+      rows:
+        - ["Non-gravitating Gas", "Molecules packed in one corner", "Rapid diffusion across chamber", "Uniform thermal equilibrium"]
+        - ["Self-Gravitating Matter", "Smooth, uniform primordial fog", "Jeans collapse into stars &amp; disks", "Supermassive black holes (Bekenstein–Hawking)"]
+        - ["Early Universe (t ≈ 0)", "Ultra-smooth spacetime (Weyl ≈ 0)", "Cosmic web, stellar fusion, life", "Evaporated Dark Era (&gt; 10<sup>100</sup> yr)"]
+    xrefs:
+      - kicker: "Back to Cosmic Dawn"
+        title: "The Birth of Time"
+        target: ch05
+        desc: "How inflation and the hot Big Bang launched our 13.8-billion-year cosmic timeline."
+      - kicker: "Next Chapter"
+        title: "The Seven Arrows of Time"
+        target: ch16
+        desc: "Tracing how the Past Hypothesis powers radiation, memory, causality, and living cells."
+      - kicker: "Quantum Frontier"
+        title: "Time in Quantum Gravity"
+        target: ch17
+        desc: "Where smooth classical spacetime gives way to entanglement and timeless equations."
+    footer_label: "SECTION 15.3  •  THE PAST HYPOTHESIS"

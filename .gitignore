@@ -3,4 +3,5 @@ __pycache__/
 .DS_Store
 dist/.*.raw.pdf
 dist/qa_renders/
+dist/qa_book_renders/
 dist/*_standalone.html

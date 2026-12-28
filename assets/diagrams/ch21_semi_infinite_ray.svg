@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Comparison of five geometries of duration culminating in the semi-infinite ray from t0 to infinity">
+<line x1="0" y1="0.8" x2="900" y2="0.8" stroke="#141821" stroke-width="1.2"/>
+<text x="0" y="19" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" letter-spacing="1.5" fill="#2A5B47">FIGURE 21.1  •  FIVE GEOMETRIES OF DURATION: TIMELESSNESS, ETERNITY, LOOPS &amp; THE SEMI-INFINITE RAY</text>
+<text x="0" y="38" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" fill="#141821">Why a mind born at a definite hour t₀ that never dies differs radically from timelessness or repeating loops</text>
+<text x="0" y="58" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#6E6A60">MODEL &amp; NOTATION</text>
+<text x="205" y="58" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#6E6A60">TEMPORAL GEOMETRY</text>
+<text x="590" y="58" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" font-weight="700" letter-spacing="1.2" fill="#6E6A60">EXPERIENTIAL &amp; PHILOSOPHICAL MEANING</text>
+<line x1="0" y1="64" x2="900" y2="64" stroke="#141821" stroke-width="0.9"/>
+<line x1="0" y1="109.0" x2="900" y2="109.0" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="0" y="85.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" fill="#6E6A60">Timelessness</text>
+<text x="0" y="99.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.8" fill="#3B404C">Outside t</text>
+<line x1="217" y1="92.5" x2="553" y2="92.5" stroke="#CFC9BC" stroke-width="1" stroke-dasharray="3 3"/>
+<polygon points="385.0,75.5 391.0,81.5 385.0,87.5 379.0,81.5" fill="#6E6A60"/>
+<text x="397.0" y="84.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" font-style="italic" fill="#6E6A60">Atemporal point</text>
+<text x="590" y="86.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.0" fill="#3B404C">No sequence, no before or after; Boethian</text>
+<text x="590" y="99.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.0" fill="#3B404C">simultaneity.</text>
+<line x1="0" y1="150.0" x2="900" y2="150.0" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="0" y="126.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" fill="#1E356B">Two-Way Eternity</text>
+<text x="0" y="140.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.8" fill="#3B404C">(−∞, +∞)</text>
+<line x1="225" y1="129.5" x2="545" y2="129.5" stroke="#1E356B" stroke-width="1.8"/>
+<polygon points="217,129.5 226,125.0 226,134.0" fill="#1E356B"/>
+<polygon points="553,129.5 544,125.0 544,134.0" fill="#1E356B"/>
+<text x="385.0" y="121.5" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">no origin  •  no terminus</text>
+<text x="590" y="127.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.0" fill="#3B404C">Neither birth nor end; no childhood, parents,</text>
+<text x="590" y="140.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.0" fill="#3B404C">or native century.</text>
+<line x1="0" y1="191.0" x2="900" y2="191.0" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="0" y="167.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" fill="#9E6F21">Mortal Segment</text>
+<text x="0" y="181.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.8" fill="#3B404C">[t<tspan dy="3.2" font-size="6.8">0</tspan><tspan dy="-3.2"></tspan>, t<tspan dy="3.2" font-size="6.8">1</tspan><tspan dy="-3.2"></tspan>]</text>
+<line x1="217" y1="170.5" x2="553" y2="170.5" stroke="#E4DEC9" stroke-width="1"/>
+<line x1="287" y1="170.5" x2="458" y2="170.5" stroke="#9E6F21" stroke-width="3.2"/>
+<circle cx="287" cy="170.5" r="4.2" fill="#9E6F21"/>
+<circle cx="458" cy="170.5" r="4.2" fill="#9E6F21"/>
+<text x="287" y="161.5" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#141821">t<tspan dy="3.2" font-size="6.8">0</tspan><tspan dy="-3.2"></tspan></text>
+<text x="458" y="161.5" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#141821">t<tspan dy="3.2" font-size="6.8">1</tspan><tspan dy="-3.2"></tspan></text>
+<text x="372.5" y="183.5" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" fill="#6E6A60">~4,000 weeks</text>
+<text x="590" y="168.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.0" fill="#3B404C">Definite birth &amp; death (~80 yr / 4,000 wk);</text>
+<text x="590" y="181.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.0" fill="#3B404C">scarcity focuses care.</text>
+<line x1="0" y1="232.0" x2="900" y2="232.0" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="0" y="208.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" fill="#8E242B">Closed Time Loop</text>
+<text x="0" y="222.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.8" fill="#3B404C">t → t₀ (6:00 AM)</text>
+<line x1="217" y1="217.5" x2="312" y2="217.5" stroke="#CFC9BC" stroke-width="1.2"/>
+<ellipse cx="393.0" cy="211.5" rx="54" ry="13" fill="none" stroke="#8E242B" stroke-width="1.9"/>
+<polygon points="401.0,198.5 392.0,194.5 392.0,202.5" fill="#8E242B"/>
+<polygon points="385.0,224.5 394.0,220.5 394.0,228.5" fill="#8E242B"/>
+<circle cx="339.0" cy="211.5" r="3.6" fill="#FBF9F4" stroke="#8E242B" stroke-width="1.8"/>
+<text x="455.0" y="214.5" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#8E242B">Feb 2 · 06:00</text>
+<text x="590" y="209.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.0" fill="#3B404C">Groundhog Day: world resets daily; only</text>
+<text x="590" y="222.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.0" fill="#3B404C">interior character grows.</text>
+<rect x="0" y="234.0" width="900" height="60.0" fill="#F2ECE0"/>
+<rect x="0" y="234.0" width="3.5" height="60.0" fill="#2A5B47"/>
+<text x="10" y="260.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" fill="#2A5B47">Semi-Infinite Ray</text>
+<text x="10" y="274.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.8" fill="#3B404C">[t<tspan dy="3.2" font-size="6.8">0</tspan><tspan dy="-3.2"></tspan>, +∞)</text>
+<line x1="217" y1="265.0" x2="253" y2="265.0" stroke="#CFC9BC" stroke-width="1.1" stroke-dasharray="2 3"/>
+<line x1="253" y1="265.0" x2="545" y2="265.0" stroke="#2A5B47" stroke-width="3.2"/>
+<polygon points="555,265.0 543,259.5 543,270.5" fill="#2A5B47"/>
+<path d="M 253.0 262.0 Q 274.0 245.1 295.0 262.0" fill="none" stroke="#9E6F21" stroke-width="1.1" opacity="0.85"/>
+<circle cx="295.0" cy="265.0" r="3.4" fill="#F2ECE0" stroke="#9E6F21" stroke-width="1.6"/>
+<text x="295.0" y="280.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.6" fill="#3B404C">I–II</text>
+<path d="M 295.0 262.0 Q 325.0 242.6 355.0 262.0" fill="none" stroke="#9E6F21" stroke-width="1.1" opacity="0.85"/>
+<circle cx="355.0" cy="265.0" r="3.4" fill="#F2ECE0" stroke="#9E6F21" stroke-width="1.6"/>
+<text x="355.0" y="280.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.6" fill="#3B404C">S₁</text>
+<path d="M 355.0 262.0 Q 393.0 240.4 431.0 262.0" fill="none" stroke="#9E6F21" stroke-width="1.1" opacity="0.85"/>
+<circle cx="431.0" cy="265.0" r="3.4" fill="#F2ECE0" stroke="#9E6F21" stroke-width="1.6"/>
+<text x="431.0" y="280.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.6" fill="#3B404C">S₂</text>
+<path d="M 431.0 262.0 Q 475.0 238.7 519.0 262.0" fill="none" stroke="#9E6F21" stroke-width="1.1" opacity="0.85"/>
+<circle cx="519.0" cy="265.0" r="3.4" fill="#F2ECE0" stroke="#9E6F21" stroke-width="1.6"/>
+<text x="519.0" y="280.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.6" fill="#3B404C">S₃ → ∞</text>
+<circle cx="253.0" cy="265.0" r="5.5" fill="#F2ECE0" stroke="#9E6F21" stroke-width="2.2"/>
+<circle cx="253.0" cy="265.0" r="2.2" fill="#9E6F21"/>
+<text x="253.0" y="254.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" font-weight="600" fill="#9E6F21">t<tspan dy="3.2" font-size="6.8">0</tspan><tspan dy="-3.2"></tspan></text>
+<text x="253.0" y="281.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.6" font-weight="600" fill="#141821">Birth</text>
+<text x="590" y="255.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="600" fill="#141821">Real mortal origin t<tspan dy="3.2" font-size="6.8">0</tspan><tspan dy="-3.2"></tspan> + unbounded future.</text>
+<text x="590" y="269.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.9" fill="#3B404C">Branching into secular survival or progressive ascent</text>
+<text x="590" y="281.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" font-style="italic" fill="#2A5B47">via meaningful “subtotals” (S₁, S₂, S₃…) &amp; widening time-units.</text>
+</svg>

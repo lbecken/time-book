@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Cosmic expansion and thermal cooling history from the Planck wall at 10^-44 seconds to 13.787 billion years">
+<line x1="0" y1="0.8" x2="900" y2="0.8" stroke="#141821" stroke-width="1.2"/>
+<text x="0" y="19" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" letter-spacing="1.5" fill="#1E356B">FIGURE 5.1  •  THERMAL &amp; EXPANSION CHRONICLE OF THE UNIVERSE (LOG TIME)</text>
+<text x="0" y="38" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="14.5" font-style="italic" fill="#141821">As space expands across 62 orders of magnitude, temperature plunges from 10³² K to 2.725 K</text>
+<line x1="48.0" y1="63.9" x2="878.0" y2="63.9" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="41.0" y="66.9" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">10<tspan dy="-3.4" font-size="6.0">30</tspan><tspan dy="3.4"> K</tspan></text>
+<line x1="48.0" y1="83.6" x2="878.0" y2="83.6" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="41.0" y="86.6" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">10<tspan dy="-3.4" font-size="6.0">20</tspan><tspan dy="3.4"> K</tspan></text>
+<line x1="48.0" y1="103.3" x2="878.0" y2="103.3" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="41.0" y="106.3" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">10<tspan dy="-3.4" font-size="6.0">10</tspan><tspan dy="3.4"> K</tspan></text>
+<line x1="48.0" y1="123.0" x2="878.0" y2="123.0" stroke="#E4DEC9" stroke-width="0.7"/>
+<text x="41.0" y="126.0" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">1 K</text>
+<polyline points="57.8,59.7 155.1,68.9 208.6,69.8 489.8,92.5 570.1,99.0 637.0,103.3 667.3,105.3 812.1,116.1 848.5,120.0 873.2,122.1" fill="none" stroke="#1E356B" stroke-width="2.2"/>
+<circle cx="57.8" cy="59.7" r="3.4" fill="#FBF9F4" stroke="#4C2A85" stroke-width="1.8"/>
+<text x="64.8" y="57.7" text-anchor="start" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#4C2A85">1.4×10<tspan dy="-3.4" font-size="6.0">32</tspan><tspan dy="3.4"></tspan> K</text>
+<circle cx="570.1" cy="99.0" r="3.4" fill="#FBF9F4" stroke="#1E356B" stroke-width="1.8"/>
+<text x="570.1" y="90.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#1E356B">10<tspan dy="-3.4" font-size="6.0">12</tspan><tspan dy="3.4"></tspan> K</text>
+<circle cx="667.3" cy="105.3" r="3.4" fill="#FBF9F4" stroke="#3C6487" stroke-width="1.8"/>
+<text x="675.3" y="97.3" text-anchor="start" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#3C6487">10<tspan dy="-3.4" font-size="6.0">9</tspan><tspan dy="3.4"></tspan> K</text>
+<circle cx="812.1" cy="116.1" r="3.4" fill="#FBF9F4" stroke="#15605E" stroke-width="1.8"/>
+<text x="812.1" y="107.1" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#15605E">3,000 K</text>
+<circle cx="873.2" cy="122.1" r="3.4" fill="#FBF9F4" stroke="#8E242B" stroke-width="1.8"/>
+<text x="869.2" y="112.1" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#8E242B">2.725 K</text>
+<rect x="48.0" y="136.0" width="160.6" height="22.0" fill="#4C2A85"/>
+<text x="128.3" y="150.2" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.0" fill="#FBF9F4">INFLATION</text>
+<rect x="208.6" y="136.0" width="459.2" height="22.0" fill="#111E40"/>
+<text x="438.2" y="150.2" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.0" fill="#FBF9F4">PARTICLE &amp; BBN ERA</text>
+<rect x="667.8" y="136.0" width="144.3" height="22.0" fill="#3C6487"/>
+<text x="740.0" y="150.2" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" letter-spacing="1.0" fill="#FBF9F4">OPAQUE PLASMA</text>
+<rect x="812.1" y="136.0" width="36.4" height="22.0" fill="#15605E"/>
+<rect x="848.5" y="136.0" width="24.6" height="22.0" fill="#9E6F21"/>
+<text x="830.3" y="132.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.4" font-weight="700" fill="#15605E">DARK AGES</text>
+<line x1="48.0" y1="168.0" x2="878.0" y2="168.0" stroke="#141821" stroke-width="1.1"/>
+<line x1="48.0" y1="164.0" x2="48.0" y2="172.0" stroke="#141821" stroke-width="1.0"/>
+<text x="48.0" y="184.0" text-anchor="start" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">10<tspan dy="-3.4" font-size="6.2">−44</tspan><tspan dy="3.4"> s</tspan></text>
+<line x1="208.6" y1="164.0" x2="208.6" y2="172.0" stroke="#141821" stroke-width="1.0"/>
+<text x="208.6" y="184.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">10<tspan dy="-3.4" font-size="6.2">−32</tspan><tspan dy="3.4"> s</tspan></text>
+<line x1="396.1" y1="164.0" x2="396.1" y2="172.0" stroke="#141821" stroke-width="1.0"/>
+<text x="396.1" y="184.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">10<tspan dy="-3.4" font-size="6.2">−18</tspan><tspan dy="3.4"> s</tspan></text>
+<line x1="570.1" y1="164.0" x2="570.1" y2="172.0" stroke="#141821" stroke-width="1.0"/>
+<text x="570.1" y="184.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">10<tspan dy="-3.4" font-size="6.2">−5</tspan><tspan dy="3.4"> s</tspan></text>
+<line x1="667.3" y1="164.0" x2="667.3" y2="172.0" stroke="#141821" stroke-width="1.0"/>
+<text x="667.3" y="184.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">3 min</text>
+<line x1="812.1" y1="164.0" x2="812.1" y2="172.0" stroke="#141821" stroke-width="1.0"/>
+<text x="812.1" y="184.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">380 kyr</text>
+<line x1="873.2" y1="164.0" x2="873.2" y2="172.0" stroke="#141821" stroke-width="1.0"/>
+<text x="873.2" y="184.0" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" fill="#6E6A60">13.8 Gyr</text>
+<circle cx="57.8" cy="168.0" r="3.2" fill="#FBF9F4" stroke="#4C2A85" stroke-width="1.8"/>
+<polyline points="57.8,187.0 57.8,195.0 48.0,203.0" fill="none" stroke="#4C2A85" stroke-width="0.9"/>
+<text x="48.0" y="217.0" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#4C2A85">Planck Wall</text>
+<text x="48.0" y="229.0" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Gravity &amp; quantum unite</text>
+<circle cx="181.9" cy="168.0" r="3.2" fill="#FBF9F4" stroke="#111E40" stroke-width="1.8"/>
+<polyline points="181.9,187.0 181.9,195.0 210.0,203.0" fill="none" stroke="#111E40" stroke-width="0.9"/>
+<text x="210.0" y="217.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#111E40">Inflation (10<tspan dy="-3.4" font-size="6.0">26</tspan><tspan dy="3.4"></tspan>×)</text>
+<text x="210.0" y="229.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Seeds galaxy ripples</text>
+<circle cx="570.1" cy="168.0" r="3.2" fill="#FBF9F4" stroke="#1E356B" stroke-width="1.8"/>
+<polyline points="570.1,187.0 570.1,195.0 465.0,203.0" fill="none" stroke="#1E356B" stroke-width="0.9"/>
+<text x="465.0" y="217.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#1E356B">Quark → Hadron</text>
+<text x="465.0" y="229.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Protons &amp; neutrons lock</text>
+<circle cx="667.3" cy="168.0" r="3.2" fill="#FBF9F4" stroke="#3C6487" stroke-width="1.8"/>
+<polyline points="667.3,187.0 667.3,195.0 610.0,203.0" fill="none" stroke="#3C6487" stroke-width="0.9"/>
+<text x="610.0" y="217.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#3C6487">Nucleosynthesis</text>
+<text x="610.0" y="229.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">75% H, 25% He forged</text>
+<circle cx="812.1" cy="168.0" r="3.2" fill="#FBF9F4" stroke="#15605E" stroke-width="1.8"/>
+<polyline points="812.1,187.0 812.1,195.0 745.0,203.0" fill="none" stroke="#15605E" stroke-width="0.9"/>
+<text x="745.0" y="217.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#15605E">CMB Released</text>
+<text x="745.0" y="229.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">Universe turns clear</text>
+<circle cx="873.2" cy="168.0" r="3.2" fill="#FBF9F4" stroke="#8E242B" stroke-width="1.8"/>
+<polyline points="873.2,187.0 873.2,195.0 878.0,203.0" fill="none" stroke="#8E242B" stroke-width="0.9"/>
+<text x="878.0" y="217.0" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" fill="#8E242B">Stars, Sun &amp; Now</text>
+<text x="878.0" y="229.0" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.9" fill="#3B404C">JWST Dawn → 13.787 Gyr</text>
+</svg>

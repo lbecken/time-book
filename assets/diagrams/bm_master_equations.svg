@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 695" width="900" height="695" role="img" aria-label="The Twelve Key Equations of Time spanning horology, deep time, mind, relativity, thermodynamics, and quantum gravity">
+<line x1="0.0" y1="0.0" x2="284.0" y2="0.0" stroke="#A16D1A" stroke-width="2.4"/>
+<text x="0.0" y="15.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#A16D1A">01</text>
+<text x="20.0" y="15.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART I • HOROLOGY</text>
+<text x="0.0" y="34.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Pendulum Isochronism</text>
+<rect x="0.0" y="43.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="0.0" y1="43.0" x2="284.0" y2="43.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="0.0" y1="99.0" x2="284.0" y2="99.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="100.0" y="77.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="20" fill="#141821"><tspan font-style="italic">T</tspan>  =  2π</text>
+<polyline points="159.0,76.0 163.0,74.0 167.0,85.0 173.0,52.0 203.0,52.0" fill="none" stroke="#141821" stroke-width="1.35" stroke-linejoin="miter"/>
+<text x="188.0" y="68.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-style="italic" font-size="16" fill="#141821">L</text>
+<line x1="176.0" y1="73.0" x2="200.0" y2="73.0" stroke="#141821" stroke-width="1.1"/>
+<text x="188.0" y="88.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-style="italic" font-size="16" fill="#141821">g</text>
+<text x="0.0" y="115.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Huygens (1656). Small-angle swing period</text>
+<text x="0.0" y="128.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">depends only on length L and gravity g,</text>
+<text x="0.0" y="142.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">cutting daily drift 60×.</text>
+<line x1="308.0" y1="0.0" x2="592.0" y2="0.0" stroke="#A16D1A" stroke-width="2.4"/>
+<text x="308.0" y="15.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#A16D1A">02</text>
+<text x="328.0" y="15.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART I • CALENDARS</text>
+<text x="308.0" y="34.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Gregorian Leap Rule</text>
+<rect x="308.0" y="43.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="308.0" y1="43.0" x2="592.0" y2="43.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="308.0" y1="99.0" x2="592.0" y2="99.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="450.0" y="70.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.5" fill="#141821"><tspan font-style="italic">Y</tspan> = 365 + ¼ − 1/100 + 1/400</text>
+<text x="450.0" y="90.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="11.0" font-weight="600" fill="#A16D1A">= 365.2425 mean solar days</text>
+<text x="308.0" y="115.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Lilius &amp; Gregory XIII (1582). Matches the</text>
+<text x="308.0" y="128.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">365.24219-day tropical year to 1 day in ~3,300</text>
+<text x="308.0" y="142.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">years.</text>
+<line x1="616.0" y1="0.0" x2="900.0" y2="0.0" stroke="#1E356B" stroke-width="2.4"/>
+<text x="616.0" y="15.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#1E356B">03</text>
+<text x="636.0" y="15.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART II • DEEP TIME</text>
+<text x="616.0" y="34.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Radiometric Decay Law</text>
+<rect x="616.0" y="43.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="616.0" y1="43.0" x2="900.0" y2="43.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="616.0" y1="99.0" x2="900.0" y2="99.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="758.0" y="79.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="19.5" fill="#141821"><tspan font-style="italic">N</tspan>(<tspan font-style="italic">t</tspan>) = <tspan font-style="italic">N</tspan><tspan dy="4" font-size="11.5">0</tspan><tspan dy="-4"> · (½)</tspan><tspan dy="-9" font-size="11.5" font-style="italic">t / t½</tspan></text>
+<text x="616.0" y="115.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Rutherford &amp; Patterson. ²³⁸U → ²⁰⁶Pb (t½ =</text>
+<text x="616.0" y="128.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">4.468 Gyr) locks Earth’s birth at 4.54 ± 0.05</text>
+<text x="616.0" y="142.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Gyr.</text>
+<line x1="0.0" y1="178.0" x2="284.0" y2="178.0" stroke="#1E356B" stroke-width="2.4"/>
+<text x="0.0" y="193.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#1E356B">04</text>
+<text x="20.0" y="193.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART II • QUANTUM SCALE</text>
+<text x="0.0" y="212.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Planck Time</text>
+<rect x="0.0" y="221.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="0.0" y1="221.0" x2="284.0" y2="221.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="0.0" y1="277.0" x2="284.0" y2="277.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="14.0" y="255.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="18.5" fill="#141821"><tspan font-style="italic">t</tspan><tspan dy="4" font-size="11">P</tspan><tspan dy="-4"> =</tspan></text>
+<polyline points="52.0,254.0 56.0,252.0 60.0,263.0 66.0,230.0 102.0,230.0" fill="none" stroke="#141821" stroke-width="1.35" stroke-linejoin="miter"/>
+<text x="84.0" y="246.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.5" fill="#141821">ħ<tspan font-style="italic">G</tspan></text>
+<line x1="69.0" y1="251.0" x2="99.0" y2="251.0" stroke="#141821" stroke-width="1.1"/>
+<text x="84.0" y="267.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.5" fill="#141821"><tspan font-style="italic">c</tspan><tspan dy="-5" font-size="10">5</tspan></text>
+<text x="111.0" y="255.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="600" fill="#1E356B">≈ 5.39×10<tspan dy="-4.5" font-size="8.5">−44</tspan><tspan dy="4.5"> s</tspan></text>
+<text x="0.0" y="293.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Scale where gravity and quantum mechanics</text>
+<text x="0.0" y="306.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">merge; classical smooth spacetime dissolves</text>
+<text x="0.0" y="320.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">below Planck time.</text>
+<line x1="308.0" y1="178.0" x2="592.0" y2="178.0" stroke="#1E356B" stroke-width="2.4"/>
+<text x="308.0" y="193.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#1E356B">05</text>
+<text x="328.0" y="193.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART II • DEEP FUTURE</text>
+<text x="308.0" y="212.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Cosmological Decade</text>
+<rect x="308.0" y="221.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="308.0" y1="221.0" x2="592.0" y2="221.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="308.0" y1="277.0" x2="592.0" y2="277.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="450.0" y="253.0" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="17.5" fill="#141821">η = log<tspan dy="4" font-size="10.5">10</tspan><tspan dy="-4">( </tspan><tspan font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-style="italic" font-size="19">t</tspan> / 1 yr )</text>
+<text x="450.0" y="270.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#1E356B">Primordial (−50)  →  Dark Era (&gt;101)</text>
+<text x="308.0" y="293.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Adams &amp; Laughlin (1997). Compresses 150 orders</text>
+<text x="308.0" y="306.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">of cosmic evolution: we live at η ≈ 10.14.</text>
+<line x1="616.0" y1="178.0" x2="900.0" y2="178.0" stroke="#B5472A" stroke-width="2.4"/>
+<text x="616.0" y="193.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#B5472A">06</text>
+<text x="636.0" y="193.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART III • FELT TIME</text>
+<text x="616.0" y="212.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Janet’s Proportionality</text>
+<rect x="616.0" y="221.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="616.0" y1="221.0" x2="900.0" y2="221.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="616.0" y1="277.0" x2="900.0" y2="277.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="758.0" y="251.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="19.5" fill="#141821">Δ<tspan font-style="italic">t</tspan><tspan dy="4" font-size="10.5">subj</tspan><tspan dy="-4">  ~  Δ</tspan><tspan font-style="italic">t</tspan> / <tspan font-style="italic">A</tspan></text>
+<text x="758.0" y="270.0" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.8" fill="#B5472A">1 yr = 20% at age 5  •  2% at age 50</text>
+<text x="616.0" y="293.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Paul Janet (1877). Perceived duration of a</text>
+<text x="616.0" y="306.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">year scales inversely with lived age A (plus</text>
+<text x="616.0" y="320.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">novelty density).</text>
+<line x1="0.0" y1="356.0" x2="284.0" y2="356.0" stroke="#15605E" stroke-width="2.4"/>
+<text x="0.0" y="371.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#15605E">07</text>
+<text x="20.0" y="371.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART IV • SPECIAL RELATIVITY</text>
+<text x="0.0" y="390.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Lorentz Time Dilation</text>
+<rect x="0.0" y="399.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="0.0" y1="399.0" x2="284.0" y2="399.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="0.0" y1="455.0" x2="284.0" y2="455.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="14.0" y="433.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="18.5" fill="#141821">Δ<tspan font-style="italic">t</tspan> = γΔτ ,  γ =</text>
+<text x="196.0" y="422.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.5" fill="#141821">1</text>
+<line x1="144.0" y1="427.0" x2="248.0" y2="427.0" stroke="#141821" stroke-width="1.1"/>
+<polyline points="146.0,440.0 150.0,438.0 154.0,449.0 160.0,431.0 246.0,431.0" fill="none" stroke="#141821" stroke-width="1.35" stroke-linejoin="miter"/>
+<text x="203.0" y="449.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="14.5" fill="#141821">1 − <tspan font-style="italic">v</tspan><tspan dy="-4" font-size="9">2</tspan><tspan dy="4">/</tspan><tspan font-style="italic">c</tspan><tspan dy="-4" font-size="9">2</tspan></text>
+<text x="0.0" y="471.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Einstein (1905). Moving clocks run slow by γ;</text>
+<text x="0.0" y="484.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">confirmed by muons, jets, and GPS (−7.2</text>
+<text x="0.0" y="498.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">µs/day).</text>
+<line x1="308.0" y1="356.0" x2="592.0" y2="356.0" stroke="#15605E" stroke-width="2.4"/>
+<text x="308.0" y="371.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#15605E">08</text>
+<text x="328.0" y="371.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART IV • 4D GEOMETRY</text>
+<text x="308.0" y="390.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Minkowski Interval</text>
+<rect x="308.0" y="399.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="308.0" y1="399.0" x2="592.0" y2="399.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="308.0" y1="455.0" x2="592.0" y2="455.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="450.0" y="435.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="18.5" fill="#141821"><tspan font-style="italic">ds</tspan><tspan dy="-6" font-size="11">2</tspan><tspan dy="6"> = −</tspan><tspan font-style="italic">c</tspan><tspan dy="-6" font-size="11">2</tspan><tspan dy="6" font-style="italic">dt</tspan><tspan dy="-6" font-size="11">2</tspan><tspan dy="6"> + </tspan><tspan font-style="italic">dx</tspan><tspan dy="-6" font-size="11">2</tspan><tspan dy="6"> + </tspan><tspan font-style="italic">dy</tspan><tspan dy="-6" font-size="11">2</tspan><tspan dy="6"> + </tspan><tspan font-style="italic">dz</tspan><tspan dy="-6" font-size="11">2</tspan></text>
+<text x="308.0" y="471.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Minkowski (1908). Invariant 4D separation</text>
+<text x="308.0" y="484.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">uniting space &amp; time; light cones obey ds² =</text>
+<text x="308.0" y="498.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">0.</text>
+<line x1="616.0" y1="356.0" x2="900.0" y2="356.0" stroke="#15605E" stroke-width="2.4"/>
+<text x="616.0" y="371.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#15605E">09</text>
+<text x="636.0" y="371.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART IV • GENERAL RELATIVITY</text>
+<text x="616.0" y="390.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Schwarzschild Redshift</text>
+<rect x="616.0" y="399.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="616.0" y1="399.0" x2="900.0" y2="399.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="616.0" y1="455.0" x2="900.0" y2="455.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="646.0" y="434.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="18.5" fill="#141821">Δτ = Δ<tspan font-style="italic">t</tspan></text>
+<polyline points="714.0,432.0 718.0,430.0 722.0,441.0 728.0,416.0 854.0,416.0" fill="none" stroke="#141821" stroke-width="1.35" stroke-linejoin="miter"/>
+<text x="790.0" y="436.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="17.5" fill="#141821">1 − 2<tspan font-style="italic">GM</tspan> / <tspan font-style="italic">rc</tspan><tspan dy="-6" font-size="10.5">2</tspan></text>
+<text x="616.0" y="471.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Einstein (1915). Deeper gravity slows proper</text>
+<text x="616.0" y="484.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">time τ: GPS gains +45.9 µs/day; resolved at 1</text>
+<text x="616.0" y="498.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">mm.</text>
+<line x1="0.0" y1="534.0" x2="284.0" y2="534.0" stroke="#8E242B" stroke-width="2.4"/>
+<text x="0.0" y="549.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#8E242B">10</text>
+<text x="20.0" y="549.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART V • THERMODYNAMICS</text>
+<text x="0.0" y="568.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Boltzmann Entropy</text>
+<rect x="0.0" y="577.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="0.0" y1="577.0" x2="284.0" y2="577.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="0.0" y1="633.0" x2="284.0" y2="633.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="142.0" y="613.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="21" fill="#141821"><tspan font-style="italic">S</tspan> = <tspan font-style="italic">k</tspan><tspan dy="4" font-size="11.5">B</tspan><tspan dy="-4"> ln Ω  ,   Δ</tspan><tspan font-style="italic">S</tspan> ≥ 0</text>
+<text x="0.0" y="649.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Boltzmann (1877). Counts microstates Ω;</text>
+<text x="0.0" y="662.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">macroscopic arrow flows from the Big Bang’s</text>
+<text x="0.0" y="676.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">low-entropy start.</text>
+<line x1="308.0" y1="534.0" x2="592.0" y2="534.0" stroke="#8E242B" stroke-width="2.4"/>
+<text x="308.0" y="549.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#8E242B">11</text>
+<text x="328.0" y="549.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART V • QUANTUM TIME</text>
+<text x="308.0" y="568.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Energy–Time Uncertainty</text>
+<rect x="308.0" y="577.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="308.0" y1="577.0" x2="592.0" y2="577.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="308.0" y1="633.0" x2="592.0" y2="633.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="450.0" y="613.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="21" fill="#141821">Δ<tspan font-style="italic">E</tspan> · Δ<tspan font-style="italic">t</tspan>  ≥  ħ / 2</text>
+<text x="308.0" y="649.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">Mandelstam–Tamm (1945). Sets the quantum speed</text>
+<text x="308.0" y="662.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">limit for a state to evolve to an orthogonal</text>
+<text x="308.0" y="676.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">state.</text>
+<line x1="616.0" y1="534.0" x2="900.0" y2="534.0" stroke="#4C2A85" stroke-width="2.4"/>
+<text x="616.0" y="549.0" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.0" font-weight="600" fill="#4C2A85">12</text>
+<text x="636.0" y="549.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.3" font-weight="700" letter-spacing="1.0" fill="#6E6A60">PART V–VI • QUANTUM GRAVITY</text>
+<text x="616.0" y="568.0" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="15.2" fill="#141821">Wheeler–DeWitt Equation</text>
+<rect x="616.0" y="577.0" width="284.0" height="56.0" fill="#F2ECE0"/>
+<line x1="616.0" y1="577.0" x2="900.0" y2="577.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<line x1="616.0" y1="633.0" x2="900.0" y2="633.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<text x="758.0" y="614.0" text-anchor="middle" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="23" fill="#141821">Ĥ |Ψ⟩  =  0</text>
+<text x="616.0" y="649.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">DeWitt (1967). Time t vanishes from canonical</text>
+<text x="616.0" y="662.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">quantum gravity, motivating Page–Wootters</text>
+<text x="616.0" y="676.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.7" fill="#3B404C">clocks.</text>
+</svg>

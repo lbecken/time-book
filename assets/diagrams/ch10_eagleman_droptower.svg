@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-label="Eagleman 2007 31-meter SCAD drop tower chronometer results and chronostasis stopped-clock illusion">
+<line x1="0" y1="0.8" x2="900" y2="0.8" stroke="#141821" stroke-width="1.2"/>
+<text x="0" y="19" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" letter-spacing="1.5" fill="#B5472A">FIGURE 10.2  •  CRISIS SLOW-MOTION VS. REAL-TIME VISION &amp; EVERYDAY TIMING GLITCHES</text>
+<text x="0" y="38" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="14.2" font-style="italic" fill="#141821">A. Stetson, Fiesta &amp; Eagleman (2007): 31-meter free-fall test</text>
+<line x1="38" y1="56" x2="38" y2="224" stroke="#141821" stroke-width="1.8"/>
+<line x1="56" y1="56" x2="56" y2="224" stroke="#141821" stroke-width="1.1"/>
+<line x1="38" y1="56" x2="56" y2="80" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="56" y1="56" x2="38" y2="80" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="38" y1="80" x2="56" y2="104" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="56" y1="80" x2="38" y2="104" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="38" y1="104" x2="56" y2="128" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="56" y1="104" x2="38" y2="128" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="38" y1="128" x2="56" y2="152" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="56" y1="128" x2="38" y2="152" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="38" y1="152" x2="56" y2="176" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="56" y1="152" x2="38" y2="176" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="38" y1="176" x2="56" y2="200" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="56" y1="176" x2="38" y2="200" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="38" y1="200" x2="56" y2="224" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="56" y1="200" x2="38" y2="224" stroke="#CFC9BC" stroke-width="0.7"/>
+<line x1="38" y1="56" x2="92" y2="56" stroke="#141821" stroke-width="2"/>
+<line x1="64" y1="224" x2="116" y2="224" stroke="#15605E" stroke-width="2.5"/>
+<text x="90" y="237" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.4" font-weight="700" fill="#15605E">SCAD NET</text>
+<line x1="88" y1="62" x2="88" y2="218" stroke="#B5472A" stroke-width="1.6" stroke-dasharray="4 3"/>
+<circle cx="88" cy="124" r="5" fill="#B5472A"/>
+<text x="32" y="140.0" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" font-weight="600" fill="#141821">31 m</text>
+<text x="32" y="152.0" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.6" fill="#6E6A60">2.5 s</text>
+<text x="142" y="68" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" letter-spacing="0.6" fill="#B5472A">1. RETROSPECTIVE DURATION ESTIMATE</text>
+<text x="142" y="86" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.1" fill="#6E6A60">Actual fall (2.5 s)</text>
+<rect x="266" y="77" width="140" height="11" fill="#CFC9BC"/>
+<text x="412" y="86" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.2" fill="#3B404C">2.5 s</text>
+<text x="142" y="106" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.1" font-weight="600" fill="#141821">Recalled fall</text>
+<rect x="266" y="97" width="190" height="13" fill="#B5472A"/>
+<text x="462" y="107" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.8" font-weight="700" fill="#B5472A">+36%</text>
+<text x="142" y="124" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" fill="#3B404C">Amygdala floods memory encoding → fall seems stretched in hindsight.</text>
+<line x1="142" y1="138" x2="510" y2="138" stroke="#E4DEC9" stroke-width="0.9"/>
+<text x="142" y="158" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.6" font-weight="700" letter-spacing="0.6" fill="#3C6487">2. WRIST CHRONOMETER REAL-TIME READING</text>
+<text x="142" y="176" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.1" fill="#6E6A60">Ground baseline</text>
+<rect x="266" y="167" width="118" height="11" fill="#CFC9BC"/>
+<text x="390" y="176" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.1" fill="#3B404C">Baseline CFF</text>
+<text x="142" y="196" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.1" font-weight="600" fill="#141821">During free-fall</text>
+<rect x="266" y="187" width="118" height="13" fill="#3C6487"/>
+<text x="390" y="197" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.8" font-weight="700" fill="#3C6487">0% gain</text>
+<text x="142" y="214" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.0" fill="#3B404C">No faster visual frame rate: terror rewrites memory, not vision.</text>
+<text x="0" y="256" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.1" font-style="italic" fill="#6E6A60">LED wrist digits flashed just above each jumper’s normal fusion threshold.</text>
+<line x1="532" y1="32" x2="532" y2="256" stroke="#CFC9BC" stroke-width="0.7"/>
+<text x="550" y="38" font-family="'DisplaySerif', 'EB Garamond', Georgia, serif" font-size="14.2" font-style="italic" fill="#141821">B. Stopped-clock illusion &amp; 80 ms binding window</text>
+<text x="550" y="64" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" font-weight="700" letter-spacing="0.8" fill="#9E6F21">CHRONOSTASIS (STOPPED-CLOCK ILLUSION)</text>
+<text x="550" y="86" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.6" fill="#6E6A60">Physical clock timeline</text>
+<rect x="550" y="92" width="52" height="16" fill="#F2ECE0" stroke="#CFC9BC" stroke-width="0.8"/>
+<text x="576" y="103" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.2" fill="#6E6A60">Saccade</text>
+<rect x="602" y="92" width="246" height="16" fill="#FBF9F4" stroke="#141821" stroke-width="0.9"/>
+<text x="725" y="103" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#141821">Actual 1.00 s tick</text>
+<line x1="602" y1="108" x2="550" y2="124" stroke="#B5472A" stroke-width="1.3" stroke-dasharray="3 2"/>
+<text x="608" y="119" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.5" font-weight="600" fill="#B5472A">Back-dated across saccade blur</text>
+<rect x="550" y="124" width="298" height="18" fill="#B5472A"/>
+<text x="699" y="136" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" font-weight="600" fill="#FBF9F4">Perceived first tick ~1.15 s (+150 ms freeze)</text>
+<line x1="550" y1="164" x2="894" y2="164" stroke="#E4DEC9" stroke-width="0.9"/>
+<text x="550" y="180" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.2" font-weight="700" letter-spacing="0.8" fill="#15605E">MULTISENSORY BINDING WINDOW (~80 ms)</text>
+<rect x="550" y="194" width="228" height="30" fill="#F2ECE0"/>
+<line x1="550" y1="224" x2="894" y2="224" stroke="#141821" stroke-width="1"/>
+<line x1="550" y1="221" x2="550" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="550" y="239" text-anchor="start" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">0 ms</text>
+<line x1="636" y1="221" x2="636" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="636" y="239" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">30 ms</text>
+<line x1="778" y1="221" x2="778" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="778" y="239" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">80 ms</text>
+<line x1="890" y1="221" x2="890" y2="228" stroke="#141821" stroke-width="0.9"/>
+<text x="890" y="239" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="7.8" fill="#6E6A60">120 ms</text>
+<circle cx="554" cy="208" r="4" fill="#9E6F21"/>
+<text x="562" y="211" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" fill="#9E6F21">Sight (0 ms)</text>
+<circle cx="636" cy="208" r="4" fill="#15605E"/>
+<text x="644" y="211" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.8" font-weight="700" fill="#15605E">Sound (10 m → 29 ms)</text>
+<text x="786" y="211" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="7.6" font-style="italic" fill="#6E6A60">Split &gt;80 ms</text>
+<text x="550" y="256" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.1" font-style="italic" fill="#6E6A60">Your brain edits ~80 ms of physical lag into one unified “Now.”</text>
+</svg>

@@ -1,0 +1,520 @@
+pages:
+  # ==================== 1. MASTER QUICK-REFERENCE ATLAS (PART A) ====================
+  - id: atlas-ref
+    type: editorial_spread
+    running_left: "REFERENCE ATLAS • APPENDIX A"
+    running_right: "FIVE MILLENNIA OF HOROLOGY & 65 ORDERS OF TIME"
+    kicker: "Appendix A • Master Quick-Reference"
+    title: "Horology & The 65-Order Scale Cheat Sheet"
+    lead: "Consolidated calibration tables spanning Paleolithic lunar tallies to 2026 nuclear clocks, and the Planck tick to the Dark Era."
+    cols:
+      left:
+        - subhead: "Key 2026 Metrological Standards"
+          text: "<strong>SI Second (1967):</strong> 9,192,631,770 cycles of Caesium-133 microwave radiation (optical redefinition targeted for 2030, 29th CGPM). <strong>Continuous UTC:</strong> 28th CGPM Resolution 5 (Oct 15, 2026) abolishes single leap seconds effective May 20, 2027 (|UT1 − UTC| limit raised to 3,600 s; TAI − UTC = 37 s)."
+        - subhead: "Cosmic Calendar & Relativistic Benchmarks"
+          text: "<strong>Cosmic Calendar (13.8 Gyr = 1 yr):</strong> 1 month ≈ 1.15 Gyr · 1 day ≈ 37.8 Myr · 1 hr ≈ 1.57 Myr · 1 min ≈ 26.3 kyr · 1 s ≈ 437.5 yr. <strong>GPS Budget:</strong> +45.9 µs/day (GR) − 7.2 µs/day (SR) = <strong>+38.7 µs/day</strong>. <strong>Lunar Time:</strong> ~56–58 µs/day faster than Earth. <strong>Earth Core:</strong> ~2.5 yr younger than surface."
+      right_table:
+        title: "Table A.1 • 5,000-Year Horology Precision Ladder"
+        headers:
+          - "Date"
+          - "Instrument / Standard"
+          - "Precision"
+        rows:
+          - - "~1400 BCE"
+            - "Egyptian shadow & water clocks"
+            - "~15–30 min/d"
+          - - "1088 CE"
+            - "Su Song Cosmic Engine"
+            - "~1–2 min/d"
+          - - "~1386"
+            - "Cathedral verge-and-foliot"
+            - "~15 min/d"
+          - - "1656"
+            - "Huygens pendulum clock"
+            - "~15 → ~1 s/d"
+          - - "1761"
+            - "Harrison H4 chronometer"
+            - "~0.2 s/d"
+          - - "1927"
+            - "Bell Labs quartz (32,768 Hz)"
+            - "~10<sup>−3</sup> s/d"
+          - - "1955"
+            - "NPL Caesium I (Essen/Parry)"
+            - "1 s / 300 yr"
+          - - "2024–26"
+            - "Sr-87 Optical Lattice (JILA)"
+            - "1 s / 40 Gyr"
+          - - "Oct 2026"
+            - "Th-229 Nuclear Clock (TU Wien)"
+            - "10<sup>−20</sup>–10<sup>−21</sup>"
+    full_table:
+      title: "Table A.2 • Sixty-Five+ Orders of Magnitude: From Planck Tick to Heat Death"
+      headers:
+        - "Duration"
+        - "Scale / Phenomenon"
+        - "Physical or Historical Anchor"
+      rows:
+        - - "5.39×10<sup>−44</sup> s"
+          - "Planck Time (t<sub>P</sub>)"
+          - "Quantum-gravity threshold where classical smooth spacetime dissolves."
+        - - "10<sup>−36</sup>–10<sup>−32</sup> s"
+          - "Cosmic Inflation"
+          - "Exponential spatial expansion by ≥ 10<sup>26</sup> during the Primordial Era."
+        - - "2.47×10<sup>−19</sup> s"
+          - "247 Zeptoseconds (2020)"
+          - "Shortest interval ever measured: photon crossing an H<sub>2</sub> molecule."
+        - - "10<sup>−18</sup> / 10<sup>−15</sup> s"
+          - "Attosecond / Femtosecond"
+          - "Atomic electron motion (2023 Nobel) &amp; chemical bonds (1999 Nobel)."
+        - - "10<sup>−9</sup> s / 80 ms"
+          - "Nanosecond / Neural Binding"
+          - "Light travels ~30 cm (1 ns); brain binds sight &amp; sound (~80 ms)."
+        - - "1 s / 8.64×10<sup>4</sup> s"
+          - "Heartbeat / Solar Day"
+          - "Human resting pulse &amp; 1-m pendulum swing; one mean Earth rotation."
+        - - "2.5×10<sup>9</sup> s"
+          - "Human Lifespan (~80 yr)"
+          - "~4,000 weeks; 29,200 sunrises; ~0.18 s on Sagan’s Cosmic Calendar."
+        - - "1.6×10<sup>11</sup> / 9.5×10<sup>12</sup> s"
+          - "History / Homo sapiens"
+          - "Writing (~5,200 yr; Dec 31, 23:59:48) &amp; modern humans (~300 kyr)."
+        - - "1.43×10<sup>17</sup> / 4.35×10<sup>17</sup> s"
+          - "Earth / Observable Universe"
+          - "Earth 4.54 Gyr (Jack Hills zircon 4.404 Gyr); Universe 13.787 Gyr."
+        - - "10<sup>14</sup> / 10<sup>40</sup> yr"
+          - "Stelliferous / Degenerate End"
+          - "Last red dwarfs fade (10<sup>14</sup> yr); protons decay or tunnel to iron stars."
+        - - "10<sup>100</sup>+ yr"
+          - "Black Hole → Dark Era"
+          - "Supermassive black holes evaporate via Hawking radiation; heat death."
+    footer_label: "APPENDIX A • HOROLOGY & 65-ORDER SCALE REFERENCE"
+
+  # ==================== 2. MASTER EQUATIONS ATLAS (PART B) ====================
+  - id: atlas-equations
+    type: visual_atlas
+    running_left: "REFERENCE ATLAS • APPENDIX A"
+    running_right: "THE TWELVE KEY EQUATIONS OF TIME"
+    kicker: "Appendix A • Mathematical Compendium"
+    title: "The Twelve Key Equations of Time"
+    key_html: "<strong>12 EQUATIONS</strong> • PARTS I–VI<br/>HOROLOGY TO QUANTUM GRAVITY"
+    svg_main: bm_master_equations
+    bottom_notes:
+      - head: "Fundamental Constants (SI 2019–2026)"
+        body: "Speed of light <strong>c</strong> = 299,792,458 m/s (exact) · Reduced Planck <strong>ħ</strong> = 1.055×10<sup>−34</sup> J·s · Newton <strong>G</strong> = 6.674×10<sup>−11</sup> m<sup>3</sup> kg<sup>−1</sup> s<sup>−2</sup> · Boltzmann <strong>k<sub>B</sub></strong> = 1.381×10<sup>−23</sup> J/K."
+      - head: "From Exact Laws to Emergent Flow"
+        body: "Equations 07–09 and 12 are fundamentally time-reversible; macroscopic irreversibility enters through Equation 10 paired with the cosmos’s low-entropy origin."
+      - head: "Precision Frontiers (2026–2030)"
+        body: "Optical lattice clocks already test Equation 09 across 1 mm height steps; Thorium-229 nuclear clocks may soon test whether fundamental constants drift over deep time."
+    footer_label: "APPENDIX A • THE TWELVE KEY EQUATIONS OF TIME"
+
+  # ==================== 3. GLOSSARY (A–E, 14 ENTRIES) ====================
+  - id: glossary
+    type: glossary_page
+    running_right: "APPENDIX B • GLOSSARY (A–E)"
+    title: "Glossary of Temporal Terms"
+    lead: "Forty-two foundational concepts across horology, cosmology, neuroscience, relativity, quantum physics, and philosophy."
+    left_entries:
+      - term: "Analemma"
+        cat: "Part I"
+        def: "The elongated figure-eight curve traced in the sky when the Sun’s position is photographed at the same mean clock hour across a full year, produced by Earth’s axial tilt (23.44°) and elliptical orbit."
+      - term: "Arrow of Time"
+        cat: "Part V"
+        def: "The one-way asymmetry distinguishing past from future in macroscopic phenomena—spanning thermodynamic, cosmological, radiative, psychological, causal, weak-force, and quantum arrows."
+      - term: "Attosecond"
+        cat: "Part II"
+        def: "One quintillionth of a second (10⁻¹⁸ s), the natural timescale of electron motion inside atoms; attosecond laser pulses earned the 2023 Nobel Prize in Physics."
+      - term: "Block Universe"
+        cat: "Part IV"
+        def: "The four-dimensional relativistic view (Eternalism) in which past, present, and future events coexist equally within spacetime, with no privileged universal “Now.”"
+      - term: "Caesium-133"
+        cat: "Part I"
+        def: "The stable alkali isotope whose microwave hyperfine transition (9,192,631,770 Hz) has defined the SI second since 1967, first harnessed in NPL’s 1955 Caesium I clock."
+      - term: "Chronostasis"
+        cat: "Part III"
+        def: "The “stopped-clock illusion” (Yarrow et al., 2001): after a rapid eye saccade to a clock face, the brain back-dates perception into the saccade gap so the first second seems to freeze."
+      - term: "Closed Timelike Curve (CTC)"
+        cat: "Part VI"
+        def: "A worldline in curved spacetime permitted by select General Relativity solutions (Gödel, Tipler, Morris–Thorne wormholes) that loops back to its own past."
+    right_entries:
+      - term: "Cosmic Calendar"
+        cat: "Part II"
+        def: "Carl Sagan’s pedagogical compression mapping 13.8 billion years of cosmic history onto one 365-day year, placing all recorded human history in the final 12 seconds of December 31."
+      - term: "Critical Flicker Fusion (CFF)"
+        cat: "Part III"
+        def: "The lowest flash frequency perceived as steady light—measuring visual temporal resolution (~250 Hz in houseflies, ~60 Hz in humans, ~0.7 Hz in starfish)."
+      - term: "Deep Time"
+        cat: "Part II"
+        def: "Geological and cosmological duration measured in millions and billions of years—unveiled by James Hutton at Siccar Point (1788) and named by John McPhee (1981)."
+      - term: "Decoherence"
+        cat: "Part V"
+        def: "Rapid entanglement of a quantum system with its surrounding environment, dispersing interference phases and imprinting redundant classical records (Quantum Darwinism)."
+      - term: "Entropy"
+        cat: "Part V"
+        def: "Ludwig Boltzmann’s statistical measure of microscopic disorder (S = kB ln Ω), counting microstates consistent with a macrostate; increases in isolated systems (Second Law)."
+      - term: "Equation of Time"
+        cat: "Part I"
+        def: "The seasonal discrepancy between true solar (sundial) time and uniform mean clock time, swinging from roughly −14 minutes in February to +16 minutes in November."
+      - term: "Eternalism"
+        cat: "Part IV"
+        def: "The metaphysical view that all points in time—past, present, and future—are equally real, contrasting with Presentism and the Growing Block Universe."
+    footer_label: "APPENDIX B • GLOSSARY OF TEMPORAL TERMS (A–E)"
+
+  # ==================== 4. GLOSSARY 2 (G–P, 14 ENTRIES) ====================
+  - id: glossary-2
+    type: glossary_page
+    running_right: "APPENDIX B • GLOSSARY (G–P)"
+    left_entries:
+      - term: "Growing Block Universe"
+        cat: "Part IV"
+        def: "Philosophical model (C. D. Broad; George Ellis) holding that past and present events exist fixedly while the future remains genuinely open, accumulating new slices of reality."
+      - term: "Hawking Radiation"
+        cat: "Parts II & VI"
+        def: "Quantum thermal emission near a black hole event horizon causing supermassive black holes to evaporate completely over roughly 10¹⁰⁰ years."
+      - term: "Holiday Paradox"
+        cat: "Part III"
+        def: "Claudia Hammond’s term for the split between prospective and retrospective time: novel vacations fly by while happening yet feel long in memory, whereas routine drags yet vanishes."
+      - term: "ipRGC / Melanopsin"
+        cat: "Part III"
+        def: "Intrinsically photosensitive retinal ganglion cells expressing melanopsin (~480 nm sky-blue sensitivity), signaling ambient daylight directly to the brain’s master clock independent of vision."
+      - term: "Jet Lag Desynchrony"
+        cat: "Part III"
+        def: "Internal temporal misalignment after rapid travel across time zones: the light-driven hypothalamic SCN adjusts faster (~1–1.5 hr/day) than peripheral clocks in liver, gut, and muscle."
+      - term: "Leap Second / Continuous UTC"
+        cat: "Part I"
+        def: "One-second adjustments inserted 27 times since 1972 to align atomic UTC with Earth’s irregular spin; formally abolished by 28th CGPM (Oct 2026) in favor of Continuous UTC (May 2027)."
+      - term: "Light Cone"
+        cat: "Part IV"
+        def: "The four-dimensional boundary traced by light rays converging on or radiating from an event, partitioning spacetime into Causal Past, Causal Future, and unreachable Elsewhere."
+    right_entries:
+      - term: "Lorentz Factor (γ)"
+        cat: "Part IV"
+        def: "Relativistic scaling factor γ = 1/√(1 − v²/c²) governing Special Relativistic time dilation and length contraction, approaching infinity as velocity v nears light speed c."
+      - term: "Makropulos Case"
+        cat: "Part VII"
+        def: "Bernard Williams’s 1973 essay arguing that human immortality inevitably leads either to crushing tedium (if character stays fixed) or loss of personal identity (if character changes totally)."
+      - term: "Minkowski Spacetime"
+        cat: "Part IV"
+        def: "Hermann Minkowski’s 1908 geometric fusion of 3D space and 1D time governed by the invariant spacetime interval ds² = −c²dt² + dx² + dy² + dz²."
+      - term: "Optical Lattice Clock"
+        cat: "Part I"
+        def: "Ultra-precise atomic clock (pioneered by Hidetoshi Katori) trapping thousands of neutral Sr-87 or Yb atoms in magic-wavelength lasers (~429 THz), drifting under 1 second in 30–40 Gyr."
+      - term: "Page–Wootters Mechanism"
+        cat: "Part V"
+        def: "Quantum-gravity proposal (1983) showing how dynamic evolution in time can emerge inside a globally timeless entangled universe (Ĥ|Ψ⟩ = 0) relative to an internal clock subsystem."
+      - term: "Past Hypothesis"
+        cat: "Part V"
+        def: "The foundational boundary condition (David Albert; Sean Carroll) explaining the Second Law: the universe began 13.8 Gyr ago in an extraordinarily smooth, low-entropy state."
+      - term: "Pineal Gland & Melatonin"
+        cat: "Part III"
+        def: "Midline endocrine gland governed by the SCN; daylight suppresses and evening darkness triggers its secretion of melatonin, broadcasting biological night across the body."
+    footer_label: "APPENDIX B • GLOSSARY OF TEMPORAL TERMS (G–P)"
+
+  # ==================== 5. GLOSSARY 3 (P–Z, 14 ENTRIES) ====================
+  - id: glossary-3
+    type: glossary_page
+    running_right: "APPENDIX B • GLOSSARY (P–Z)"
+    left_entries:
+      - term: "Planck Time (tP)"
+        cat: "Part II"
+        def: "The quantum-gravity time scale tP = √(ħG/c⁵) ≈ 5.39 × 10⁻⁴⁴ s, below which smooth classical spacetime dissolves into quantum geometry."
+      - term: "Proper Time (τ)"
+        cat: "Parts IV & VI"
+        def: "The true physical duration elapsed on a clock carried along an observer’s own worldline through spacetime—maximized along unaccelerated inertial paths."
+      - term: "Radiometric Dating"
+        cat: "Part II"
+        def: "Absolute geochronology measuring ratios of unstable parent radioisotopes to stable daughter nuclei (e.g., ¹⁴C, K–Ar, ²³⁸U → ²⁰⁶Pb) to date fossils, rocks, and Earth itself."
+      - term: "Relativistic Geodesy"
+        cat: "Parts I & IV"
+        def: "Measuring tiny elevation differences and crustal shifts using optical atomic clocks sensitive enough to detect gravitational redshift across a single millimeter."
+      - term: "Retinohypothalamic Tract (RHT)"
+        cat: "Part III"
+        def: "Dedicated neural pathway carrying non-visual ambient light signals from melanopsin ipRGCs in the retina directly to the suprachiasmatic nucleus above the optic chiasm."
+      - term: "Semi-Infinite Life [t₀, ∞)"
+        cat: "Part VII"
+        def: "An existence anchored to a definite mortal origin t₀ (birth, childhood, native century) yet unfolding forward without death—contrasted with timelessness and two-way eternity."
+      - term: "Suprachiasmatic Nucleus (SCN)"
+        cat: "Part III"
+        def: "Paired cluster of ~20,000 hypothalamic neurons perched along the brain’s midline atop the optic chiasm, acting as master conductor synchronizing trillions of peripheral cellular clocks."
+    right_entries:
+      - term: "Thorium-229 Nuclear Clock"
+        cat: "Part I"
+        def: "Next-generation optical clock (first operational lock Oct 2026, TU Wien & JILA) probing a shielded ~8.4 eV nuclear isomer transition, projected to reach 10⁻²⁰–10⁻²¹ precision."
+      - term: "Time Governor"
+        cat: "Parts II & VII"
+        def: "Concept from The Urantia Book (Paper 118:8.6) portraying evolutionary slowness and inertia as a protective brake cushioning civilization against premature power outrunning wisdom."
+      - term: "Time Unit of Maturity"
+        cat: "Part VII"
+        def: "Psychological measure from The Urantia Book (Paper 118:1.3–8) linking intellectual maturity to the temporal horizon uniting past memory and future consequence within an intense present."
+      - term: "Twin Paradox"
+        cat: "Part VI"
+        def: "Relativistic thought experiment where a starship twin returns younger than an Earthbound twin—resolved by acceleration switching inertial frames and reducing proper time along the journey."
+      - term: "Wheeler–DeWitt Equation"
+        cat: "Part V"
+        def: "Canonical quantum-gravity equation Ĥ|Ψ⟩ = 0 in which external time disappears entirely, framing the modern “Problem of Time” in theoretical physics."
+      - term: "Wormhole (Morris–Thorne)"
+        cat: "Part VI"
+        def: "Hypothetical spacetime tunnel linking distant regions, requiring exotic negative-energy matter to remain traversable and theoretically convertible into a bounded time machine."
+      - term: "Zeptosecond"
+        cat: "Part II"
+        def: "One sextillionth of a second (10⁻²¹ s). In October 2020, physicists measured 247 zeptoseconds—light crossing an H₂ bond—the shortest interval ever directly timed."
+    footer_label: "APPENDIX B • GLOSSARY OF TEMPORAL TERMS (P–Z)"
+
+  # ==================== 6. BIBLIOGRAPHY 1 (PARTS I–III) ====================
+  - id: bibliography
+    type: bibliography_page
+    running_right: "APPENDIX C • BIBLIOGRAPHY (PARTS I–III)"
+    title: "Bibliography & Further Reading"
+    lead: "Selected primary papers, monographs, historical treatises, and landmark works informing Parts I through VII."
+    left_groups:
+      - heading: "Part I · Horology, Calendars & Metrology"
+        items:
+          - "<strong>Landes, David S.</strong> <em>Revolution in Time: Clocks and the Making of the Modern World</em>. Harvard University Press, rev. ed. 2000."
+          - "<strong>Sobel, Dava.</strong> <em>Longitude: The True Story of a Lone Genius Who Solved the Greatest Scientific Problem of His Time</em>. Walker, 1995."
+          - "<strong>Essen, L. & Parry, J. V. L.</strong> “An Atomic Standard of Frequency and Time Interval.” <em>Nature</em> 176 (1955): 280–282."
+          - "<strong>Katori, Hidetoshi.</strong> “Optical lattice clocks and quantum metrology.” <em>Nature Photonics</em> 5 (2011): 203–210."
+          - "<strong>Bothwell, T., Kennedy, C. J., Aeppli, A., Ye, J. et al.</strong> “Resolving the gravitational redshift across a millimetre-scale atomic sample.” <em>Nature</em> 602 (2022): 420–424; JILA 8.1×10⁻¹⁹ update, 2024."
+          - "<strong>USTC Hefei Optical Clock Group.</strong> Strontium-87 lattice stability (~1 s in 30 Gyr). <em>Metrologia</em>, March 2026."
+          - "<strong>TU Wien & JILA Collaboration.</strong> First operational Thorium-229 optical nuclear clock lock. <em>Nature</em>, October 2026."
+          - "<strong>28th CGPM (BIPM, Versailles).</strong> Resolution 5 approving Continuous UTC (effective May 20, 2027) and Coordinated Lunar Time mandate, Oct 15, 2026."
+    right_groups:
+      - heading: "Part II · Cosmology & Deep Time"
+        items:
+          - "<strong>Hutton, James.</strong> <em>Theory of the Earth</em>. Transactions of the Royal Society of Edinburgh, 1788."
+          - "<strong>Patterson, Clair.</strong> “Age of meteorites and the Earth.” <em>Geochimica et Cosmochimica Acta</em> 10 (1956): 230–237."
+          - "<strong>McPhee, John.</strong> <em>Basin and Range</em>. Farrar, Straus and Giroux, 1981."
+          - "<strong>Sagan, Carl.</strong> <em>The Dragons of Eden</em> (Cosmic Calendar). Random House, 1977."
+          - "<strong>Valley, J. W. et al.</strong> “Hadean age for a post-magma-ocean zircon confirmed by atom-probe tomography.” <em>Nature Geoscience</em> 7 (2014): 219–223."
+          - "<strong>Grundmann, S., Dörner, R. et al.</strong> “Zeptosecond birth time delay in molecular photoionization.” <em>Science</em> 370 (2020): 339–341."
+          - "<strong>Adams, F. C. & Laughlin, G.</strong> <em>The Five Ages of the Universe</em>. Free Press, 1999 (<em>Rev. Mod. Phys.</em> 69, 1997)."
+      - heading: "Part III · Biology, Mind & Cultural Time"
+        items:
+          - "<strong>Hall, J. C., Rosbash, M. & Young, M. W.</strong> Nobel Lectures on molecular circadian mechanisms (<em>PER/CRY/CLOCK/BMAL1</em>), 2017."
+          - "<strong>Provencio, I., Berson, D. & Hattar, S.</strong> Discovery of melanopsin and ipRGC circadian photoreception. <em>Science</em> / <em>J. Neurosci.</em>, 2000–2002."
+          - "<strong>Healy, K. et al.</strong> “Metabolic rate and body size are linked with perception of temporal information.” <em>Animal Behaviour</em> 86 (2013): 685–696."
+          - "<strong>Stetson, C., Fiesta, M. P. & Eagleman, D. M.</strong> “Does Time Really Slow Down during a Frightening Event?” <em>PLOS ONE</em> 2 (2007): e1295."
+          - "<strong>Hammond, Claudia.</strong> <em>Time Warped: Unlocking the Mysteries of Time Perception</em>. HarperCollins, 2012."
+          - "<strong>Buonomano, Dean.</strong> <em>Your Brain Is a Time Machine</em>. W. W. Norton, 2017."
+          - "<strong>Núñez, R. E. & Sweetser, E.</strong> “With the Future Behind Them: Convergent Evidence From Aymara Language and Gesture.” <em>Cognitive Science</em> 30 (2006): 401–450."
+    footer_label: "APPENDIX C • PRIMARY BIBLIOGRAPHY (PARTS I–III)"
+
+  # ==================== 7. BIBLIOGRAPHY 2 (PARTS IV–VI) ====================
+  - id: bibliography-2
+    type: bibliography_page
+    running_right: "APPENDIX C • BIBLIOGRAPHY (PARTS IV–VI)"
+    left_groups:
+      - heading: "Part IV · Relativity & Spacetime"
+        items:
+          - "<strong>Newton, Isaac.</strong> <em>Philosophiæ Naturalis Principia Mathematica</em> (Scholium on Absolute Time), 1687."
+          - "<strong>Leibniz, G. W. & Clarke, S.</strong> <em>The Leibniz–Clarke Correspondence</em> (1715–1716), ed. H. G. Alexander."
+          - "<strong>Einstein, Albert.</strong> “On the Electrodynamics of Moving Bodies” (1905) & “The Field Equations of Gravitation” (1915)."
+          - "<strong>Minkowski, Hermann.</strong> “Space and Time” (Cologne Address, September 21, 1908)."
+          - "<strong>Pound, R. V. & Rebka, G. A.</strong> “Apparent Weight of Photons.” <em>Phys. Rev. Lett.</em> 4 (1960): 337–341."
+          - "<strong>Hafele, J. C. & Keating, R. E.</strong> “Around-the-World Atomic Clocks.” <em>Science</em> 177 (1972): 166–170."
+          - "<strong>Penrose, Roger.</strong> <em>The Emperor’s New Mind</em> (Andromeda Paradox). Oxford University Press, 1989."
+          - "<strong>Uggerhøj, U. I., Mikkelsen, R. E. & Faye, J.</strong> “The young centre of the Earth.” <em>European Journal of Physics</em> 37 (2016): 035602."
+      - heading: "Part V · Thermodynamics & Arrow of Time"
+        items:
+          - "<strong>Boltzmann, Ludwig.</strong> <em>Lectures on Gas Theory</em> (1896–1898) & statistical entropy formulation (1877)."
+          - "<strong>Albert, David Z.</strong> <em>Time and Chance</em> (The Past Hypothesis). Harvard University Press, 2000."
+          - "<strong>Carroll, Sean.</strong> <em>From Eternity to Here: The Quest for the Ultimate Theory of Time</em>. Dutton, 2010."
+          - "<strong>Christenson, J. H., Cronin, J. W., Fitch, V. L. & Turlay, R.</strong> CP violation in neutral kaons. <em>Phys. Rev. Lett.</em> 13 (1964): 138."
+    right_groups:
+      - heading: "Part V · Quantum Time & Quantum Gravity"
+        items:
+          - "<strong>DeWitt, Bryce S.</strong> “Quantum Theory of Gravity. I. The Canonical Theory.” <em>Physical Review</em> 160 (1967): 1113–1148."
+          - "<strong>Page, D. N. & Wootters, W. K.</strong> “Evolution without evolution: Dynamics described by stationary observables.” <em>Phys. Rev. D</em> 27 (1983): 2885."
+          - "<strong>Zurek, Wojciech H.</strong> “Quantum Darwinism.” <em>Nature Physics</em> 5 (2009): 181–188."
+          - "<strong>Rovelli, Carlo.</strong> <em>The Order of Time</em>. Riverhead Books, 2018."
+          - "<strong>Barbour, Julian.</strong> <em>The End of Time</em>. Oxford University Press, 1999."
+          - "<strong>Smolin, Lee.</strong> <em>Time Reborn</em>. Houghton Mifflin Harcourt, 2013."
+          - "<strong>Guff, T., Shastry, C. U., Rocco, A. & Al-Khalili, J.</strong> “Emergence of opposing arrows of time in open quantum systems.” <em>Scientific Reports</em>, Jan 2025."
+          - "<strong>Al-Khalili, Jim.</strong> <em>On Time: The Physics That Makes the Universe Tick</em>. Princeton University Press, September 2026."
+      - heading: "Part VI · Bending Time & Causality"
+        items:
+          - "<strong>Gödel, Kurt.</strong> “An Example of a New Type of Cosmological Solutions of Einstein’s Field Equations.” <em>Rev. Mod. Phys.</em> 21 (1949): 447."
+          - "<strong>Morris, M. S., Thorne, K. S. & Yurtsever, U.</strong> “Wormholes, Time Machines, and the Weak Energy Condition.” <em>Phys. Rev. Lett.</em> 61 (1988): 1446."
+          - "<strong>Deutsch, David.</strong> “Quantum mechanics near closed timelike lines.” <em>Phys. Rev. D</em> 44 (1991): 3197."
+          - "<strong>Hawking, Stephen W.</strong> “Chronology protection conjecture.” <em>Phys. Rev. D</em> 46 (1992): 603–611."
+          - "<strong>Thorne, Kip S.</strong> <em>Black Holes and Time Warps</em> (Norton, 1994) & <em>The Science of Interstellar</em> (Norton, 2014)."
+    footer_label: "APPENDIX C • PRIMARY BIBLIOGRAPHY (PARTS IV–VI)"
+
+  # ==================== 8. BIBLIOGRAPHY 3 (PART VII, URANTIA & CLASSICS) ====================
+  - id: bibliography-3
+    type: bibliography_page
+    running_right: "APPENDIX C • BIBLIOGRAPHY (PART VII & CLASSICS)"
+    left_groups:
+      - heading: "Part VII · Immortality, Finitude & Literature"
+        items:
+          - "<strong>Čapek, Karel.</strong> <em>The Makropulos Affair</em> (<em>Věc Makropulos</em>), 1922."
+          - "<strong>Borges, Jorge Luis.</strong> “Funes the Memorious” (1942) & “The Immortal” (1947), in <em>Labyrinths</em> / <em>The Aleph</em>."
+          - "<strong>Beauvoir, Simone de.</strong> <em>All Men Are Mortal</em> (<em>Tous les hommes sont mortels</em>), 1946."
+          - "<strong>Williams, Bernard.</strong> “The Makropulos Case: Reflections on the Tedium of Immortality,” in <em>Problems of the Self</em>. Cambridge University Press, 1973."
+          - "<strong>Fischer, John Martin.</strong> “Why Immortality Is Not So Bad.” <em>Int. Journal of Philosophical Studies</em> 2 (1994): 257–270; revisited in <em>Death, Immortality, and Meaning in Life</em> (OUP, 2020/2023)."
+          - "<strong>Hägglund, Martin.</strong> <em>This Life: Secular Faith and Spiritual Freedom</em>. Pantheon, 2019."
+          - "<strong>Burkeman, Oliver.</strong> <em>Four Thousand Weeks: Time Management for Mortals</em>. Farrar, Straus and Giroux, 2021."
+          - "<strong>Rubin, Danny.</strong> <em>Groundhog Day</em> (original screenplay, 1991–1993) & <em>How to Write “Groundhog Day”</em>, 2012."
+      - heading: "The Urantia Book — Cited Papers (1955)"
+        items:
+          - "<strong>Paper 12:5</strong> — Time and space sensitivity as prerequisite for perceiving sequence."
+          - "<strong>Paper 47 & Paper 112:0.1</strong> — Mortal life at t₀ as the opening “vestibule” to evolutionary ascent."
+          - "<strong>Paper 118:0.10–13</strong> — Static concepts vs. unending growth through satisfying infinite-series “subtotals.”"
+          - "<strong>Paper 118:1.3–8</strong> — The “Time Unit of Maturity” & living intensely in the present while escaping its narrowness."
+          - "<strong>Paper 118:8.6–9 & 118:9.1</strong> — Time as evolutionary “time governor” and conjoined “insulating medium.”"
+          - "<strong>Paper 130:4 & 130:7.4–8</strong> — Successively enlarging time-space perception toward panoramic wholeness."
+    right_groups:
+      - heading: "Broadcast Lectures, Cinema & Classics"
+        items:
+          - "<strong>Al-Khalili, Jim.</strong> <em>About Time</em> — 2026 Royal Institution Christmas Lectures (BBC Four / iPlayer, Dec 27–29, 2026): E01 “What Is Time?”, E02 “When Is Now?”, E03 “Is Time Travel Possible?”."
+          - "<strong>Augustine of Hippo.</strong> <em>Confessions</em>, Book XI (~397–400 CE) — foundational meditation on memory, attention, and expectation."
+          - "<strong>Groundhog Day.</strong> Directed by Harold Ramis; screenplay by Danny Rubin & Harold Ramis. Columbia Pictures, 1993."
+          - "<strong>Interstellar.</strong> Directed by Christopher Nolan; scientific advisor Kip Thorne. Paramount / Warner Bros., 2014."
+          - "<strong>Arrival.</strong> Directed by Denis Villeneuve (2016), adapted from Ted Chiang, “Story of Your Life” (1998)."
+      - heading: "Scientific & Horological Archives"
+        items:
+          - "<strong>Bureau International des Poids et Mesures (BIPM).</strong> <em>SI Brochure</em> (9th ed.) & 28th CGPM Versailles Proceedings, 2026."
+          - "<strong>National Physical Laboratory (NPL, UK) & NIST / JILA (USA).</strong> Time & Frequency Optical/Nuclear Clock Reports, 2022–2026."
+          - "<strong>Royal Museums Greenwich.</strong> John Harrison Marine Timekeepers Collection (H1–H4)."
+          - "<strong>Planck Collaboration.</strong> Cosmological Parameters (Age of Universe 13.787 ± 0.020 Gyr). <em>Astronomy & Astrophysics</em> 641 (2020): A6."
+    footer_label: "APPENDIX C • PART VII, URANTIA BOOK & CLASSICS"
+
+  # ==================== 9. HYPERLINKED THEMATIC INDEX (A–Z, 3 COLS) ====================
+  - id: index
+    type: index_page
+    running_right: "APPENDIX D • HYPERLINKED THEMATIC INDEX"
+    title: "Index"
+    lead: "Every page number below is an active hyperlink directly to the corresponding chapter, part opener, or reference spread."
+    columns:
+      # Column 1 (A–G: 20 entries across 7 letters)
+      - - letter: "A"
+          entries:
+            - {term: "Absolute time (Newton)", target: ch12}
+            - {term: "Al-Khalili, Jim (2026 RI Lectures)", target: prologue}
+            - {term: "Analemma & Equation of Time", target: ch01}
+            - {term: "Andromeda Paradox (Penrose)", target: ch13}
+            - {term: "Attosecond physics (2023 Nobel)", target: ch04}
+            - {term: "Augustine of Hippo", target: prologue}
+            - {term: "Aymara spatial time metaphor", target: ch11}
+        - letter: "B"
+          entries:
+            - {term: "Barbour, Julian (Platonia)", target: ch17}
+            - {term: "Beauvoir, Simone de (Fosca)", target: ch22}
+            - {term: "Big Bang & Cosmic Dawn", target: ch05}
+            - {term: "Black Hole Era (10¹⁰⁰ yr)", target: ch07}
+            - {term: "Block Universe (Eternalism)", target: ch13}
+            - {term: "Boltzmann entropy (S = kB ln Ω)", target: ch15}
+            - {term: "Borges, Jorge Luis", target: ch22}
+        - letter: "C"
+          entries:
+            - {term: "Caesium-133 atomic clock", target: ch03}
+            - {term: "Cambrian Explosion (539 Myr)", target: ch06}
+            - {term: "Chronology Protection (Hawking)", target: ch20}
+            - {term: "Chronostasis (stopped clock)", target: ch10}
+            - {term: "Closed Timelike Curves (CTCs)", target: ch19}
+            - {term: "Continuous UTC (2026 CGPM)", target: ch03}
+            - {term: "Cosmic Calendar (Sagan)", target: ch06}
+            - {term: "Critical Flicker Fusion (CFF)", target: ch09}
+
+      # Column 2 (D–N: 22 entries across 9 letters)
+      - - letter: "D"
+          entries:
+            - {term: "Decoherence & Quantum Darwinism", target: ch17}
+            - {term: "Deep Time (Hutton / McPhee)", target: ch06}
+            - {term: "Deutsch quantum CTCs", target: ch20}
+        - letter: "E"
+          entries:
+            - {term: "Eagleman drop-tower test", target: ch10}
+            - {term: "Earth’s core relativistic age gap", target: ch14}
+            - {term: "Einstein, Albert (1905 & 1915)", target: ch12}
+            - {term: "Equations of Time (Master Atlas)", target: atlas-ref}
+        - letter: "F"
+          entries:
+            - {term: "Fischer, John Martin", target: ch22}
+            - {term: "Five Ages of the Universe", target: ch07}
+            - {term: "Five Faces of Time", target: prologue}
+        - letter: "G"
+          entries:
+            - {term: "Gödel rotating universe", target: ch19}
+            - {term: "GPS relativistic clock budget", target: ch14}
+            - {term: "Gregorian calendar reform (1582)", target: ch01}
+            - {term: "Groundhog Day (Rubin / Ramis)", target: ch21}
+        - letter: "H"
+          entries:
+            - {term: "Hafele–Keating flying clocks", target: ch14}
+            - {term: "Hägglund, Martin (This Life)", target: ch22}
+            - {term: "Harrison, John (H4 chronometer)", target: ch02}
+            - {term: "Holiday Paradox (Hammond)", target: ch10}
+            - {term: "Huygens, Christiaan (pendulum)", target: ch02}
+        - letter: "J–M"
+          entries:
+            - {term: "Jack Hills zircon (4.404 Gyr)", target: ch06}
+            - {term: "Janet’s logarithmic time law", target: ch10}
+            - {term: "Jet lag & peripheral clocks", target: ch08}
+            - {term: "Krikalev, Sergei (0.02 s leap)", target: ch18}
+            - {term: "Light cones & Minkowski interval", target: ch13}
+            - {term: "Makropulos Case (Williams)", target: ch22}
+            - {term: "Melanopsin & ipRGCs", target: ch08}
+
+      # Column 3 (N–Z: 21 entries across 7 letters)
+      - - letter: "N–P"
+          entries:
+            - {term: "Novikov Self-Consistency", target: ch20}
+            - {term: "Optical lattice clocks (Sr-87)", target: ch03}
+            - {term: "Page–Wootters entanglement clock", target: ch17}
+            - {term: "Past Hypothesis (Big Bang)", target: ch15}
+            - {term: "Pause & Reflect Meditations I–VII", target: reflect-7}
+            - {term: "Pineal gland & melatonin gate", target: ch08}
+            - {term: "Planck time (5.39 × 10⁻⁴⁴ s)", target: ch04}
+        - letter: "Q–R"
+          entries:
+            - {term: "Quartz oscillator (32,768 Hz)", target: ch03}
+            - {term: "Radiometric dating (U–Pb / ¹⁴C)", target: ch06}
+            - {term: "Relativistic geodesy (1 mm)", target: ch14}
+            - {term: "Rovelli, Carlo (thermal time)", target: ch17}
+        - letter: "S"
+          entries:
+            - {term: "Semi-infinite ray [t₀, ∞)", target: ch21}
+            - {term: "Seven Arrows of Time", target: ch16}
+            - {term: "Siccar Point unconformity", target: ch06}
+            - {term: "Six Epochs of an Immortal Mind", target: ch22}
+            - {term: "Smolin, Lee (Time Reborn)", target: ch17}
+            - {term: "Su Song Cosmic Engine (1088)", target: ch02}
+            - {term: "Suprachiasmatic Nucleus (SCN)", target: ch08}
+        - letter: "T–Z"
+          entries:
+            - {term: "Thorium-229 nuclear clock (2026)", target: ch03}
+            - {term: "Time Governor & Maturity Unit", target: reflect-2}
+            - {term: "Twin Paradox & 1g starships", target: ch18}
+            - {term: "Urantia Book (Papers 112, 118, 130)", target: ch21}
+            - {term: "Wheeler–DeWitt equation", target: ch17}
+            - {term: "Wormholes (Morris–Thorne)", target: ch19}
+            - {term: "Zeptosecond (247 zs, H₂)", target: ch04}
+    footer_label: "APPENDIX D • HYPERLINKED THEMATIC INDEX"
+
+  # ==================== 10. CREDITS & PRODUCTION COLOPHON ====================
+  - id: colophon
+    type: colophon_page
+    plates_list:
+      - "<strong>Cover & Part Openers (8 Plates):</strong> Front Cover Observatory (<em>book_cover_observatory</em>); Part I Horology (<em>part1_opener_horology</em>); Part II Deep Time (<em>part2_opener_deep_time</em>); Part III Elastic Clock (<em>part3_opener_elastic_clock</em>); Part IV Spacetime (<em>part4_opener_spacetime</em>); Part V Hidden Arrow (<em>part5_opener_arrow</em>); Part VI Wormhole (<em>part6_opener_wormhole</em>); Part VII Semi-Infinite Horizon (<em>part7_opener_semi_infinite</em>)."
+      - "<strong>Part I Horological Plates (3 Plates):</strong> Ancient Shadow, Water & Sky Horology Panorama (Ch. 1); John Harrison H4 Marine Chronometer Specimen (Ch. 2); Strontium-87 Optical Lattice Clock Specimen (Ch. 3)."
+      - "<strong>Part II Deep Time Specimens (3 Plates):</strong> Siccar Point Angular Unconformity, Berwickshire (Ch. 6); 4.404-Gyr Jack Hills Hadean Zircon Crystal (Ch. 6); 520-Myr Cambrian Trilobite Specimen (Ch. 6)."
+      - "<strong>Parts III–VII Signature Plates (4 Plates):</strong> Midline Brain SCN–Optic Chiasm–Pineal Axis Specimen (Ch. 8); Block Universe Cathedral Panorama (Ch. 13); Morris–Thorne Traversable Wormhole Throat Specimen (Ch. 19); Arc of an Unending Mind Panoramic Triptych (Ch. 22)."
+      - "<strong>Nocturnal Pause & Reflect Plates (3 Plates):</strong> Solitary Witness Under Concentric Celestial Arcs (Reflect II & VII); Nocturne Brass Observatory Silhouette (Reflect I, III & IV); Deep-Space Nebula & Event Horizon (Reflect V & VI). <em>Total: 21 bespoke editorial plates & specimens.</em>"
+    diagrams_list:
+      - "<strong>Prologue & Cosmic Time Locators (8 SVGs):</strong> Five Faces of Time Concept Atlas (Prologue) & 7 Part-Opener 152-Order Time Ladder Locators (Parts I–VII)."
+      - "<strong>Part I Horology (5 SVGs):</strong> Analemma & Equation of Time (Ch. 1); Escapement Mechanics & Harrison H4 Callouts (Ch. 2); Optical Lattice Callouts & 5,000-Year Precision Ladder (Ch. 3)."
+      - "<strong>Part II Grand Scale (8 SVGs):</strong> 65-Order Duration Tower (Ch. 4); Primordial Cosmic Epochs (Ch. 5); Radiometric Decay, Zircon Anatomy, 12-Month Cosmic Calendar, Final Minute &amp; Linear vs. Log Scale (Ch. 6); Five Cosmic Ages (Ch. 7)."
+      - "<strong>Part III Biology &amp; Mind (7 SVGs):</strong> SCN Brain Callouts, TTFL Molecular Clock &amp; Jet Lag Desynchrony (Ch. 8); Animal CFF Atlas (Ch. 9); Holiday Paradox/Janet Curve &amp; Eagleman Drop-Tower (Ch. 10); Aymara Spatial Time (Ch. 11)."
+      - "<strong>Parts IV–VI Physics (11 SVGs):</strong> Light Clock &amp; Lorentz γ (Ch. 12); Minkowski/Andromeda &amp; Block Models (Ch. 13); GPS &amp; Earth Core (Ch. 14); Boltzmann Entropy (Ch. 15); Seven Arrows Atlas (Ch. 16); Opposing Quantum Arrows &amp; Page–Wootters (Ch. 17); Twin Paradox &amp; 1g Starship (Ch. 18); Wormhole Callouts &amp; Desynchronization (Ch. 19); Causality Matrix (Ch. 20)."
+      - "<strong>Part VII &amp; Appendix A (3 SVGs):</strong> Five Geometries &amp; Semi-Infinite Ray (Ch. 21); Six Epochs &amp; Expanding Time-Units Matrix (Ch. 22); Twelve Key Equations of Time Atlas (Appendix A). <em>Total: 42 Python-generated vector SVGs.</em>"
+    colophon_left: "<strong>Edition &amp; Typography</strong><br/><em>The Unstoppable River: The Science, History, and Mystery of Time</em> — First Grand Folio Illustrated Edition (245 × 295 mm trim, asymmetric verso/recto margins, outer-margin Astronomical Vernier scale). Set exclusively in static TrueType <span style=\"font-family:'BookMono',monospace; font-size:7.6pt;\">/Type0</span> CIDFonts: <strong>EB Garamond 12</strong> (display &amp; narrative serif), <strong>EB Garamond SC</strong> (small caps), <strong>IBM Plex Serif</strong>, <strong>IBM Plex Sans</strong>, and <strong>IBM Plex Mono</strong>. Zero variable fonts, zero rounded card chrome, zero <span style=\"font-family:'BookMono',monospace; font-size:7.6pt;\">/Type3</span> glyph fallbacks."
+    colophon_right: "<strong>Production Pipeline &amp; Note</strong><br/>Compiled from structured YAML manuscripts through Jinja2, rendered in headless Chromium with a zero-overflow vertical layout gate on every page, and post-processed via <span style=\"font-family:'BookMono',monospace; font-size:7.6pt;\">pikepdf</span> for explicit <span style=\"font-family:'BookMono',monospace; font-size:7.6pt;\">/GoTo /XYZ</span> cross-viewer links, hierarchical PDF Outlines, and normalized <span style=\"font-family:'BookMono',monospace; font-size:7.6pt;\">/CapHeight</span> metrics. Scientific figures and breakthroughs verified current through December 2026."
+
+  # ==================== 11. BACK COVER ====================
+  - id: back-cover
+    type: back_cover
+    blurb:
+      - "What is the invisible current carrying every heartbeat, star, and memory from birth toward oblivion—and why does a single minute stretch to eternity during fear while an entire decade vanishes in routine?"
+      - "In <em>The Unstoppable River</em>, seven richly illustrated parts sweep across five millennia of horology—from Egyptian shadow sticks and John Harrison’s marine chronometers to 2026 strontium optical lattices and thorium nuclear clocks—before plunging into sixty-five orders of cosmic scale, the brain’s midline circadian conductor, Einstein’s warped four-dimensional spacetime, Boltzmann’s arrow of entropy, quantum entanglement clocks, and the physical guardians of causality."
+      - "Culminating in an original six-epoch inquiry into the <em>semi-infinite life</em> [t₀, ∞)—uniting <em>Groundhog Day</em>, cognitive neuroscience, secular philosophy, and <em>The Urantia Book</em>—this Grand Folio atlas returns us at last to our own four thousand weeks, awake inside the luminous present."
+    left_meta: "GRAND FOLIO • 245 × 295 MM"
+    right_meta: "7 PARTS • 23 CHAPTERS • 2026"

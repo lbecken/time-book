@@ -1,0 +1,129 @@
+pages:
+  - id: ch11
+    type: chapter_hero
+    theme: theme-p3
+    vernier:
+      pos: 0.365
+      label: "Days – 4.32 Myr"
+    running_left: "PART III • THE ELASTIC CLOCK"
+    running_right: "CHAPTER 11 • CULTURAL &amp; LINGUISTIC TIME"
+    ch_num: "11"
+    title: "Time Across Cultures<br/>and Language"
+    deck: "Biology supplies our circadian pulse and neural clocks, yet human civilizations paint radically different maps atop them—bending time into sacred wheels, cardinal landscapes, and even reversing whether yesterday stands in front of our eyes."
+    left_paragraphs:
+      - "Ask an English speaker to point toward the future, and her hand naturally sweeps forward; ask for the past, and her thumb jerks over her shoulder. So deeply ingrained is this straight, forward-marching highway that modern industrial citizens rarely suspect it is a cultural invention rather than a law of physics."
+      - "Step across history and geography, and that straight highway splits into astonishingly varied geometries. Ancient Hindu cosmologists envisioned vast pulsing epochs spanning <strong>4.32 million years</strong>; Classic Maya astronomer-scribes interlocked sacred calendars across <strong>5,125-year cycles</strong>; Indigenous Australian traditions speak of an ever-present <strong>Dreamtime</strong> sustaining every generation. Even more startlingly, cognitive linguists have discovered living languages whose speakers walk <em>backward</em> into an unseen tomorrow while keeping the witnessed past directly before their gaze."
+    pullquote:
+      text: "“Time is the substance I am made of. Time is a river which sweeps me along, but I am the river; it is a tiger which destroys me, but I am the tiger.”"
+      cite: "— Jorge Luis Borges, A New Refutation of Time (1947)"
+    right_paragraphs:
+      - "Every calendar, verb tense, and daily schedule quietly trains how a society values patience, punctuality, ancestry, and progress. Exploring how humanity imagines time reveals that the wristwatch on our skin is only one dialect among many."
+    metrics:
+      - value: "4.32 Myr"
+        label: "Duration of one Hindu Mahayuga—four cosmic ages cycling toward renewal"
+        gold: true
+      - value: "5,125 yr"
+        label: "Great Cycle of 13 b’ak’tuns on the Classic Maya Long Count calendar"
+        gold: false
+      - value: "Nayra"
+        label: "Aymara word meaning eye, front, and the known past directly ahead"
+        gold: true
+      - value: "2 Modes"
+        label: "Edward T. Hall’s monochronic (clock-led) vs. polychronic (event-led) cultures"
+        gold: false
+    footer_label: "CHAPTER 11 • CULTURAL COSMOLOGIES &amp; LINGUISTIC TIME"
+
+  - id: ch11-rhythms
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.375
+      label: "Cycles &amp; Arrows"
+    running_left: "CHAPTER 11 • TIME ACROSS CULTURES &amp; LANGUAGE"
+    running_right: "SECTION 11.1 • SOCIAL RHYTHMS &amp; CYCLES"
+    kicker: "Section 11.1"
+    title: "Monochronic vs. Polychronic Worlds &amp; Cosmic Cycles"
+    lead: "Societies divide not only over whether time is a circle or an arrow, but over whether the clock serves human relationships or commands them."
+    cols:
+      left:
+        - subhead: "Monochronic vs. Polychronic Cultures"
+          text: "Anthropologist <strong>Edward T. Hall</strong> identified a quiet fault line running through everyday social life. In <strong>monochronic</strong> cultures—shaped by northern European, Swiss, German, and North American industrial schedules—time is treated like a scarce linear currency: spent, saved, budgeted, and parceled out one appointment at a time. Arriving fifteen minutes late signals disrespect for an invisible ledger."
+        - text: "In <strong>polychronic</strong> cultures across much of Latin America, the Mediterranean, the Middle East, and sub-Saharan Africa, time flows around people and unfolding events rather than dial divisions. Conversations finish when their meaning is complete, multiple social threads interweave comfortably, and punctuality bows before hospitality."
+      right:
+        - subhead: "Sacred Wheels vs. The Linear Arrow"
+          text: "On the cosmic scale, most ancient civilizations saw time through nature’s returning circles: dawn, moon, monsoon, and harvest. Classical <strong>Hindu cosmology</strong> nested four descending epochs (<em>Satya, Treta, Dvapara, Kali</em>) into a 4.32-million-year <em>Mahayuga</em>, repeated a thousandfold inside a single day of Brahma (4.32 billion years—eerily close to Earth’s true radiometric age). The <strong>Mayan Long Count</strong> tracked interlocking 260-day ritual and 365-day solar gears inside a 5,125-year <em>b’ak’tun</em> cycle of world renewal."
+        - text: "In Australian Aboriginal traditions, <strong>Dreamtime</strong> (<em>Tjukurpa</em>) is famously rendered as <strong>“Everywhen”</strong>—an ancestral creative dimension still alive beneath the present landscape. By contrast, prophetic Abrahamic history and Enlightenment science straightened time into an irreversible linear arrow aimed toward destiny or progress."
+    full_table:
+      title: "Six Great Cultural Frameworks of Time Across Human History"
+      headers: ["Tradition / Framework", "Dominant Geometry", "Guiding Temporal Unit &amp; Core Ethos"]
+      rows:
+        - ["Hindu Yuga Cosmology", "Nested cosmic cycles", "4.32 Myr Mahayuga; endless creation, decay &amp; renewal"]
+        - ["Mayan Long Count", "Interlocking gearwheels", "5,125-yr Great Cycle (13 b’ak’tuns); astronomical harmony"]
+        - ["Aboriginal Dreamtime", "“Everywhen” (non-linear)", "Ancestral creation continuously woven into land &amp; song"]
+        - ["Classical Greek Time", "Dual (Chronos &amp; Kairos)", "Quantitative clock sequence vs. ripe, decisive moment"]
+        - ["Polychronic Societies", "Relational event-time", "Completion of shared tasks &amp; presence over strict schedules"]
+        - ["Industrial Modernity", "Linear &amp; uniform arrow", "Standardized seconds, deadlines, compound growth &amp; velocity"]
+    footer_label: "SECTION 11.1 • MONOCHRONIC, POLYCHRONIC &amp; CYCLICAL WORLDS"
+
+  - id: ch11-aymara
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.310
+      label: "Body &amp; Space"
+    running_left: "CHAPTER 11 • TIME ACROSS CULTURES &amp; LANGUAGE"
+    running_right: "SECTION 11.2 • SPATIAL METAPHORS"
+    kicker: "Section 11.2"
+    title: "When the Past Lies Ahead"
+    lead: "Because time cannot be touched, every language borrows space to think about it—and not every culture faces tomorrow."
+    cols:
+      left:
+        - subhead: "The Aymara Inversion of the High Andes"
+          text: "In 2006, cognitive scientists <strong>Rafael Núñez</strong> and <strong>Eve Sweetser</strong> documented a breathtaking exception to what psychologists long assumed was a human universal. Among speakers of <strong>Aymara</strong> in the highlands of Bolivia, Peru, and Chile, the word <strong><em>nayra</em></strong> means eye, sight, and front—and it denotes the <strong>past</strong>. Meanwhile, <strong><em>qhipa</em></strong> means back or behind—and it denotes the <strong>future</strong>."
+        - text: "Their logic is startlingly clear: you have already <em>seen</em> and witnessed the past, so history stands open right before your eyes; nobody has ever seen tomorrow, so the unknown future waits quietly behind your shoulders. Crucially, Núñez and Sweetser filmed elderly Aymara speakers in natural conversation and proved this is no dead figure of speech: when recalling ancestors they gestured forward, and when discussing next year they swept their hands backward over their shoulders."
+      right:
+        - subhead: "Vertical Time &amp; Cardinal Sun Landscapes"
+          text: "Other languages tilt time onto entirely different axes. <strong>Mandarin Chinese</strong> routinely maps chronology vertically alongside horizontal terms: <strong><em>shàng</em></strong> (“up”) describes earlier periods such as last month, while <strong><em>xià</em></strong> (“down”) marks later intervals like next week—confirmed in reaction-time experiments by Lera Boroditsky."
+        - text: "Even more radically, speakers of <strong>Kuuk Thaayorre</strong> in the Aboriginal community of <strong>Pormpuraaw</strong> in northern Australia rarely rely on ego-centered “left” or “right.” Instead, they track cardinal compass directions constantly—and when asked to arrange photographs of a person aging from child to elder, they invariably lay them strictly from <strong>east to west</strong>, mirroring the Sun’s sweep across the sky regardless of which direction their own body happens to face."
+    svg_bottom: ch11_aymara_time_orientation
+    footer_label: "SECTION 11.2 • AYMARA, MANDARIN &amp; PORMPURAAW TIME MAPS"
+
+  - id: ch11-anthropology
+    type: editorial_spread
+    theme: theme-p3
+    vernier:
+      pos: 0.340
+      label: "1750 – 2026 CE"
+    running_left: "CHAPTER 11 • TIME ACROSS CULTURES &amp; LANGUAGE"
+    running_right: "SECTION 11.3 • ACCELERATED MODERNITY"
+    kicker: "Section 11.3"
+    title: "From Event-Time to Accelerated Modernity"
+    lead: "When factory bells replaced harvest seasons, humanity traded task-oriented living for clock-measured wages—unleashing an acceleration that still shapes every waking hour."
+    cols:
+      left:
+        - subhead: "E. P. Thompson &amp; the Discipline of the Clock"
+          text: "For almost all of agrarian history, people lived by <strong>task-orientation</strong>: fishermen worked by the tide, bakers by the rising dough, farmers by frost and light. In his landmark 1967 essay <em>Time, Work-Discipline, and Industrial Capitalism</em>, historian <strong>E. P. Thompson</strong> traced how eighteenth- and nineteenth-century textile mills shattered that ancient cadence. Once labor was bought by the synchronized hour rather than the finished bushel, time transformed from a medium one inhabited into a commodity one could waste, steal, or sell."
+        - text: "School bells, factory whistles, railway timetables, and pocket watches trained entire generations in what Thompson called an “inward notation of time.” Precision horology built global prosperity—yet quietly taught modern minds to treat unscheduled stillness with guilt."
+      right:
+        - subhead: "Hartmut Rosa &amp; the Paradox of Acceleration"
+          text: "Today, German sociologist <strong>Hartmut Rosa</strong> diagnoses a stranger twist: <strong>social acceleration</strong>. High-speed trains, instant messaging, and algorithmic feeds promised to save us hours—yet whenever technology speeds up what we can do, society multiplies the volume of tasks expected in the same day. We run faster merely to stay in place, experiencing chronic “time famine” even while surrounded by time-saving machines."
+        - text: "Acquiring <strong>cross-cultural temporal literacy</strong> offers a liberating counterweight. Remembering the ancient Greek pairing of <em>chronos</em> (measurable sequence) with <strong><em>kairos</em></strong> (the ripe, meaningful moment)—or the Aymara wisdom of keeping lived history clearly in sight—reminds us that the wristwatch measures only one thin slice of human duration."
+    linen_band:
+      brass: true
+      kicker: "Anthropological Synthesis • Reclaiming Kairos Inside a Chronos Civilization"
+      prose: "Synchronized global clocks make hospitals, aviation, and orbital navigation possible—we would never surrender them. Yet mistaking mechanical <em>chronos</em> for the entirety of time is a cultural blind spot. Across civilizations, flourishing human lives weave <strong>clock coordination</strong> for shared work together with <strong>event-time presence</strong> for friendship, grief, craft, and contemplation—refusing to let the speedometer erase the landscape."
+      cite: "E. P. Thompson (1967, Past &amp; Present); Hartmut Rosa, Social Acceleration (2013); Edward T. Hall, The Dance of Life (1983)."
+    xrefs:
+      - kicker: "Pause &amp; Reflect III"
+        target: reflect-3
+        title: "Stretching a Life Without Adding a Year"
+        desc: "How circadian alignment, novelty, and mindful presence turn elastic time into an art of living."
+      - kicker: "Next Part • IV"
+        target: part-4
+        title: "Part IV: The Fourth Dimension"
+        desc: "From elastic biological minds to Einstein’s discovery that physical spacetime itself bends and stretches."
+      - kicker: "Epilogue"
+        target: ch23
+        title: "Why Finitude Makes Us Human"
+        desc: "Returning to the value of mortal hours after exploring both physics and unbounded immortality."
+    footer_label: "SECTION 11.3 • INDUSTRIAL CLOCK DISCIPLINE &amp; SOCIAL ACCELERATION"

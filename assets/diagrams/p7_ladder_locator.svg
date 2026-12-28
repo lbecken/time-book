@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 70" width="820" height="70" role="img" aria-label="Part VII cosmic time locator from mortal birth t0 toward infinity">
+<line x1="6" y1="28" x2="800" y2="28" stroke="#CFC9BC" stroke-width="1.4"/>
+<rect x="284.9" y="24.5" width="521.1" height="7" fill="#2A5B47"/>
+<polygon points="804.0,20.5 816.0,28 804.0,35.5" fill="#9E6F21"/>
+<circle cx="284.9" cy="28" r="5.0" fill="#FBF9F4" stroke="#9E6F21" stroke-width="2.2"/>
+<circle cx="284.9" cy="28" r="2.0" fill="#9E6F21"/>
+<line x1="6.0" y1="22" x2="6.0" y2="34" stroke="#141821" stroke-width="1"/>
+<text x="6.0" y="16" text-anchor="start" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" font-weight="600" fill="#141821">10<tspan dy="-3.8" font-size="6.8">−44</tspan><tspan dy="3.8"></tspan> s</text>
+<text x="6.0" y="49" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#6E6A60">Planck time</text>
+<line x1="141.8" y1="22" x2="141.8" y2="34" stroke="#141821" stroke-width="1"/>
+<text x="141.8" y="16" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" font-weight="600" fill="#141821">10<tspan dy="-3.8" font-size="6.8">−18</tspan><tspan dy="3.8"></tspan> s</text>
+<text x="141.8" y="49" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#6E6A60">Attosecond</text>
+<line x1="235.8" y1="22" x2="235.8" y2="34" stroke="#141821" stroke-width="1"/>
+<text x="227.8" y="16" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" font-weight="600" fill="#141821">1 s</text>
+<text x="227.8" y="49" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#6E6A60">Heartbeat</text>
+<text x="286.9" y="16" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" font-weight="600" fill="#2A5B47">t<tspan dy="3.2" font-size="6.8">0</tspan><tspan dy="-3.2"></tspan> · 80 yr</text>
+<text x="286.9" y="49" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#6E6A60">Mortal origin</text>
+<line x1="328.0" y1="22" x2="328.0" y2="34" stroke="#141821" stroke-width="1"/>
+<text x="342.0" y="16" text-anchor="start" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" font-weight="600" fill="#2A5B47">13.8 Gyr</text>
+<text x="342.0" y="49" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#6E6A60">Cosmic age</text>
+<line x1="797.4" y1="22" x2="797.4" y2="34" stroke="#141821" stroke-width="1"/>
+<text x="807.4" y="16" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" font-weight="600" fill="#2A5B47">10<tspan dy="-3.8" font-size="6.8">100</tspan><tspan dy="3.8"></tspan> yr → ∞</text>
+<text x="807.4" y="49" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.3" fill="#6E6A60">Unbounded ray</text>
+</svg>

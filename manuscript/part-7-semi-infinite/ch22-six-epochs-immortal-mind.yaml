@@ -1,0 +1,229 @@
+pages:
+  - id: ch22
+    type: panorama_narrative
+    theme: theme-p7
+    vernier:
+      pos: 0.93
+      label: "CH. 22 • ARC"
+    plate: ch22_triptych
+    plate_alt: "Panoramic triptych spanning classical stone observatories and a scholar’s timber workshop on the left, a golden winding river through the center, and crystalline futuristic spires beneath spiral galaxies on the right, viewed by a solitary figure on a foreground cliff"
+    hero_height: "94mm"
+    object_pos: "center 46%"
+    plate_caption: "<strong>Plate 22.1 — The Arc of an Unending Mind.</strong> From ancient stone observatories and a timber workshop of globes and lutes across a winding golden river toward crystalline spires beneath turning galaxies, a single mortal-born witness watches whole civilizations blossom and fade."
+    kicker: "Chapter 22 • Philosophical Centerpiece"
+    title: "The Arc of an Unending Mind"
+    lead: "What becomes of desire, grief, memory, and love when a human mind born at t₀ walks past its first century into deep cosmic time?"
+    left_blocks:
+      - dropcap: true
+        text: "Most debates over immortality stall because they treat endless life as a single frozen mood—either perpetual bliss or perpetual boredom. A real mind born inside mortal history would never remain static. Just as childhood, adolescence, midlife, and elderhood reorganize our sense of time across eighty years, stepping onto the semi-infinite ray <strong>[t₀, ∞)</strong> would unfold through distinct psychological epochs."
+    right_blocks:
+      - text: "Across the next six spreads, we assemble an original map of those <strong>Six Epochs</strong>, braiding cognitive neuroscience of memory, landmark literature (Karel Čapek, Simone de Beauvoir, Jorge Luis Borges), analytic philosophy (Bernard Williams, Martin Hägglund, John Martin Fischer), <em>Groundhog Day</em>, and the evolutionary cosmology of <em>The Urantia Book</em>."
+    linen_band:
+      kicker: "Reading the Six Epochs • From FOMO to Cosmic Patience"
+      prose: "Notice how the crisis of endless time shifts scale at every threshold: first <strong>hurry</strong> vanishes (Epoch I), then <strong>urgency</strong> collapses (Epoch II), forcing a pivot toward <strong>intrinsic mastery</strong> (Epoch III), <strong>mortal love</strong> (Epoch IV), <strong>serial memory</strong> (Epoch V), and finally a widened <strong>Time Unit of Maturity</strong> (Epoch VI)."
+      cite: "Visual synthesis mapped in full on the Chapter 22 Visual Atlas (Six Epochs Matrix)"
+    footer_label: "CHAPTER 22 • THE ARC OF AN UNENDING MIND"
+
+  - id: ch22-hero
+    type: chapter_hero
+    theme: theme-p7
+    vernier:
+      pos: 0.935
+      label: "EPOCHS I–II"
+    running_left: "PART VII • CHAPTER 22"
+    running_right: "EPOCHS I & II • EUPHORIA AND THE COLLAPSE OF URGENCY"
+    ch_num: "22"
+    title: "Six Epochs of an<br/>Immortal Mind"
+    deck: "Epochs I & II: First comes the intoxicating relief of unlimited margin—then the sudden chilling silence when deadlines vanish forever."
+    left_paragraphs:
+      - "<strong>Epoch I (Years 30–120): The Euphoria of Unlimited Margin.</strong> Imagine discovering in early adulthood that biological aging has stopped. Your first sensation is not metaphysical awe—it is the astonishing death of hurry. Fear of missing out evaporates overnight. You no longer have to pick a single profession, city, or art form at twenty-five and mourn the roads untaken. You spend a decade restoring wooden sailboats, another translating Sanskrit, a third studying oceanography—savoring fearless curiosity free from the shadow of retirement."
+      - "Yet around the middle of a second century, an unexpected gravity creeps into the afternoon. When every dream can safely wait until next decade, postponement becomes effortless. Why write the symphony this winter when ten thousand winters stand politely in line?"
+    pullquote:
+      text: "Either your core character stays fixed and exhausts every categorical desire—or it changes so completely that the future self is no longer you."
+      cite: "Bernard Williams’s Makropulos Dilemma • 1973"
+    right_paragraphs:
+      - "<strong>Epoch II (Years 120–300): The Collapse of Urgency & Tedium.</strong> Philosopher <strong>Bernard Williams</strong> crystallized this peril in his celebrated 1973 essay <em>“The Makropulos Case,”</em> inspired by Karel Čapek’s 1922 play in which opera singer Elina Makropulos drinks an elixir at age forty-two and chooses to die at three hundred and forty-two out of terminal boredom. Having sampled fame, wealth, and passion repeatedly, nothing still pulls her forward."
+      - "Philosopher <strong>Martin Hägglund</strong> sharpened the critique in <em>This Life</em> (2019): finitude is the very condition of care. Choosing <em>this</em> conversation or <em>this</em> devotion matters precisely because hours can be lost. Without scarcity, Epoch II threatens to flatten existence into an infinite waiting room."
+    metrics:
+      - value: "Yr 30–120"
+        label: "Epoch I: Death of FOMO, bold pivots & experimental euphoria"
+        gold: false
+      - value: "Yr 120–300"
+        label: "Epoch II: Procrastination & Williams’s Makropulos tedium"
+        gold: false
+      - value: "Yr 300–1k"
+        label: "Epoch III: Intrinsic craft, polymathy & meaningful subtotals"
+        gold: true
+      - value: "Deep Time"
+        label: "Epochs IV–VI: Mayfly love, serial selfhood & cosmic patience"
+        gold: true
+    footer_label: "CHAPTER 22 • EPOCHS I & II (YEARS 30–300)"
+
+  - id: ch22-epoch3
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.94
+      label: "EPOCH III"
+    running_left: "CHAPTER 22 • EPOCH III"
+    running_right: "YEARS 300–1,000 • THE CRUCIBLE OF MASTERY"
+    kicker: "Epoch III • Years 300–1,000"
+    title: "The Crucible of Mastery & Meaningful Subtotals"
+    lead: "Outgrowing vanity and applause—and discovering why progressive horizons defeat the trap of static boredom."
+    cols:
+      left:
+        - subhead: "Beyond Applause: The Groundhog Day Pivot"
+          text: "If an immortal survives Epoch II without numbing out, a quiet inner alchemy takes hold around the fourth century—mirroring the decisive turning point of <em>Groundhog Day</em>. External trophies, applause, wealth, and novelty-chasing lose their shine once you have watched fashions cycle five times over. What endures is <strong>intrinsic mastery</strong>."
+        - text: "Like Phil Connors devoting untold mornings to jazz piano, French verse, and ice sculpture with no career benefit in sight, the Epoch III mind turns toward deep craft, polymathy, mathematics, ecology, and music purely for their internal radiance. Learning a cello suite over forty patient years ceases to feel slow; it feels properly scaled to the beauty of the score."
+        - text: "For the first time since youth, boredom recedes not because hours are scarce, but because <strong>attention deepens</strong>. Every discipline reveals fractals of hidden craft visible only to minds willing to linger past the first decade of competence."
+      right:
+        - subhead: "Why Mastery Requires an Open Frontier"
+          text: "Still, Williams’s skeptic presses a fair objection: even a polymath would eventually finish a closed museum. If reality held only a finite catalog of symphonies, theorems, and skills, mastery would merely delay tedium by a millennium."
+        - pullquote:
+            text: "Unending growth avoids boredom when every summit yields complete joy—yet opens onto a wider horizon."
+            cite: "The Subtotal Principle • Epoch III"
+        - text: "Breaking the Makropulos trap permanently requires two conditions: an <strong>open-ended, evolving universe</strong> whose depths keep yielding fresh puzzles, and a psychological rhythm that allows complete fulfillment at each milestone without mistaking any milestone for a final dead end."
+    linen_band:
+      brass: true
+      kicker: "Philosophical Synthesis • Infinite-Series “Subtotals” (The Urantia Book, Paper 118:0.11–12)"
+      prose: "<em>The Urantia Book</em> offers a striking mathematical resolution to Epoch II’s dilemma: unending growth avoids both crushing boredom and futile restlessness because it behaves like an <strong>infinite series</strong> that can be totaled at any milestone into a <strong>satisfying “subtotal.”</strong> Each plateau delivers genuine completeness of joy—which in turn awakens natural hunger for the next horizon."
+      math_lines:
+        - "<span class='m-accent'>S<sub>n</sub> = a<sub>1</sub> + a<sub>2</sub> + ... + a<sub>n</sub></span>  (full joy at stage n)"
+        - "<span class='m-accent'>S<sub>n</sub> → S<sub>n+1</sub></span>  (attainment awakens next horizon)"
+        - "“All static, dead, concepts are potentially evil.”"
+      cite: "The Urantia Book (1955), Paper 118:0.10–13"
+    footer_label: "CHAPTER 22 • EPOCH III (YEARS 300–1,000)"
+
+  - id: ch22-epoch4
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.945
+      label: "EPOCH IV"
+    running_left: "CHAPTER 22 • EPOCH IV"
+    running_right: "CENTURIES TO MILLENNIA • THE MAYFLY PARADOX OF LOVE"
+    kicker: "Epoch IV • Centuries → Millennia"
+    title: "The Mayfly Paradox of Love"
+    lead: "Surviving spouses, children, friends, and entire civilizations—and learning to cherish brief lives precisely because they vanish."
+    cols:
+      left:
+        - subhead: "Simone de Beauvoir and Fosca’s Alienation"
+          text: "By the end of the first millennium, intellectual boredom ceases to be the hardest trial; <strong>grief</strong> takes its place. In her searching 1946 novel <em>All Men Are Mortal</em>, <strong>Simone de Beauvoir</strong> imagined Raymond Fosca, a thirteenth-century Italian nobleman granted immortality. Across centuries, Fosca watches wives, children, allies, and revolutions flare and extinguish like summer fireflies."
+        - text: "Gradually, Fosca suffers catastrophic relational alienation. Mortal ambition begins to look repetitive, political idealism fragile, and personal love unbearably expensive. Why weave your heart into someone whose entire eighty-year biography will pass as swiftly as a long autumn?"
+        - pullquote:
+            text: "An ephemeral being is not worth less than an enduring stone; its unrepeatable fragility makes shared presence infinitely more precious."
+            cite: "The Mayfly Paradox • Epoch IV"
+      right:
+        - subhead: "From Defensive Numbness to Tender Stewardship"
+          text: "Yet Epoch IV confronts the immortal with a piercing realization: defensive detachment is a slower death than mortality. Even inside an ordinary human lifetime, we already practice asymmetric love. We adore a loyal dog whose years number twelve, weep at a symphony that lasts forty minutes, and cherish cherry blossoms that blow away in a week."
+        - text: "Passing through repeated loss without locking the heart yields a harder, luminous wisdom. Loving mortal companions <em>precisely because</em> they are brief transforms the witness from a jaded spectator into a tender steward of living generations."
+        - text: "Instead of measuring love by permanence, the Epoch IV witness becomes a living archive of vanished voices—carrying forward the jokes, courage, and quiet kindnesses of friends whose names history has forgotten."
+    linen_band:
+      kicker: "Two Answers to Mortal Brevity • Detachment vs. Stewardship"
+      prose: "<strong>Fosca’s Shield</strong> treats repetition as triviality, shrinking every new face into an echo of an earlier loss. <strong>The Stewardship Turn</strong> recognizes that no individual consciousness ever repeats—every mortal friend is an irreplaceable aperture through which the universe sees itself once. In the idiom of <em>The Urantia Book</em>, time acts as the shared arena of evolutionary fellowship where brief acts of love carry enduring spiritual weight."
+      cite: "Contrasting Simone de Beauvoir, All Men Are Mortal (1946), with relational ethics across deep time"
+    footer_label: "CHAPTER 22 • EPOCH IV (CENTURIES TO MILLENNIA)"
+
+  - id: ch22-epoch5
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.955
+      label: "EPOCH V"
+    running_left: "CHAPTER 22 • EPOCH V"
+    running_right: "MILLENNIA TO EONS • MEMORY HORIZON & SERIAL SELFHOOD"
+    kicker: "Epoch V • Millennia → Eons"
+    title: "The Memory Horizon & Serial Selfhood"
+    lead: "When unbounded millennia collide with a finite biological brain, identity stops being a marble monument and becomes a living river."
+    cols:
+      left:
+        - subhead: "Finite Synapses, Borges & Janet’s Compression"
+          text: "No human cortex is infinite. Our brains contain roughly <strong>10¹⁴ to 10¹⁵ synaptic connections</strong>—petabyte-scale functional capacity, astonishing for eighty years yet strictly finite over ten thousand. Across millennia, an unaltered biological brain must continuously consolidate, compress, and overwrite earlier decades. Simultaneously, <strong>Paul Janet’s proportionality law</strong> (1877) accelerates subjective time: to a ten-thousand-year-old mind, a whole decade shrinks toward the proportion of a childhood summer."
+        - text: "<strong>Jorge Luis Borges</strong> mapped both extremes with uncanny precision. In <em>“Funes the Memorious”</em> (1942), total retention without forgetting paralyzes general thought beneath a crushing heap of trivia; in <em>“The Immortal”</em> (1947), endless duration warns that <em>“nothing can happen only once.”</em>"
+      right:
+        - subhead: "Ship of Theseus vs. Enlarging Perception"
+          text: "An ancient mind therefore survives by embracing <strong>serial selfhood</strong>. Curating external diaries, recordings, and stone archives, it accepts gentle forgetting not as ruin, but as merciful renewal—allowing a forgotten sonata or coastline to astonish the heart afresh, rebuilding identity across eras like a living <em>Ship of Theseus</em>."
+        - text: "Yet <em>The Urantia Book</em> (Paper 130:7.4–8) introduces a provocative counterpoint to purely biological ceilings: if consciousness itself evolves rather than staying locked inside an unchanged primate skull, its <strong>perception of time and space enlarges progressively</strong>—expanding from cramped linear sequence toward panoramic wholeness (<em>“circular simultaneity”</em>)."
+        - pullquote:
+            text: "“Nothing can happen only once.” — Unless gentle forgetting or expanding consciousness renews the eye that beholds it."
+            cite: "After Jorge Luis Borges (1947) & Paper 130:7"
+    linen_band:
+      kicker: "Cognitive Limits & Perceptual Expansion Across Deep Millennia"
+      stats:
+        - val: "10¹⁴–10¹⁵"
+          lbl: "Human cortical synapses (finite biological ceiling)"
+          color: "var(--accent)"
+        - val: "Δt / A"
+          lbl: "Janet’s law: centuries compress as age A grows"
+          color: "var(--ink)"
+        - val: "1942 / 47"
+          lbl: "Borges’s Funes & The Immortal on memory & repetition"
+          color: "var(--brass)"
+        - val: "Theseus"
+          lbl: "Serial selfhood renewed through gentle forgetting"
+          color: "var(--ink)"
+        - val: "130:7"
+          lbl: "Urantia Book: successively enlarging time perception"
+          color: "var(--accent)"
+    footer_label: "CHAPTER 22 • EPOCH V (MILLENNIA TO EONS)"
+
+  - id: ch22-epoch6
+    type: editorial_spread
+    theme: theme-p7
+    vernier:
+      pos: 0.965
+      label: "EPOCH VI • ∞"
+    running_left: "CHAPTER 22 • EPOCH VI"
+    running_right: "DEEP TIME • COSMIC PATIENCE & REPEATABLE JOY"
+    kicker: "Epoch VI • Deep Time → ∞"
+    title: "Cosmic Patience, Expanding Time-Units & Repeatable Joy"
+    lead: "Uniting John Martin Fischer’s repeatable pleasures with the widening Time Unit of Maturity to resolve the paradox of endless life."
+    cols:
+      left:
+        - subhead: "Fischer’s Rebuttal: Repeatable Pleasures"
+          text: "Philosopher <strong>John Martin Fischer</strong> (<em>“Why Immortality Is Not So Bad,”</em> 1994; revisited 2023–2024) exposed the hidden flaw inside Williams’s pessimism. Williams modeled life around <em>self-exhausting pleasures</em>—like summiting Everest for the first time, an achievement that loses its novelty once checked off a list."
+        - text: "Yet the deepest human joys are <strong>repeatable pleasures</strong>: listening to Bach at dusk, sharing bread and laughter with a friend, swimming in cold summer water, solving a fresh problem in physics, or welcoming minds shaped by new centuries. Joined with gentle forgetting and a genuinely evolving cosmos, joy does not wear out—it deepens in resonance."
+      right:
+        - subhead: "The Time Unit of Maturity (Paper 118:1.3–8)"
+          text: "Here secular philosophy harmonizes with <em>The Urantia Book</em>’s remarkable measure of inner growth: <em>“There is a direct relationship between maturity and the unit of time consciousness in any given intellect”</em> (Paper 118:1.3). Expanding your temporal horizon does not blur the present into cold abstraction; it empowers a mind <em>“to live more intensely in the present, at the same time escaping from the limitations of the present.”</em>"
+        - text: "Across eons—watching continents drift, star clusters wheel, and new species awaken—Epoch VI unveils the ultimate inversion of <em>Groundhog Day</em>: when <strong>time</strong> becomes infinite, it ceases to be our scarcest wealth. <strong>Attention, creative growth, and loving service</strong> remain the inexhaustible treasures."
+    linen_band:
+      brass: true
+      kicker: "The Culminating Paradox of Part VII"
+      prose: "Scarcity of hours can spark urgency, yet it never creates value by itself. What makes a single Tuesday or a millionth century luminous is the same triad: <strong>undivided attention</strong> to what stands before you, <strong>open-hearted growth</strong> toward what you do not yet know, and <strong>selfless service</strong> to fellow travelers crossing the river beside you."
+      cite: "Synthesizing John Martin Fischer (1994, 2023) & The Urantia Book, Paper 118:1.3–8"
+    xrefs:
+      - kicker: "Turn the Page"
+        title: "Six Epochs Visual Atlas Matrix"
+        target: ch22-atlas
+        desc: "Compare all six epochs across Williams, Rubin, Beauvoir, Borges, Fischer, and Paper 118."
+      - kicker: "Continue to Epilogue"
+        title: "Ch. 23: Why Finitude Makes Us Human"
+        target: ch23
+        desc: "Step back from deep infinity into the vivid gift of our own four thousand weeks."
+      - kicker: "Closing Nocturne"
+        title: "Pause & Reflect VII"
+        target: reflect-7
+        desc: "A final nocturnal meditation on standing awake inside the unstoppable river."
+    footer_label: "CHAPTER 22 • EPOCH VI (COSMIC PATIENCE)"
+
+  - id: ch22-atlas
+    type: visual_atlas
+    theme: theme-p7
+    vernier:
+      pos: 0.97
+      label: "ATLAS • 6 EPOCHS"
+    running_left: "CHAPTER 22 • VISUAL ATLAS"
+    running_right: "THE SIX EPOCHS & EXPANDING TIME-UNITS MATRIX"
+    kicker: "Visual Atlas • Part VII Synthesis"
+    title: "Six Epochs of an Immortal Mind"
+    key_html: "<strong>[t₀, ∞)</strong> • SIX EPOCHS<br/>WILLIAMS • FISCHER • URANTIA"
+    svg_main: ch22_six_epochs_matrix
+    bottom_notes:
+      - head: "Why Static Tedium Fails"
+        body: "Williams’s Makropulos collapse assumes fixed desires inside a closed world. Repeatable joys (Fischer) and progressive <strong>subtotals</strong> (<em>Urantia Book</em> 118:0.12) renew vitality across eons."
+      - head: "Identity as a Living River"
+        body: "Finite cortical storage (~10¹⁴–10¹⁵ synapses) demands gentle forgetting and serial renewal—unless evolving consciousness widens time-space perception itself (Paper 130:7)."
+      - head: "The Widening Present"
+        body: "True maturity never abandons “Now” for cold distance; expanding one’s time-unit deepens forbearance, presence, and tender stewardship inside every single hour."
+    footer_label: "VISUAL ATLAS • SIX EPOCHS OF AN IMMORTAL MIND"

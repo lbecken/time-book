@@ -1,0 +1,128 @@
+pages:
+  - id: ch18
+    type: chapter_hero
+    theme: theme-p6
+    vernier:
+      pos: 0.28
+      label: "0.02 SEC"
+    running_left: "PART VI  •  BENDING THE RIVER"
+    running_right: "CHAPTER 18"
+    ch_num: "18"
+    title: "One-Way Tickets<br/>to the Future"
+    deck: "Forward time travel requires neither exotic wormholes nor speculative magic—human beings have already done it, and Einstein’s equations hand us the timetable."
+    left_paragraphs:
+      - "Between 1988 and 2005, Russian cosmonaut <strong>Sergei Krikalev</strong> spent <strong>803 days, 9 hours, and 39 minutes</strong> circling Earth aboard the Mir space station and the International Space Station at roughly 7.66 kilometers per second. While he drifted weightless above the blue limb of the planet, Special Relativity’s velocity time dilation quietly outpaced the weaker gravitational speed-up of low Earth orbit."
+      - "When Krikalev’s final capsule landed on the Kazakh steppe, he stepped out <strong>0.02 seconds younger</strong> than if he had remained on the ground—literally arriving twenty milliseconds into Earth’s future. Modest as two hundredths of a second sounds, the physics scales without limit. Speed and gravity are genuine, experimentally verified levers for skipping across centuries."
+    pullquote:
+      text: "“We are all time travelers moving forward at one second per second—relativity merely lets us change the exchange rate.”"
+      cite: "Relativistic Kinematics"
+    right_paragraphs:
+      - "Push a starship close to light speed—or park a spacecraft beside the spinning abyss of a supermassive black hole—and that exchange rate turns dramatic. Under a gentle, Earth-like acceleration of <strong>1<em>g</em></strong>, a single human crew could cross 2.5 million light-years to the Andromeda Galaxy in roughly <strong>twenty-eight shipboard years</strong>, returning to an Earth five million years older—a thrilling, strictly one-way ticket into deep future time."
+    metrics:
+      - value: "0.02 sec"
+        label: "Forward time leap achieved by cosmonaut Sergei Krikalev (803 days in orbit)"
+        gold: true
+      - value: "28 yr"
+        label: "Shipboard proper time to reach Andromeda (2.5 Mly) at steady 1g thrust"
+        gold: true
+      - value: "1g"
+        label: "Comfortable Earth-gravity thrust (9.81 m/s²) unlocking galactic reach"
+        gold: false
+      - value: "7 yr / hr"
+        label: "Extreme dilation near a maximally spinning Kerr black hole (Gargantua)"
+        gold: false
+    footer_label: "CHAPTER 18  •  ONE-WAY TICKETS TO THE FUTURE"
+
+  - id: ch18-twin-paradox
+    type: editorial_spread
+    theme: theme-p6
+    vernier:
+      pos: 0.34
+      label: "10 YR"
+    running_left: "CHAPTER 18  •  ONE-WAY TICKETS TO THE FUTURE"
+    running_right: "SECTION 18.1"
+    kicker: "Section 18.1"
+    title: "The Twin Paradox Resolved Cleanly"
+    lead: "In Minkowski geometry, an unaccelerated straight path through spacetime is not the shortest route—it is the longest proper time."
+    cols:
+      left:
+        - text: "Suppose twin sisters synchronize atomic watches on Earth. Twin A stays home; Twin B rockets four light-years outward at 80 percent of light speed (<em>v</em> = 0.8<em>c</em>, Lorentz factor &gamma; = 5/3), reverses thrusters, and speeds home. Earth calendars record ten elapsed years; Twin B’s shipboard clock counts only <strong>six years</strong>. Since motion is relative, skeptics ask, why couldn’t Twin B claim Earth did the moving and expect Twin A to be younger?"
+        - text: "The answer dissolves the paradox completely: <strong>the twins’ journeys are not symmetric.</strong> Twin A floats undisturbed inside a single inertial reference frame for all ten years, whereas Twin B must fire engines to decelerate and turn around—physically feeling the push of acceleration and switching from an outbound inertial frame to an inbound one."
+      right:
+        - text: "In ordinary Euclidean space, a straight line is the shortest distance between two points. In <strong>Minkowski spacetime</strong>, the minus sign in the invariant interval <em>ds</em><sup>2</sup> = &minus;<em>c</em><sup>2</sup><em>dt</em><sup>2</sup> + <em>dx</em><sup>2</sup> flips the triangle inequality on its head: the straight inertial worldline maximizes elapsed proper time—the <strong>Principle of Maximal Aging</strong>."
+        - text: "As Twin B flips direction four light-years away, her tilted plane of “Now” sweeps violently forward across Earth’s timeline—jumping <strong>6.4 Earth years</strong> in the span of her turnaround. No clock breaks and no contradiction arises; bending a worldline through space genuinely shortens its journey through time."
+    svg_bottom: ch18_twin_paradox_1g
+    footer_label: "SECTION 18.1  •  THE TWIN PARADOX RESOLVED CLEANLY"
+
+  - id: ch18-andromeda-1g
+    type: editorial_spread
+    theme: theme-p6
+    vernier:
+      pos: 0.38
+      label: "2.5 MYR"
+    running_left: "CHAPTER 18  •  ONE-WAY TICKETS TO THE FUTURE"
+    running_right: "SECTION 18.2"
+    kicker: "Section 18.2"
+    title: "Relativistic Engineering: Andromeda in One Lifetime"
+    lead: "Sustaining comfortable 1g thrust turns the entire observable universe into a single-lifetime voyage—at the steep price of leaving home behind forever."
+    cols:
+      left:
+        - text: "Most people imagine relativistic travel demands bone-crushing g-forces. In fact, a constant acceleration equal to ordinary terrestrial gravity—<strong>1<em>g</em> = 9.81 m/s<sup>2</sup></strong>—doubles as natural artificial gravity inside the cabin while lifting a spacecraft remarkably close to light speed within a single shipboard year. Accelerate halfway to your destination, flip the ship 180 degrees at midpoint, and brake at 1<em>g</em> to a gentle stop."
+      right:
+        - text: "Because proper time grows only <em>logarithmically</em> with distance once velocity hugs <em>c</em>, cosmic gulfs collapse dramatically for the crew. Proxima Centauri arrives in <strong>3.6 ship years</strong>; the Milky Way’s core in under twenty; and the <strong>Andromeda Galaxy</strong>—2.5 million light-years away—in roughly <strong>28.6 years</strong>. Return home, and five million years have swept across Earth: continents have shifted, and humanity itself may have evolved beyond recognition."
+    linen_band:
+      kicker: "Relativistic Flight Dynamics  •  Hyperbolic 1g Proper-Time Equation"
+      prose: "<strong>Midpoint-Flip Formula:</strong> For a voyage of rest distance <em>D</em> accelerating at constant proper acceleration <em>a</em> to midpoint <em>D</em>/2 and braking symmetrically, shipboard time &tau; grows via the inverse hyperbolic cosine—while fuel mass requirements remain formidable (antimatter or beamed-sail ratios scale exponentially with &gamma;)."
+      math_lines:
+        - '<span class="m-accent">&tau; = (2c / a) arccosh(1 + aD / 2c<sup>2</sup>)</span>'
+        - 'Characteristic length:  c<sup>2</sup> / g &approx; 0.969 light-years'
+        - 'Earth time:  T = (2c / a) &radic;[(1 + aD / 2c<sup>2</sup>)<sup>2</sup> &minus; 1]'
+    full_table:
+      title: "Relativistic 1g Timetable  •  Shipboard Proper Time vs. Earth Calendar (Midpoint Flip)"
+      headers: ["Destination", "Distance D", "Peak Lorentz γ", "Ship Time τ (1-Way)", "Earth Time Elapsed"]
+      rows:
+        - ["Proxima Centauri", "4.24 ly", "3.2", "3.55 yr", "5.88 yr"]
+        - ["Orion Nebula (M42)", "1,344 ly", "695", "13.97 yr", "1,346 yr"]
+        - ["Milky Way Core (Sgr A*)", "26,000 ly", "13,420", "19.75 yr", "26,002 yr"]
+        - ["Andromeda Galaxy (M31)", "2,537,000 ly", "1.31 &times; 10<sup>6</sup>", "28.61 yr", "2,537,002 yr"]
+        - ["Virgo Galaxy Cluster", "54,000,000 ly", "2.79 &times; 10<sup>7</sup>", "34.54 yr", "54,000,002 yr"]
+    footer_label: "SECTION 18.2  •  RELATIVISTIC ENGINEERING: ANDROMEDA IN ONE LIFETIME"
+
+  - id: ch18-kerr-black-hole
+    type: editorial_spread
+    theme: theme-p6
+    vernier:
+      pos: 0.32
+      label: "7 YR / HR"
+    running_left: "CHAPTER 18  •  ONE-WAY TICKETS TO THE FUTURE"
+    running_right: "SECTION 18.3"
+    kicker: "Section 18.3"
+    title: "Gravitational Time Machines &amp; Gargantua"
+    lead: "Parking near a rapidly spinning supermassive black hole unlocks colossal time dilation without tearing a spaceship apart."
+    cols:
+      left:
+        - subhead: "Hovering Above the Event Horizon"
+        - text: "Velocity is not nature’s only forward time machine. As Chapter 14 established, General Relativity slows clocks deep inside any gravitational well: outside a non-rotating Schwarzschild black hole of radius <em>r<sub>s</sub></em>, proper time ticks at &radic;(1 &minus; <em>r<sub>s</sub></em>/<em>r</em>) relative to distant stars. Yet hovering just above a stellar-mass black hole is suicidal—its ferocious tidal gradient would stretch any spacecraft into a subatomic noodle (“spaghettification”) long before appreciable time dilation sets in."
+        - text: "Two relativistic tricks rescue the astronaut. First, tidal forces at an event horizon shrink inversely with the <strong>square of the black hole’s mass</strong> (<em>M</em><sup>&minus;2</sup>): a supermassive black hole of <strong>100 million solar masses</strong> has gentle, survivable tides right at its horizon."
+      right:
+        - subhead: "The Real Physics Behind Interstellar"
+        - text: "Second, give the black hole fierce angular momentum. Around a non-spinning Schwarzschild hole, the innermost stable circular orbit (ISCO) sits far out at 3<em>r<sub>s</sub></em>, limiting orbital time dilation to modest factors. Around a rapidly rotating <strong>Kerr black hole</strong>, frame-dragging pulls spacetime in the direction of spin, allowing stable circular orbits to hug astonishingly close to the horizon."
+        - text: "When physicist <strong>Kip Thorne</strong> advised Christopher Nolan’s film <em>Interstellar</em> (2014), Nolan requested a planet where <strong>one hour equaled seven Earth years</strong> (a factor of ~61,000). Thorne initially doubted it was physically possible—until solving the Kerr metric showed it works if the 100-million-solar-mass black hole <em>Gargantua</em> spins at dimensionless rate <strong><em>a</em>* &approx; 0.99999999999998</strong>, just a whisker beneath nature’s Thorne spin ceiling (0.998 for ordinary accretion, pushed higher only in extreme fine-tuned mergers). Spend an afternoon in orbit, climb back out, and entire millennia of human civilization have passed—yet you can never use gravity alone to climb back down to yesterday."
+    linen_band:
+      brass: true
+      kicker: "Kerr Relativistic Metric  •  Tidal Safety &amp; Extreme Spin Parameters"
+      prose: "<strong>Why Supermassive + Spinning Wins:</strong> Horizon tidal acceleration scales as <em>c</em><sup>6</sup>/(<em>G</em><sup>2</sup><em>M</em><sup>2</sup>). Boosting mass from 10 <em>M</em><sub>&odot;</sub> to 10<sup>8</sup> <em>M</em><sub>&odot;</sub> slashes tidal stress by a factor of <strong>10<sup>14</sup></strong>, while extremal Kerr frame-dragging lets a circular orbit skim centimeters from the horizon without plunging in."
+    xrefs:
+      - kicker: "Next Chapter"
+        title: "Wormholes &amp; Time Loops"
+        target: ch19
+        desc: "Can General Relativity bend spacetime hard enough to loop backward into the past?"
+      - kicker: "Earlier in Part IV"
+        title: "Gravity Bends Time"
+        target: ch14
+        desc: "From GPS relativistic budgets to 1-millimeter optical-lattice redshift on Earth."
+      - kicker: "Causal Limits"
+        title: "Paradoxes &amp; Causality"
+        target: ch20
+        desc: "What happens if a gravitational shortcut lets a traveler meet their younger self."
+    footer_label: "SECTION 18.3  •  GRAVITATIONAL TIME MACHINES & GARGANTUA"

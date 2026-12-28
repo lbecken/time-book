@@ -1,0 +1,142 @@
+pages:
+  - id: ch16
+    type: chapter_hero
+    theme: theme-p5
+    vernier:
+      pos: 0.36
+      label: "7 ARROWS"
+    running_left: "PART V  •  THE HIDDEN ARROW"
+    running_right: "CHAPTER 16"
+    ch_num: "16"
+    title: "The Seven Arrows<br/>of Time"
+    deck: "Thermodynamics, cosmic expansion, light waves, memory, cause and effect, particle decays, and quantum decoherence all point forward—do they obey one master conductor?"
+    left_paragraphs:
+      - "Step outside on a clear evening and watch starlight wash across your retinas while memories of your morning linger effortlessly in mind. In that single quiet moment, at least half a dozen distinct physical asymmetries are marching in lockstep. The stars are burning nuclear fuel irreversibly; their photons travel outward across space rather than converging inward from the void; the galaxies beyond are receding as space expands; and your brain holds vivid records of breakfast, yet not a single snapshot of tomorrow’s dawn."
+      - "Physicists distinguish <strong>seven principal arrows of time</strong>: thermodynamic, cosmological, radiative, psychological (or epistemic), causal, particle-physics weak-force asymmetry, and quantum decoherence. For over a century, one overarching question has united cosmology and philosophy: are these seven independent quirks of nature, or branches sprouting from a single trunk?"
+    pullquote:
+      text: "“We remember the past rather than the future for the exact same reason eggs break and never unbreak.”"
+      cite: "Sean Carroll, From Eternity to Here"
+    right_paragraphs:
+      - "Modern physics offers a breathtakingly unified verdict—with one tantalizing footnote. Nearly every macroscopic arrow descends directly from the <strong>Past Hypothesis</strong> and the thermodynamic climb toward equilibrium. Yet deep inside the subatomic weak force, experiments in <strong>1964</strong> and <strong>2012</strong> caught elementary particles disobeying time-reversal symmetry on their own—raising the puzzle of how microscopic asymmetries, living brains, and quantum measurements fit into the grand river."
+    metrics:
+      - value: "7 Arrows"
+        label: "Distinct physical &amp; epistemic asymmetries mapped across nature"
+        gold: true
+      - value: "1964"
+        label: "Cronin &amp; Fitch discover CP-violation in neutral kaon decays"
+        gold: false
+      - value: "2012"
+        label: "BaBar experiment directly observes microscopic T-violation in B-mesons"
+        gold: false
+      - value: "~20 W"
+        label: "Human brain’s entropy-dissipating power budget to write memories"
+        gold: true
+    footer_label: "CHAPTER 16  •  THE SEVEN ARROWS OF TIME"
+
+  - id: ch16-arrows-atlas
+    type: visual_atlas
+    theme: theme-p5
+    vernier:
+      pos: 0.41
+      label: "13.8 GYR"
+    running_left: "CHAPTER 16  •  THE SEVEN ARROWS OF TIME"
+    running_right: "VISUAL SYNTHESIS ATLAS"
+    kicker: "Atlas Plate 16.1  •  Unified Architecture"
+    title: "The Seven Arrows of Time"
+    key_html: "<strong>SOLID FLOW:</strong> Past Hypothesis Descent<br/><strong>DASHED:</strong> Weak-Force / Quantum Coupling"
+    svg_main: ch16_seven_arrows_atlas
+    bottom_notes:
+      - head: "One Master Gradient"
+        body: "Five macroscopic arrows—thermodynamic, cosmological cold sink, radiative waves, memory records, and causal agency—align because the Big Bang anchored the past at ultralow gravitational entropy."
+      - head: "The Weak-Force Footnote"
+        body: "CP and T violation in kaons and B-mesons proves micro-laws are not strictly time-symmetric, yet weak decays are ~10<sup>&minus;9</sup> too faint to stir coffee or age human cells."
+      - head: "Quantum Bridge Ahead"
+        body: "Environmental decoherence rapidly copies classical facts into surrounding photons—linking microscopic quantum phases directly to macroscopic records (explored in Chapter 17)."
+    footer_label: "ATLAS PLATE 16.1  •  THE SEVEN ARROWS OF TIME SYNTHESIS BOARD"
+
+  - id: ch16-epistemic-cp
+    type: editorial_spread
+    theme: theme-p5
+    vernier:
+      pos: 0.23
+      label: "10^-10 S"
+    running_left: "CHAPTER 16  •  THE SEVEN ARROWS OF TIME"
+    running_right: "SECTION 16.2"
+    kicker: "Section 16.2"
+    title: "Memory, Causality &amp; the Faint Weak-Force Asymmetry"
+    lead: "Why photographs capture yesterday rather than tomorrow—and why particle physics hides a subtle broken mirror."
+    cols:
+      left:
+        - subhead: "Why Records Only Face Backward"
+        - text: "A photograph, a crater on the Moon, and a synaptic trace in your hippocampus all share the same physics: they are <strong>macroscopic records</strong> correlated with an event outside themselves. Why can we build cameras that preserve last Tuesday’s sunset, yet never a camera that captures next Friday’s?"
+        - text: "To imprint a reliable record, a blank medium (an unexposed sensor, a rested neural circuit) must start in a <em>ready low-entropy state</em> and dissipate waste heat when locking the pattern in place. Because our cosmos started low in entropy, ready states are abundant toward the past; our <strong>~20-watt brain</strong> literally pays an entropic tax to remember, aligning psychological time with thermodynamics."
+      right:
+        - subhead: "A Broken Mirror in the Weak Force"
+        - text: "For decades physicists assumed every microscopic interaction obeyed exact time-reversal symmetry. In <strong>1964</strong>, <strong>James Cronin</strong> and <strong>Val Fitch</strong> shattered that certainty at Brookhaven by observing neutral K-mesons (kaons) violate combined charge–parity (<em>CP</em>) symmetry—implying <em>T</em>-violation via the bedrock <em>CPT</em> theorem."
+        - text: "In <strong>2012</strong>, Stanford’s <strong>BaBar collaboration</strong> directly measured time-reversal asymmetry in entangled B-mesons: quantum transitions ran at measurably different rates forward versus backward. Crucial as this asymmetry is for explaining why matter survived antimatter after the Big Bang, weak-force quark flips barely touch ordinary atoms and cannot power macroscopic irreversibility."
+    full_table:
+      title: "Comparative Directory  •  The Seven Arrows of Time &amp; Their Physical Origins"
+      headers: ["Arrow", "Physical Domain", "Signature Phenomenon", "Root Origin / Driver"]
+      rows:
+        - ["01 Thermodynamic", "Statistical mechanics", "Heat flows hot &rarr; cold; &Delta;S &ge; 0", "Past Hypothesis (low-S Big Bang)"]
+        - ["02 Cosmological", "Relativistic cosmology", "Metric expansion a(t); dark night sky", "Big Bang initial expansion + &Lambda;"]
+        - ["03 Radiative", "Electromagnetism", "Outward retarded light &amp; water waves", "Thermodynamic boundary conditions"]
+        - ["04 Psychological", "Neuroscience / info", "Memories &amp; photos of past, never future", "Record formation via entropy sink"]
+        - ["05 Causal", "Intervention / agency", "Present choices alter future, not past", "Constrained past, open high-S future"]
+        - ["06 Particle CP / T", "Weak nuclear force", "Kaon (1964) &amp; B-meson (2012) asymmetries", "Intrinsic CKM quark-mixing phase"]
+        - ["07 Quantum", "Open quantum systems", "Decoherence (~10<sup>&minus;20</sup> s); Quantum Darwinism", "System–environment entanglement"]
+    footer_label: "SECTION 16.2  •  MEMORY, CAUSALITY & WEAK-FORCE ASYMMETRY"
+
+  - id: ch16-life-surfer
+    type: editorial_spread
+    theme: theme-p5
+    vernier:
+      pos: 0.33
+      label: "5800 K"
+    running_left: "CHAPTER 16  •  THE SEVEN ARROWS OF TIME"
+    running_right: "SECTION 16.3"
+    kicker: "Section 16.3"
+    title: "Life as an Entropy Surfer"
+    lead: "Living cells do not defy the Second Law—they build exquisite local order by riding the torrent of sunlight cooling toward deep space."
+    cols:
+      left:
+        - text: "At first glance, biology looks like a brazen rebellion against Boltzmann. Left alone, a brick wall crumbles into rubble; yet a single fertilized acorn gathers water, minerals, and carbon dioxide from thin air and assembles a towering oak with millions of intricately wired leaves. How can living organisms build soaring islands of order inside a universe marching relentlessly toward disorder?"
+        - text: "In his landmark 1944 Dublin lectures <strong><em>What Is Life?</em></strong>, quantum pioneer <strong>Erwin Schrödinger</strong> resolved the apparent contradiction with unforgettable clarity. An organism is <em>not</em> an isolated box—it is an open, far-from-equilibrium thermodynamic engine that stays alive by continually feeding on what Schrödinger called <strong>“negative entropy”</strong> (free energy) and exporting high-entropy waste heat back into its surroundings."
+      right:
+        - pullquote:
+            text: "“What an organism feeds upon is negative entropy—continually sucking orderliness from its environment.”"
+            cite: "Erwin Schrödinger, What Is Life? (1944)"
+        - text: "Earth does not actually keep the Sun’s energy: over each year, our planet radiates almost the exact same total wattage back into the cold black void that it absorbs at noon. What Earth harvests is the <strong>entropy contrast</strong>. The Sun pours tightly packed, high-frequency optical photons (~5,800 K) onto our forests and oceans; Earth returns the same energy divided among roughly <strong>twenty times as many</strong> low-energy infrared photons (~300 K) into the 2.7 K cosmic sky. Every heartbeat, leaf, symphony, and memory is paid for out of that twenty-to-one photon cascade—surfboards carving intricate beauty atop the downhill rush of cosmic entropy."
+    linen_band:
+      kicker: "Planetary Thermodynamics  •  Earth’s 20-to-1 Solar Photon Entropy Budget"
+      prose: "<strong>Energy In &approx; Energy Out, Yet Entropy Multiplies 20&times;:</strong> Because photon entropy scales inversely with temperature (&Delta;<em>S</em> = <em>E</em>/<em>T</em>), splitting each hot 5,800 K solar photon into ~20 cool 300 K terrestrial infrared photons unleashes vast entropy headroom—funding photosynthesis, weather, metabolism, and neural consciousness without ever breaking &Delta;<em>S</em> &ge; 0."
+      stats:
+        - val: "~5,800 K"
+          lbl: "Solar photosphere input (compact, low-S photons)"
+          color: "#9E6F21"
+        - val: "1 Photon"
+          lbl: "Incoming visible light packet (~2.2 eV)"
+          color: "#141821"
+        - val: "~300 K"
+          lbl: "Earth thermal emission temperature"
+          color: "#15605E"
+        - val: "~20 Photons"
+          lbl: "Outgoing infrared packets (~0.11 eV each)"
+          color: "#8E242B"
+        - val: "2.7 K"
+          lbl: "Cold cosmic sky acting as ultimate heat sink"
+          color: "#1E356B"
+    xrefs:
+      - kicker: "Next Chapter"
+        title: "Quantum Time &amp; Gravity"
+        target: ch17
+        desc: "How decoherence, dual quantum arrows, and Wheeler–DeWitt challenge classical time."
+      - kicker: "Part V Meditation"
+        title: "Pause &amp; Reflect V"
+        target: reflect-5
+        desc: "Why the same entropy that brings loss makes memory, music, and love possible."
+      - kicker: "Biological Clocks"
+        title: "Master Brain &amp; Cell Clocks"
+        target: ch08
+        desc: "How living organisms couple molecular oscillators to the Sun’s 24-hour rhythm."
+    footer_label: "SECTION 16.3  •  LIFE AS AN ENTROPY SURFER"

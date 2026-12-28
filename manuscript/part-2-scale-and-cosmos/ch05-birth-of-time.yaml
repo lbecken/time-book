@@ -1,0 +1,131 @@
+pages:
+  - id: ch05
+    type: chapter_hero
+    theme: theme-p2
+    vernier:
+      pos: 0.08
+      label: "T = 0 • BIG BANG"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "CHAPTER 05"
+    ch_num: "05"
+    title: "The Birth of Time &amp;<br/>the Cosmic Story"
+    deck: "Did time itself begin 13.787 billion years ago in a primeval flash—or does the Planck wall conceal an older chapter of spacetime?"
+    left_paragraphs:
+      - "In May 1931, Belgian priest and theoretical physicist <strong>Georges Lema&icirc;tre</strong> proposed an idea that startled even Albert Einstein: if distant galaxies are flying apart today, rewinding the cosmic film must gather all matter and space back into a single incandescent quantum seed—a <em>“day without yesterday.”</em> Three decades later, the 1964 detection of a faint microwave afterglow saturating the entire sky turned Lema&icirc;tre’s radical vision into precision observational science."
+      - "Extending Einstein’s general relativity backward drives density and curvature to infinity at <strong>t = 0</strong>. Yet modern cosmologists no longer treat that mathematical singularity as a proved wall of absolute nothingness. Instead, at <strong>5.39 &times; 10<sup>&minus;44</sup> seconds</strong>—the <strong>Planck wall</strong>—classical geometry gives way to quantum gravity, marking the earliest boundary our verified physics can currently decipher."
+    pullquote:
+      text: "“If the world has begun with a single quantum, the notions of space and time would altogether fail to have any meaning at the beginning.”"
+      cite: "— Georges Lemaître, Nature (May 9, 1931)"
+    right_paragraphs:
+      - "From that scorching threshold, cosmic time unfolds as an unbroken cooling cascade. In a sliver of a trillionth of a trillionth of a second, <strong>inflation</strong> magnifies subatomic ripples into cosmic blueprint; within three minutes, primordial fusion forges hydrogen and helium; at <strong>380,000 years</strong>, the blinding plasma clears into the Cosmic Microwave Background; and billions of years later, generations of exploding stars seed the dusty Orion-Spur nebula that ignites our Sun and Earth."
+    metrics:
+      - value: "10<sup>&minus;36</sup> s"
+        label: "Cosmic Inflation onset, stretching space by at least 10<sup>26</sup>&times;"
+        gold: false
+      - value: "3 minutes"
+        label: "Big Bang Nucleosynthesis forges primordial H, He &amp; traces of Li"
+        gold: false
+      - value: "380,000 yr"
+        label: "Recombination releases the Cosmic Microwave Background (CMB)"
+        gold: true
+      - value: "4.54 Gyr"
+        label: "Orion-Spur molecular cloud collapses to form our Sun &amp; Earth"
+        gold: true
+    footer_label: "CHAPTER 05 • THE BIRTH OF TIME &amp; THE COSMIC STORY"
+
+  - id: ch05-primordial
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.24
+      label: "380 KYR • CMB"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "5.1 • THE FIRST 380,000 YEARS"
+    kicker: "Section 5.1"
+    title: "The First 380,000 Years"
+    lead: "From exponential inflation and quark–gluon plasma to the moment the universe first turned transparent to starlight."
+    cols:
+      left:
+        - text: "Between <strong>10<sup>&minus;36</sup> and 10<sup>&minus;32</sup> seconds</strong>, an explosive burst of vacuum energy—<strong>cosmic inflation</strong>—expanded space by at least 10<sup>26</sup>&times;, flattening global curvature while stretching microscopic quantum ripples into future galaxy clusters. Microseconds later, a blazing <strong>quark–gluon plasma</strong> cooled enough for quarks to lock into protons and neutrons, leaving a narrow matter surplus (<strong>baryogenesis</strong>: roughly one extra nucleon per billion matter–antimatter annihilations)."
+      right:
+        - text: "During the <strong>first three minutes</strong>, the infant cosmos ran as a brief nuclear reactor (<strong>Big Bang Nucleosynthesis</strong>), fusing ~75% hydrogen, ~25% helium-4, and traces of deuterium and lithium by mass before expansion chilled the furnace. For another <strong>380,000 years</strong>, free electrons scattered photons inside an opaque fog. Only when temperatures fell to <strong>~3,000 K</strong> did neutral atoms form (<strong>Recombination</strong>), releasing the <strong>Cosmic Microwave Background</strong>—redshifted to <strong>2.725 K</strong> today."
+    linen_band:
+      kicker: "Under the Hood &bull; Hubble Expansion &amp; the Friedmann Cosmic Clock"
+      prose: "General relativity links the expansion rate of space—the <strong>Hubble parameter H(t)</strong>—directly to the universe’s energy density of radiation, matter, and dark energy. Integrating the <strong>Friedmann equation</strong> backward to scale factor a = 0 calibrates cosmic age from CMB ripples to within 0.15% precision."
+      cite: "Refs: A. Friedmann (1922); E. Hubble (1929); Planck Collaboration, Astron. Astrophys. 641 (2020)."
+      math_lines:
+        - "<span class=\"m-accent\">Hubble Law:</span> &nbsp;v = H<sub>0</sub> &middot; d &nbsp;(H<sub>0</sub> &approx; 67.4 km/s/Mpc)"
+        - "<span class=\"m-accent\">Friedmann:</span> &nbsp;&nbsp;(da/dt / a)<sup>2</sup> = (8&pi;G/3)<span style=\"font-family:'BookSans',sans-serif;\">&rho;</span> + <span style=\"font-family:'BookSans',sans-serif;\">&Lambda;</span>c<sup>2</sup>/3"
+        - "<span class=\"m-accent\">Cosmic Age:</span> &nbsp;t<sub>0</sub> = 13.787 &plusmn; 0.020 Gyr (CMB z &approx; 1089)"
+    svg_bottom: ch05_cosmic_epochs
+    footer_label: "CHAPTER 05 • THE FIRST 380,000 YEARS"
+
+  - id: ch05-dawn
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.36
+      label: "200 MYR • JWST DAWN"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "5.2 • COSMIC DAWN & STELLAR ALCHEMY"
+    kicker: "Section 5.2"
+    title: "Cosmic Dawn &amp; Stellar Alchemy"
+    lead: "How the first colossal stars ended the Cosmic Dark Ages and forged the chemical elements needed for rocky worlds and living cells."
+    cols:
+      left:
+        - text: "Once the orange afterglow of Recombination redshifted into infrared darkness, the universe entered the <strong>Cosmic Dark Ages</strong>—a silent expanse of cooling hydrogen gas and invisible dark-matter filaments devoid of a single star. Over tens of millions of years, gravity gathered gas into dense pockets until the first towering <strong>Population III stars</strong> ignited, flooding the cosmos with ultraviolet radiation that reionized intergalactic space."
+        - text: "Since 2022, the <strong>James Webb Space Telescope (JWST)</strong> has peered straight into this <strong>Cosmic Dawn</strong>, revealing unexpectedly bright, structurally mature galaxies already shining barely <strong>200 to 400 million years</strong> after the Big Bang—prompting astrophysicists to revise models of early star formation and primordial black hole growth."
+      right:
+        - text: "Those first-generation giants burned out in mere millions of years, initiating <strong>stellar alchemy</strong>. Primordial fusion had produced almost exclusively hydrogen and helium; inside massive stellar cores, successive fusion shells cooked <strong>carbon, oxygen, silicon, and iron</strong>. Core-collapse supernovae and colliding neutron stars (<strong>kilonovae</strong>) then forged the heaviest elements—<strong>gold, platinum, and radioactive uranium</strong>—seeding nearby gas clouds."
+        - text: "More than nine billion years after the Big Bang—<strong>4.54 billion years ago</strong>—a shockwave compressed one such enriched molecular cloud along the Milky Way’s <strong>Orion Spur</strong>. Its collapsing core ignited our <strong>Sun</strong>, while a rotating disk of dust and ice accreted into planets, moons, and a molten infant Earth."
+    full_table:
+      title: "Chronicle of the Cosmos: Key Epochs from the Planck Wall to the Solar System"
+      headers: ["Cosmic Time", "Temp / Redshift", "Epoch", "Defining Physical Transformation"]
+      rows:
+        - ["0 – 10<sup>&minus;43</sup> s", "&gt; 10<sup>32</sup> K", "Planck Era", "Quantum gravity dominates; classical spacetime not yet defined"]
+        - ["10<sup>&minus;36</sup> – 10<sup>&minus;32</sup> s", "~10<sup>27</sup> K", "Inflation", "Exponential expansion flattens space &amp; seeds galaxy fluctuations"]
+        - ["10<sup>&minus;6</sup> – 180 s", "10<sup>12</sup> &rarr; 10<sup>9</sup> K", "Hadron &amp; BBN", "Quarks lock into nucleons; primordial H (75%) &amp; He (25%) fuse"]
+        - ["380,000 yr", "~3,000 K (z = 1089)", "Recombination", "Neutral atoms form; Cosmic Microwave Background breaks free"]
+        - ["200 – 400 Myr", "z &approx; 11 – 14+", "Cosmic Dawn", "First Population III stars &amp; early JWST galaxies end Dark Ages"]
+        - ["~3.5 Gyr", "z &approx; 2", "Cosmic Noon", "Peak cosmic star formation &amp; heavy-element enrichment"]
+        - ["9.25 Gyr (4.54 Gyr ago)", "z &approx; 0.42", "Solar Birth", "Orion-Spur nebula collapses into Sun, rocky worlds &amp; Earth"]
+    footer_label: "CHAPTER 05 • COSMIC DAWN &amp; STELLAR ALCHEMY"
+
+  - id: ch05-archives
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.39
+      label: "10⁴ → 10⁹ YR • ARCHIVES"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "5.3 • HOW NATURE KEEPS ITS OWN DIARY"
+    kicker: "Section 5.3"
+    title: "How Nature Keeps Its Own Diary"
+    lead: "Overlapping terrestrial clocks that bridge cosmic starlight to stone strata—and scientific hypotheses beyond t = 0."
+    cols:
+      left:
+        - subhead: "Bridging Sky and Bedrock"
+          text: "Telescopes peer outward in space to look backward in time; on Earth, nature writes her biography downward in wood, ice, and atomic nuclei. Overlapping <strong>tree rings</strong> (<em>dendrochronology</em>) construct continuous annual growth calendars stretching back <strong>~14,000 years</strong>, directly calibrating <strong>radiocarbon (<sup>14</sup>C, t<sub>&frac12;</sub> = 5,730 yr)</strong> across ~50,000 years of human prehistory."
+        - text: "Deeper still, <strong>Antarctic ice cores</strong>—from the 800,000-year EPICA record to the <strong>Beyond EPICA</strong> project extracting ice <strong>1.2 to 1.5 million years</strong> old—archive ancient atmospheres bubble by bubble. Beyond ice, long-lived isotopes like potassium–argon and uranium–lead carry the chronology directly into the billion-year rock cliffs awaiting us at Siccar Point in Chapter 6."
+      right:
+        - subhead: "Was the Big Bang Truly t = 0?"
+          text: "Even as CMB observations fix the hot Big Bang at 13.787 Gyr ago, theoretical physics asks whether time literally started at that instant—or merely transitioned from a deeper quantum state. Because classical general relativity breaks down at Planck density, <strong>t = 0</strong> marks the frontier of our equations rather than a proved boundary of existence."
+        - text: "Modern quantum-gravity proposals replace a sharp singular point with smooth quantum geometry, a cosmic bounce from a prior contracting universe, or an eternally inflating multiverse spawning new cosmic pockets. Whatever preceded inflation, our observable cosmos emerged in an extraordinarily smooth, low-entropy state—the thermodynamic riddle we will confront in Part V."
+    linen_band:
+      kicker: "Under the Hood &bull; Three Scientific Visions Beyond t = 0"
+      prose: "<strong>1. Hartle–Hawking No-Boundary Proposal (1983):</strong> Near the Planck scale, time smoothly rotates into a spatial dimension—rounding off the origin like Earth’s South Pole so there is no singular edge and no ‘before.’ &nbsp;<strong>2. Cyclic &amp; Bouncing Models (Loop Quantum Cosmology / Steinhardt–Turok):</strong> Quantum repulsion halts a prior contracting cosmos before infinite density, rebounding into our expansion. &nbsp;<strong>3. Eternal Inflation &amp; Multiverse (Guth, Linde):</strong> Inflation continues eternally across vast scales while localized pockets slow down into stars, planets, and clocks."
+      cite: "Refs: J. B. Hartle & S. W. Hawking, Phys. Rev. D 28 (1983); A. Ashtekar et al. (LQC); A. Guth (1997)."
+    xrefs:
+      - target: ch06
+        kicker: "Next Chapter →"
+        title: "Our Razor-Thin Moment"
+        desc: "Step ashore at Siccar Point and measure humanity inside Earth’s 4.54 Gyr."
+      - target: ch07
+        kicker: "Looking Forward"
+        title: "The Deep Future"
+        desc: "Follow cosmic expansion past stellar burnout into the Five Ages."
+      - target: ch15
+        kicker: "Part V Mystery"
+        title: "The Paradox of Irreversibility"
+        desc: "Why the infant Big Bang began in such an impossibly low-entropy state."
+    footer_label: "CHAPTER 05 • HOW NATURE KEEPS ITS OWN DIARY"

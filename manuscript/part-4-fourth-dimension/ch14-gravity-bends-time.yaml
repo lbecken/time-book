@@ -1,0 +1,152 @@
+pages:
+  # =========================================================================
+  # CHAPTER 14 PAGE 1: MONUMENTAL CHAPTER HERO
+  # =========================================================================
+  - id: ch14
+    type: chapter_hero
+    theme: theme-p4
+    vernier:
+      pos: 0.27
+      label: "+38.7 µs/d • GPS"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "CHAPTER 14"
+    ch_num: "14"
+    title: "Gravity Bends Time:<br/>GPS to Millimeters"
+    deck: "How Einstein’s happiest thought revealed that mass curves spacetime itself—slowing clocks from orbiting navigation satellites down to the soles of your feet."
+    left_paragraphs:
+      - "Special Relativity applied only to smooth, unaccelerated cruising through empty space. Yet in November 1907, still seated at his Bern patent desk, Albert Einstein was struck by what he called <em>“the happiest thought of my life”</em>: if a house painter falls freely off a roof, his tools float weightlessly beside him—for him, gravity disappears. Conversely, standing inside a windowless spacecraft accelerating upward at 1<em>g</em> produces the exact same downward pull as standing on Earth’s crust."
+      - "Eight years of grueling mathematical toil transformed that <strong>Equivalence Principle</strong> into <strong>General Relativity</strong> (1915). Gravity, Einstein realized, is not an invisible tether yanking objects across flat space. Instead, mass and energy curve the four-dimensional geometry of spacetime itself, and freely moving planets simply follow the straightest possible paths—geodesics—through that warped terrain."
+    pullquote:
+      text: "“Spacetime tells matter how to move; matter tells spacetime how to curve.”"
+      cite: "— John Archibald Wheeler, Geons, Black Holes & Quantum Foam (1998)"
+    right_paragraphs:
+      - "Because time is stitched inseparably into that curved manifold, massive objects bend time alongside space. The deeper a clock sits inside a gravitational well, the slower its pendulum, crystal, or atomic transition ticks relative to a watch on higher ground. This is no cosmic exoticism reserved for distant quasars: standing upright in your living room, your forehead rides marginally higher in Earth’s gravity than your ankles—meaning <strong>your head genuinely ages faster than your feet</strong>."
+    metrics:
+      - value: "+38.7 µs/d"
+        label: "Net daily speedup of GPS satellite clocks (+45.9 GR minus 7.2 SR)"
+        gold: false
+      - value: "11.4 km/d"
+        label: "Navigational position drift every day if Einstein were switched off"
+        gold: false
+      - value: "1 mm"
+        label: "Vertical height across which JILA optical clocks resolved redshift"
+        gold: true
+      - value: "2.5 yr"
+        label: "Amount by which Earth’s inner core is younger than its surface"
+        gold: true
+    footer_label: "CHAPTER 14 • GRAVITY BENDS TIME"
+
+  # =========================================================================
+  # CHAPTER 14 PAGE 2: SECTION 14.1 — POUND-REBKA, HAFELE-KEATING & TABLE
+  # =========================================================================
+  - id: ch14-experiments
+    type: editorial_spread
+    theme: theme-p4
+    vernier:
+      pos: 0.24
+      label: "22.5 m • TOWER"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "14.1 • EXPERIMENTAL TESTS"
+    kicker: "Section 14.1"
+    title: "From Harvard Towers to Flying Clocks"
+    lead: "How gamma rays dropped down a university stairwell and atomic clocks booked onto commercial airliners turned gravitational time dilation into measured fact."
+    cols:
+      left:
+        - dropcap: true
+          text: "For four decades, gravitational time dilation seemed almost impossibly delicate to measure on Earth: climbing one meter alters a clock’s tempo by barely one part in ten quadrillion. In 1959, Harvard physicists <strong>Robert Pound and Glen Rebka</strong> conquered that barrier inside the <strong>22.5-meter</strong> shaft of Jefferson Laboratory. Using the razor-sharp Mössbauer gamma-ray resonance of iron-57 nuclei, they measured falling photons gaining energy—proving basement clocks truly tick slower than attic clocks."
+        - text: "In October 1971, <strong>Joseph Hafele and Richard Keating</strong> put Einstein onto commercial airliners. Flying four portable caesium atomic clocks eastward and westward around the globe, they measured eastbound clocks returning 59 nanoseconds younger (orbital speed beat altitude) and westbound clocks 273 nanoseconds older—matching General plus Special Relativity."
+      right:
+        - subhead: "From Stairwells to Event Horizons"
+          text: "Only weeks after Einstein published General Relativity, German astrophysicist <strong>Karl Schwarzschild</strong>—calculating under artillery fire on the Russian front in early 1916—found the exact spacetime geometry outside a spherical mass <em>M</em>. His law governs both Earth’s gentle field and the abyss of a black hole."
+        - text: "As radial distance <em>r</em> shrinks toward the critical <strong>Schwarzschild radius</strong> <em>r</em><sub>s</sub> = 2<em>GM</em>/<em>c</em><sup>2</sup>, clocks run ever slower compared to distant space—asymptotically freezing right at the event horizon, while near Earth’s surface the exact formula reduces to a tiny, uniform shift of 1.09 × 10<sup>−16</sup> per meter of elevation."
+    linen_band:
+      kicker: "Under the Hood • Schwarzschild & Weak-Field Gravitational Time Dilation"
+      prose: "Outside a non-rotating mass <em>M</em>, proper time <span style='font-family:BookSans,sans-serif;'>Δτ</span> at radius <em>r</em> slows relative to distant time <span style='font-family:BookSans,sans-serif;'>Δt</span> by Schwarzschild’s square-root factor. Near Earth’s surface (<em>g</em> &approx; 9.81 m/s<sup>2</sup>), this yields a clean linear shift per meter of height."
+      cite: "Refs: K. Schwarzschild (1916); R. V. Pound & G. A. Rebka (1960), PRL 4; J. C. Hafele & R. E. Keating (1972), Science 177."
+      math_lines:
+        - "<span class='m-accent'>Schwarzschild:</span> <span style='font-family:BookSans,sans-serif;'>Δτ</span> = <span style='font-family:BookSans,sans-serif;'>Δ</span>t&middot;&radic;(1 &minus; r<sub>s</sub>/r), r<sub>s</sub> = 2GM/c<sup>2</sup>"
+        - "<span class='m-accent'>Weak Field:</span> &nbsp;&nbsp;&nbsp;<span style='font-family:BookSans,sans-serif;'>Δ</span>f/f &approx; g<span style='font-family:BookSans,sans-serif;'>Δ</span>h/c<sup>2</sup> &approx; 1.09&times;10<sup>&minus;16</sup>/m"
+        - "<span class='m-accent'>Harvard 22.5 m:</span> <span style='font-family:BookSans,sans-serif;'>Δ</span>f/f &approx; 2.46&times;10<sup>&minus;15</sup> (1959)"
+    full_table:
+      title: "Landmark Empirical Confirmations of Gravitational Time Dilation"
+      headers:
+        - "Experiment &amp; Year"
+        - "Elevation / Regime"
+        - "Relativistic Prediction"
+        - "Measured Verification"
+      rows:
+        - ["Pound–Rebka (1959)", "22.5 m (Jefferson Tower)", "Δf/f = 2.46 × 10<sup>−15</sup>", "Matched within 10% (1% by 1964)"]
+        - ["Hafele–Keating (1971)", "~10 km (Commercial jets)", "−40 ns (East) / +275 ns (West)", "−59 ± 10 ns (E) / +273 ± 7 ns (W)"]
+        - ["Gravity Probe A (1976)", "10,000 km (H-maser rocket)", "Δf/f ≈ 4.5 × 10<sup>−10</sup>", "Confirmed GR to 0.007% (70 ppm)"]
+        - ["GPS Network (1978–)", "20,200 km (MEO orbit)", "+38.7 µs/day net speedup", "Daily global navigation verification"]
+        - ["JILA Sr-87 Lattice (2022–25)", "1 mm (Trapped atom cloud)", "Δf/f ≈ 1.09 × 10<sup>−19</sup>", "Resolved directly across 1 millimeter"]
+    footer_label: "CHAPTER 14 • EXPERIMENTAL TESTS OF CURVED TIME"
+
+  # =========================================================================
+  # CHAPTER 14 PAGE 3: SECTION 14.2 — GPS BUDGET & EARTH'S YOUNGER CORE
+  # =========================================================================
+  - id: ch14-gps-budget
+    type: editorial_spread
+    theme: theme-p4
+    vernier:
+      pos: 0.29
+      label: "2.5 YR • CORE"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "14.2 • GPS & PLANETARY CORES"
+    kicker: "Section 14.2"
+    title: "Einstein Inside Your Pocket &amp; Inside the Earth"
+    lead: "Why smartphone maps depend on both halves of relativity every single microsecond—and why our planet’s iron core is two and a half years younger than its crust."
+    cols:
+      left:
+        - dropcap: true
+          text: "Every time your phone pinpoints your car on a highway, it performs a real-time experiment in curved spacetime. The Global Positioning System relies on atomic clocks orbiting <strong>20,200 kilometers</strong> overhead at <strong>3.87 km/s</strong>, triangulating your location from nanosecond differences in radio arrival times. Because those satellites sit far higher in Earth’s gravity well than you do, General Relativity speeds their clocks up by <strong>+45.9 µs every day</strong>. Simultaneously, their brisk orbital motion invokes Special Relativity, slowing them by <strong>−7.2 µs per day</strong>."
+        - text: "Combine the two rivals and GPS clocks race ahead of ground clocks by a net <strong>+38.7 µs/day</strong>. Since radio waves cover ~30 centimeters every nanosecond, omitting Einstein would inject <strong>~11.4 kilometers of navigation error every single day</strong>—turning turn-by-turn directions into nonsense before lunch! Engineers therefore deliberately detune satellite oscillators slightly slower before launch so weaker gravity elevates them straight into terrestrial sync."
+      right:
+        - text: "The same gravitational bending hides silently beneath your boots. During a famous 1962 lecture at Caltech, physicist Richard Feynman remarked offhand that because Earth’s center sits deeper in gravity than its surface, Earth’s core must be “a day or two” younger than its crust. Textbooks repeated his charming estimate verbatim for half a century."
+        - text: "In 2016, Danish physicist <strong>Ulrik Uggerhøj</strong> and colleagues Rune Mikkelsen and Jan Faye actually ran the calculation using Earth’s realistic dense iron-core profile across our planet’s 4.54-billion-year lifespan—and discovered Feynman had missed by a factor of five hundred. Because gravity deepens dramatically inside a dense core, <strong>Earth’s inner core is ~2.5 years younger than its surface</strong>. Apply the same geometry to our star, and the crushing core of the Sun turns out to be <strong>~40,000 years younger</strong> than its glowing photosphere."
+    svg_bottom: ch14_gps_earth_core
+    footer_label: "CHAPTER 14 • GPS BUDGET & PLANETARY CORES"
+
+  # =========================================================================
+  # CHAPTER 14 PAGE 4: SECTION 14.3 — HEAD VS FEET, JILA 1 MM & LUNAR TIME
+  # =========================================================================
+  - id: ch14-earth-core
+    type: editorial_spread
+    theme: theme-p4
+    vernier:
+      pos: 0.22
+      label: "1 MM • JILA SR-87"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "14.3 • MILLIMETER REDSHIFT"
+    kicker: "Section 14.3"
+    title: "Your Head Ages Faster Than Your Feet"
+    lead: "Optical lattice clocks now measure curved spacetime across a single millimeter—turning precision horology into an instrument for weighing oceans, volcanoes, and the Moon."
+    cols:
+      left:
+        - subhead: "A Millimeter of Curved Spacetime"
+          dropcap: true
+          text: "For decades, demonstrating Einstein’s gravitational redshift required tall towers, jetliners, or orbiting satellites. In 2022—and refined to unprecedented sharpness through 2024–2025—<strong>Jun Ye</strong>, Tobias Bothwell, Colin Kennedy, and colleagues at JILA in Boulder, Colorado shrank the experiment to the thickness of a coin. Imaging roughly 100,000 ultracold Strontium-87 atoms suspended inside a single vertical laser lattice, they directly watched time tick measurably faster at the top of the atomic cloud than <strong>one millimeter</strong> lower down."
+        - text: "That stunning precision confirms an everyday wonder featured in the 2026 Royal Institution Christmas Lectures: across the roughly two-meter elevation separating your skull from your shoes, your head genuinely ages faster than your feet—pulling ahead by a few hundred nanoseconds (~10<sup>−7</sup> seconds) over an eighty-year human life."
+      right:
+        - subhead: "Relativistic Geodesy & Lunar Time"
+          text: "When clocks become sensitive to millimeters of altitude, timekeeping transforms into a radical new earth science called <strong>relativistic geodesy</strong>. Linking portable optical lattice clocks through continental fiber-optic networks lets geophysicists detect centimeter changes in global sea-level rise, post-glacial land rebound, or swelling magma chambers beneath active volcanoes—simply by listening to subtle shifts in the tempo of time."
+        - text: "Nor does curved time stop at Earth’s atmosphere. Because the Moon’s surface sits in a far shallower gravitational well, lunar clocks gain roughly <strong>+56 microseconds every day</strong> over terrestrial standards—nearly half again larger than the GPS offset. Recognizing an imminent era of lunar bases and orbital relays, the 28th CGPM in October 2026 formally mandated BIPM to establish <strong>Coordinated Lunar Time</strong>, proving Einstein’s curved fourth dimension has graduated from theoretical marvel to off-world civil infrastructure."
+    linen_band:
+      brass: true
+      kicker: "Under the Hood • Where Chapter 3’s Horology Meets Chapter 14’s Gravity"
+      prose: "Chapter 3 traced how Strontium-87 optical lattice clocks pushed precision to <strong>8.1 &times; 10<sup>&minus;19</sup></strong> (losing under a second across three cosmic lifetimes). Reaching that threshold triggered a profound metrological irony: once a clock resolves 1 millimeter of gravitational shift, <strong>there is no longer a single uniform “Earth Time” at all</strong>. Defining global UTC today requires anchoring every national laboratory’s atomic ensemble to a shared gravitational equipotential surface—the terrestrial geoid—where curved spacetime ticks in harmony."
+      cite: "Refs: T. Bothwell, C. J. Kennedy, J. Ye et al. (2022), Nature 602, 420–424; U. I. Uggerhøj et al. (2016), Eur. J. Phys. 37; 28th CGPM (Oct 2026)."
+    xrefs:
+      - kicker: "Revisit Part I"
+        target: ch03
+        title: "Optical Lattice &amp; Nuclear Clocks"
+        desc: "Inspect the 429-THz Strontium-87 laser cage that made millimeter redshift measurable."
+      - kicker: "Ahead in Part VI"
+        target: ch18
+        title: "One-Way Tickets to the Future"
+        desc: "Scale gravitational time dilation from Earth’s core to maximally spinning black holes."
+      - kicker: "Turn the Page →"
+        target: reflect-4
+        title: "Pause &amp; Reflect IV"
+        desc: "If every moment coexists in four-dimensional spacetime, where does felt flow live?"
+    footer_label: "CHAPTER 14 • HEAD VS. FEET & RELATIVISTIC GEODESY"

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-label="Annotated anatomical callouts of John Harrison's H4 marine chronometer movement">
+<circle cx="392" cy="240" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="392" cy="240" r="2.6" fill="#FBF9F4"/>
+<polyline points="392,240 260,140 224,140" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="216" y="136" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">JEWELED BALANCE &amp; COCK</text>
+<text x="216" y="152" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Diamond-pallet escapement &amp; ruby</text>
+<text x="216" y="166" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">endstones beating 5× every second</text>
+<circle cx="386" cy="368" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="386" cy="368" r="2.6" fill="#FBF9F4"/>
+<polyline points="386,368 260,336 224,336" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="216" y="332" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">STEEL-CHAIN FUSEE</text>
+<text x="216" y="348" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Conical pulley equalizes mainspring</text>
+<text x="216" y="362" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">torque across a 30-hour sea wind</text>
+<circle cx="442" cy="434" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="442" cy="434" r="2.6" fill="#FBF9F4"/>
+<polyline points="442,434 282,500 224,500" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="216" y="496" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">BIMETALLIC CURB</text>
+<text x="216" y="512" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Riveted brass-and-steel strip trims</text>
+<text x="216" y="526" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">spring length across heat &amp; frost</text>
+<circle cx="470" cy="214" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="470" cy="214" r="2.6" fill="#FBF9F4"/>
+<polyline points="470,214 628,140 666,140" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="674" y="136" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">RUBY PIVOT BEARINGS</text>
+<text x="674" y="152" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Frictionless jewel holes eliminate</text>
+<text x="674" y="166" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">thickening oils on ocean voyages</text>
+<circle cx="528" cy="290" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="528" cy="290" r="2.6" fill="#FBF9F4"/>
+<polyline points="528,290 636,318 666,318" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="674" y="314" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">REMONTOIRE GEAR TRAIN</text>
+<text x="674" y="330" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Constant-force rewind every 7.5 s</text>
+<text x="674" y="344" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">shields balance from gear drag</text>
+<circle cx="520" cy="396" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="520" cy="396" r="2.6" fill="#FBF9F4"/>
+<polyline points="520,396 636,492 666,492" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="674" y="488" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">13 CM SEA-WATCH CASE</text>
+<text x="674" y="504" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Lost only 5.1 s over 81 days to</text>
+<text x="674" y="518" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">Jamaica—1.25 nautical miles error</text>
+</svg>

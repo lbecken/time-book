@@ -1,0 +1,77 @@
+pages:
+  - id: cover
+    type: cover
+    plate: cover
+    plate_alt: "Antique brass astronomical armillary sphere suspended across deep starlight and the Milky Way"
+    kicker: "A Visual &amp; Scientific Atlas of Time"
+    title: "The Unstoppable<br/>River"
+    subtitle: "From the First Fraction of a Second to the Edge of Eternity"
+    edition_line: "Complete Illustrated Edition • Seven Parts, Twenty-Three Chapters"
+    spec_line: "Grand Folio Monograph • 245 × 295 mm"
+
+  - id: epigraph
+    type: epigraph_key
+    running_right: "COMPLETE ILLUSTRATED EDITION"
+    quote: "“What then is time? Provided that no one asks me, I know. If I want to explain it to an inquirer, I do not know.”"
+    cite: "— Augustine of Hippo, Confessions, Book XI (c. 397 CE)"
+    guide_cols:
+      - head: "The Observatory Vernier"
+        body: "Along the outer margin of every editorial page runs a vertical hairline vernier modeled after the engraved meridian arcs of historic observatories. Its ticks span 152 orders of magnitude—from the Planck instant (10<sup>&minus;44</sup> s) at top to the evaporation of the last black holes (10<sup>100</sup> yr) at foot. A single brass diamond marks the exact timescale of the spread in your hands."
+      - head: "Three Interwoven Layers"
+        body: "This atlas reads at three complementary depths: a lucid visual narrative anchored by museum specimens and borderless data graphics; flat linen-tinted <em>Under the Hood</em> bands presenting exact equations and primary literature; and nocturnal <em>Pause &amp; Reflect</em> interludes placing physics in dialogue with philosophy, literature, and <em>The Urantia Book</em>."
+
+  - id: contents
+    type: contents
+
+  - id: prologue
+    type: chapter_hero
+    vernier:
+      pos: 0.29
+      label: "1 S • THE PRESENT"
+    running_left: "PROLOGUE • THE UNSTOPPABLE RIVER"
+    running_right: "ON STANDING INSIDE A RIVER"
+    ch_num: "00"
+    title: "On Standing Inside<br/>a River"
+    deck: "Inspired by the Royal Institution’s 2026 Christmas Lectures, About Time, this atlas follows humanity’s most intimate mystery from bone tallies and optical lattices to curved spacetime, entropy, and eternity."
+    left_paragraphs:
+      - "Every breath you draw crosses a boundary that no telescope can photograph and no scalpel can isolate. Space can be paced out in meters and revisited at will; time carries us strictly one way, like a current felt only against our ankles. When Professor <strong>Jim Al-Khalili</strong> stepped into the historic lecture theatre of London’s Royal Institution in December 2026 for the Christmas Lectures <em>About Time</em>, he opened with the same vertigo Augustine confessed sixteen centuries ago: we live immersed in time, yet the instant we ask what it is made of, our everyday intuition cracks apart."
+      - "Science has answered that riddle not with a single definition, but with a prism. Measured by horologists, time is a counted oscillation—now sliced so finely by optical lattice and nuclear clocks that a millimeter’s change in altitude alters its beat. Measured by geologists and cosmologists, it is a 13.787-billion-year canyon in which all recorded civilization occupies barely twelve cosmic seconds. Measured inside living skulls, it stretches during terror, dissolves during absorption, and ticks at different frame rates for a housefly and a sea turtle."
+    pullquote:
+      text: "“No person ever steps in the same river twice, for it is not the same river and they are not the same person.”"
+      cite: "— Heraclitus of Ephesus (c. 500 BCE), echoed in Carlo Rovelli’s The Order of Time"
+    right_paragraphs:
+      - "Across seven Parts and twenty-three chapters, this book walks outward from the oldest sundials to the edges of physics—relativity’s 4D block, Boltzmann’s arrow of entropy, quantum entanglement, and time travel—before returning home to the deepest human question of all: what happens to meaning, memory, and love inside a finite life of four thousand weeks, or inside a semi-infinite one that never ends?"
+    metrics:
+      - value: "152 Orders"
+        label: "Full logarithmic ladder from Planck time (10<sup>&minus;44</sup> s) to Dark Era (10<sup>100</sup> yr)"
+        gold: false
+      - value: "5,000+ yr"
+        label: "Human horology from solstice monoliths to 2026 Thorium-229 nuclear clocks"
+        gold: true
+      - value: "13.787 Gyr"
+        label: "Age of the observable universe (±0.020 Gyr, Planck mission)"
+        gold: false
+      - value: "4,000 weeks"
+        label: "Approximate span of a single eighty-year mortal human lifespan"
+        gold: true
+    footer_label: "PROLOGUE • ON STANDING INSIDE A RIVER"
+
+  - id: prologue-atlas
+    type: visual_atlas
+    vernier:
+      pos: 0.29
+      label: "FIVE FACES • ATLAS"
+    running_left: "PROLOGUE • CONCEPTUAL ARCHITECTURE"
+    running_right: "THE FIVE FACES OF TIME"
+    kicker: "Prologue Visual Atlas"
+    title: "The Five Faces of Time"
+    key_html: "<strong>7 Parts</strong> &bull; 23 Chapters<br/>Physics &bull; Biology &bull; Philosophy"
+    svg_main: p0_five_faces
+    bottom_notes:
+      - head: "Why Time Has Many Faces"
+        body: "What everyday speech calls “time” braids five distinct physical and cognitive phenomena: counted periodicity (clocks), cosmic duration (scale), neural anticipation (felt mind), geometric interval (spacetime), and thermodynamic irreversibility (the arrow)."
+      - head: "The Unifying Paradox"
+        body: "Fundamental microscopic laws treat past and future almost identically, yet living beings remember only yesterdays. Reconciling timeless equations with lived flow remains one of the defining unfinished quests of twenty-first-century physics."
+      - head: "How This Atlas Unfolds"
+        body: "We begin with tangible instruments in Part I, widen to cosmic scale in Part II, turn inward to living clocks in Part III, bend the fabric in Parts IV–VI, and synthesize all five faces inside Part VII’s semi-infinite thought experiment."
+    footer_label: "PROLOGUE ATLAS • THE FIVE FACES OF TIME"

@@ -1,0 +1,178 @@
+pages:
+  # =========================================================================
+  # CHAPTER 12 PAGE 1: MONUMENTAL CHAPTER HERO
+  # =========================================================================
+  - id: ch12
+    type: chapter_hero
+    theme: theme-p4
+    vernier:
+      pos: 0.26
+      label: "2.2 µs • MUONS"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "CHAPTER 12"
+    ch_num: "12"
+    title: "Shattering<br/>Absolute Time"
+    deck: "How a stubborn mismatch between Newtonian mechanics and the constant speed of light forced a twenty-six-year-old patent clerk to dismantle the cosmic master clock."
+    left_paragraphs:
+      - "In 1687, Isaac Newton laid down the silent axiom that governed science for two centuries: time is a uniform, empty river flowing at the same rate everywhere in creation, indifferent to planets, clocks, or motion. A generation later, in his celebrated 1715–1716 letters with Samuel Clarke, <strong>Gottfried Wilhelm Leibniz</strong> protested that empty time without events makes no sense—time, he argued, is merely the <em>relational</em> order of successive happenings. Yet Newton’s towering physics swept the field, and his universal master clock ruled unchallenged."
+      - "The first cracks appeared not in astronomy, but in electricity and magnetism. In the 1860s, <strong>James Clerk Maxwell</strong> united light with electromagnetic waves and discovered that his equations predicted one fixed vacuum speed, <em>c</em> = 299,792,458 meters per second—with no mention of who was measuring it. Physicists assumed light drifted through an invisible <em>luminiferous aether</em>. Yet in 1887, Albert Michelson and Edward Morley built an exquisite optical interferometer in Cleveland and found zero trace of any aether wind as Earth hurtled round the Sun."
+    pullquote:
+      text: "“Absolute, true, and mathematical time, of itself, and from its own nature, flows equably without relation to anything external.”"
+      cite: "— Isaac Newton, Philosophiæ Naturalis Principia Mathematica (1687)"
+    right_paragraphs:
+      - "In June 1905—his legendary <em>annus mirabilis</em> in Bern—<strong>Albert Einstein</strong> cut cleanly through the knot. Rather than inventing complicated distortions to rescue the aether, he elevated two simple principles to universal law: the rules of physics look identical in every steady frame of motion, and the vacuum speed of light <em>c</em> is the exact same number for every observer, whether standing still or racing beside a beam. Follow that premise honestly, and Newton’s master clock shatters on the floor: if light refuses to change its speed, then <strong>time itself must slow down</strong>."
+    metrics:
+      - value: "299,792 km/s"
+        label: "Exact vacuum speed of light c, invariant for every inertial observer"
+        gold: false
+      - value: "1905 CE"
+        label: "Einstein’s annus mirabilis paper introducing Special Relativity"
+        gold: false
+      - value: "γ = 10"
+        label: "Lorentz time-dilation factor for cosmic-ray muons plunging at 0.995c"
+        gold: true
+      - value: "2.2 µs"
+        label: "Rest mean lifetime of a muon—stretched tenfold to reach Earth’s sea level"
+        gold: true
+    footer_label: "CHAPTER 12 • SHATTERING ABSOLUTE TIME"
+
+  # =========================================================================
+  # CHAPTER 12 PAGE 2: SECTION 12.1 — LIGHT CLOCK & LORENTZ FACTOR
+  # =========================================================================
+  - id: ch12-lightclock
+    type: editorial_spread
+    theme: theme-p4
+    vernier:
+      pos: 0.23
+      label: "c = 3×10⁸ m/s"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "12.1 • THE LIGHT CLOCK"
+    kicker: "Section 12.1"
+    title: "The Light Clock &amp; the Lorentz Factor"
+    lead: "How a single photon bouncing between two parallel mirrors derives relativistic time dilation using nothing more than Pythagoras’s theorem."
+    cols:
+      left:
+        - dropcap: true
+          text: "To see why constant light speed bends time, build the simplest conceivable timepiece: two parallel mirrors separated by a vertical height <em>L</em>, with a single pulse of light ricocheting up and down between them. Every round trip registers one tick. Sitting peacefully beside the apparatus in its rest frame, you watch the photon trace a straight vertical line of length 2<em>L</em>, defining the clock’s <strong>proper time</strong> interval Δτ = 2<em>L</em>/<em>c</em>."
+      right:
+        - text: "Now mount that exact clock aboard a railcar gliding past you at steady horizontal speed <em>v</em>. From the platform, the mirrors drift sideways while the photon is in flight, forcing the beam along a longer diagonal sawtooth path. Because Einstein’s second postulate forbids light from speeding up to compensate, the photon still moves at exact speed <em>c</em>—so it must take <em>longer</em> to complete each tick. Every physical process aboard the railcar—quartz vibrations, heartbeats, radioactive decays—must slow in lockstep, or passengers could tell they were moving without looking outside."
+    linen_band:
+      kicker: "Under the Hood • Deriving Time Dilation From Pythagoras"
+      prose: "During one moving tick of platform duration <strong>&Delta;t</strong>, the light pulse ascends along a diagonal hypotenuse of length <em>c&Delta;t</em>/2 while the mirror advances horizontally by <em>v&Delta;t</em>/2 across fixed vertical height <em>L</em> = <em>c&Delta;&tau;</em>/2. Applying Pythagoras’s theorem yields the universal <strong>Lorentz factor</strong> <span style='font-family:BookSans,sans-serif;font-weight:600;'>γ</span>—barely differing from 1 at jetliner speeds, yet skyrocketing toward infinity as velocity approaches <em>c</em>."
+      cite: "Refs: A. Einstein (1905), Annalen der Physik 17, 891–921; H. A. Lorentz (1904), Proc. Acad. Sci. Amsterdam 6."
+      math_lines:
+        - "<span class='m-accent'>Pythagoras:</span> &nbsp;(c&middot;<span style='font-family:BookSans,sans-serif;'>Δ</span>t/2)<sup>2</sup> = L<sup>2</sup> + (v&middot;<span style='font-family:BookSans,sans-serif;'>Δ</span>t/2)<sup>2</sup>"
+        - "<span class='m-accent'>Time Dilation:</span> <span style='font-family:BookSans,sans-serif;'>Δ</span>t = <span style='font-family:BookSans,sans-serif;'>γ</span> &middot; <span style='font-family:BookSans,sans-serif;'>Δτ</span> &nbsp;(moving clock slows)"
+        - "<span class='m-accent'>Lorentz Factor:</span> <span style='font-family:BookSans,sans-serif;'>γ</span> = 1 / &radic;(1 &minus; v<sup>2</sup>/c<sup>2</sup>) &ge; 1"
+        - "<span class='m-accent'>Length Contraction:</span> L&prime; = L / <span style='font-family:BookSans,sans-serif;'>γ</span> &nbsp;(along motion axis)"
+    svg_bottom: ch12_lightclock_lorentz
+    footer_label: "CHAPTER 12 • THE LIGHT CLOCK & LORENTZ FACTOR"
+
+  # =========================================================================
+  # CHAPTER 12 PAGE 3: SECTION 12.2 — COSMIC-RAY MUONS & LORENTZ TABLE
+  # =========================================================================
+  - id: ch12-muons
+    type: editorial_spread
+    theme: theme-p4
+    vernier:
+      pos: 0.20
+      label: "2.2 µs • MUONS"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "12.2 • COSMIC-RAY MUONS"
+    kicker: "Section 12.2"
+    title: "Written in Cosmic-Ray Muons"
+    lead: "Every second, fragile subatomic particles born fifteen kilometers overhead survive an impossible plunge to sea level—proving Einstein right in open air."
+    cols:
+      left:
+        - dropcap: true
+          text: "Time dilation is not confined to chalkboard thought experiments; nature runs the test overhead every instant. High-energy cosmic protons slam into nitrogen and oxygen nuclei roughly <strong>15 kilometers</strong> above Earth’s surface, showering downward a rain of heavy cousins of the electron called <strong>muons</strong>. At rest in a laboratory, a muon is profoundly ephemeral: its mean lifetime is just <strong>2.2 microseconds</strong> (a half-life of 1.52 µs) before it decays into an electron and two neutrinos."
+        - text: "Do Newton’s arithmetic and a stark contradiction appears. Even hurtling downward at <strong>0.995<em>c</em></strong>, a muon with 2.2 µs to live should cover barely 660 meters—meaning almost none should ever survive a 15-kilometer dive through the atmosphere. Yet when Bruno Rossi and David Hall carried detectors up Colorado’s Mount Evans in 1941, and when David Frisch and James Smith filmed their classic 1963 Mount Washington experiment, sea-level counters clicked steadily with surviving muons."
+        - text: "Einstein’s Lorentz factor resolves the miracle to decimal precision. At <em>v</em> = 0.995<em>c</em>, the dilation factor reaches <em>γ</em> ~ 10. From our vantage point on the ground, the plunging muon’s internal decay clock ticks ten times slower, stretching its average lifetime from 2.2 µs to <strong>22 µs</strong>—giving it a dilated decay range of 6.6 kilometers so an ample fraction reaches the valley floor intact."
+      right_table:
+        title: "The Lorentz Factor Across Relativistic Speeds"
+        headers:
+          - "Speed v"
+          - "Factor <span style='text-transform:none;'>γ</span>"
+          - "1 Ship Yr"
+          - "Physical Regime"
+        rows:
+          - ["0.10 c", "1.005", "1.005 yr", "Fastest conceptual fusion probe"]
+          - ["0.50 c", "1.155", "1.15 yr", "Relativistic onset (+15.5% lag)"]
+          - ["0.866 c", "2.000", "2.00 yr", "Moving clock runs at half speed"]
+          - ["0.990 c", "7.089", "7.09 yr", "High-energy cosmic rays"]
+          - ["0.995 c", "10.01", "10.0 yr", "Atmospheric muons (15 km → 1.5 km)"]
+          - ["0.999 c", "22.37", "22.4 yr", "Astrophysical black-hole jets"]
+          - ["0.9999 c", "70.71", "70.7 yr", "CERN particle-collider regime"]
+      right:
+        - subhead: "Two Frames, One Undisputed Click"
+          text: "Now ride along beside the falling muon. In its own rest frame, its internal clock feels wholly ordinary—it still decays in an average of 2.2 µs. How then does it reach the detector? Because space contracts by the exact same factor <em>γ</em> ~ 10 along the direction of motion! To the muon, Earth’s 15-kilometer blanket of air rushes upward compressed into a razor-thin <strong>1.5 kilometers</strong>. Earth explains the survival via <em>time dilation</em>; the muon explains it via <em>length contraction</em>. Both observers agree completely on the physical click of the counter."
+    linen_band:
+      brass: true
+      kicker: "Under the Hood • Anatomy of a 0.995c Atmospheric Muon"
+      stats:
+        - val: "15 km"
+          lbl: "Creation altitude in<br/>upper atmosphere"
+          color: "var(--ink)"
+        - val: "0.995 c"
+          lbl: "Typical downward<br/>muon velocity"
+          color: "var(--accent)"
+        - val: "2.2 µs"
+          lbl: "Rest mean lifetime<br/>(660 m classical)"
+          color: "var(--ink)"
+        - val: "22 µs"
+          lbl: "Earth-frame lifetime<br/>(10× time dilation)"
+          color: "var(--brass)"
+        - val: "1.5 km"
+          lbl: "Muon-frame air depth<br/>(10× contraction)"
+          color: "#8E242B"
+    footer_label: "CHAPTER 12 • WRITTEN IN COSMIC-RAY MUONS"
+
+  # =========================================================================
+  # CHAPTER 12 PAGE 4: SECTION 12.3 — NO UNIVERSAL TICK & CROSS-REFERENCES
+  # =========================================================================
+  - id: ch12-symmetry
+    type: editorial_spread
+    theme: theme-p4
+    vernier:
+      pos: 0.28
+      label: "PROPER TIME"
+    running_left: "PART IV • THE FOURTH DIMENSION"
+    running_right: "12.3 • MUTUAL SYMMETRY"
+    kicker: "Section 12.3"
+    title: "No Universal Tick"
+    lead: "Why relativistic time dilation is completely symmetric between steady travelers, how the speed limit c protects causality, and why only proper time is real."
+    cols:
+      left:
+        - subhead: "Mutual Dilation Without Contradiction"
+          dropcap: true
+          text: "First-time readers of relativity often spring a sharp objection: if Alice glides past Bob in deep space at 0.866<em>c</em>, Alice observes Bob’s clock running at half speed—yet by the principle of relativity, Bob has an equal right to regard himself as stationary and measure <em>Alice’s</em> clock running at half speed. How can both clocks run slower than the other without shattering logic?"
+        - text: "The answer unlocks the entire architecture of Part IV: two clocks that pass once and fly apart can only be compared later against distant synchronized partner clocks—and observers in relative motion disagree on which distant clocks are synchronized in the first place. Just as two travelers walking away from each other on a plain each see the other grow smaller in perspective, mutual time dilation is an authentic geometric effect of perspective in four dimensions. Only if one traveler fires thrusters to turn around and reunite—breaking symmetry—does one wristwatch record genuinely fewer elapsed ticks (a puzzle resolved in Chapter 18)."
+      right:
+        - subhead: "The Speed Limit of Causality"
+          text: "Einstein’s constant <em>c</em> is therefore misnamed as merely “the speed of light.” Light travels at <em>c</em> only because photons have zero rest mass; fundamentally, <em>c</em> is the <strong>maximum speed of causality</strong> woven into the fabric of spacetime. Any signal outrunning <em>c</em> would, in some moving observer’s reference frame, arrive <em>before</em> it was sent—shattering the sequence of cause and effect."
+        - pullquote:
+            text: "“There is no single cosmic tempo ticking beneath the universe; every moving watch carries its own private river of time.”"
+            cite: "— Relativistic Principle of Proper Time"
+        - text: "Consequently, asking “how fast is time really flowing?” is as incomplete as asking “how steep is a hill?” without naming which trail you climb. What endures—invariant, physical, and shared by every observer’s calculation—is <strong>proper time</strong> <em>τ</em>: the concrete number of ticks accumulated by a real clock along its own trajectory through spacetime."
+    linen_band:
+      kicker: "Under the Hood • Proper Time Along Any Physical Worldline"
+      prose: "For any traveler moving at variable speed <em>v</em>(<em>t</em>) &lt; <em>c</em> relative to an inertial frame, the elapsed wristwatch reading—<strong>proper time</strong>—is found by summing infinitesimal dilated steps along the journey. Massive bodies always trace timelike paths with positive aging; massless photons ride the exact boundary <em>v</em> = <em>c</em> where proper time never advances at all."
+      cite: "Refs: E. F. Taylor & J. A. Wheeler (1992), Spacetime Physics; A. Einstein (1905), Annalen der Physik 17."
+      math_lines:
+        - "<span class='m-accent'>Proper Time:</span> <span style='font-family:BookSans,sans-serif;'>Δτ</span> = &int; &radic;(1 &minus; v(t)<sup>2</sup>/c<sup>2</sup>) dt"
+        - "<span class='m-accent'>Matter (v &lt; c):</span> <span style='font-family:BookSans,sans-serif;'>Δτ</span> &gt; 0 &nbsp;(timelike aging path)"
+        - "<span class='m-accent'>Light (v = c):</span> &nbsp;<span style='font-family:BookSans,sans-serif;'>Δτ</span> = 0 &nbsp;(zero proper time elapsed)"
+    xrefs:
+      - kicker: "Turn the Page →"
+        target: ch13
+        title: "Spacetime &amp; the Block Universe"
+        desc: "See how Hermann Minkowski united space and time—and dismantled universal “Now.”"
+      - kicker: "Ahead in Part IV"
+        target: ch14
+        title: "Gravity Bends Time"
+        desc: "Watch mass itself curve time, from GPS satellites down to 1-millimeter clocks."
+      - kicker: "Jump to Part VI"
+        target: ch18
+        title: "One-Way Tickets to the Future"
+        desc: "Resolve the Twin Paradox visually and calculate voyages to the Andromeda Galaxy."
+    footer_label: "CHAPTER 12 • NO UNIVERSAL TICK"

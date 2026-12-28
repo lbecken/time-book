@@ -1,0 +1,40 @@
+pages:
+  - id: part-1
+    type: part_plate
+    theme: theme-p1
+    plate: part1_opener
+    plate_alt: "Vertical horological metamorphosis from golden sundial-astrolabe through interlocking brass clock gears and pendulum to red and blue optical lattice laser beams trapping glowing atoms"
+    roman: "I"
+    caption: "<strong>Plate I.0 — Capturing the River.</strong> Five millennia of horology distilled into one vertical ascent: solar shadow-wheels give way to brass clockwork and pendulums, dissolving at last into laser standing waves holding ultracold atoms still enough to split a second into quadrillions."
+    scale_footer: "10<sup>4</sup> s &mdash; 10<sup>&minus;19</sup> s/s"
+
+  - id: part-1-intro
+    type: part_intro
+    theme: theme-p1
+    vernier:
+      pos: 0.29
+      label: "1 S • HOROLOGY"
+    roman: "I"
+    title: "Capturing<br/>the River"
+    subtitle: "How Humanity Learned to Measure Something Invisible"
+    epigraph_quote: "“The clock, not the steam-engine, is the key-machine of the modern industrial age.”"
+    epigraph_cite: "— Lewis Mumford, Technics and Civilization (1934)"
+    intro_paragraphs:
+      - "You cannot bottle a minute or weigh an afternoon on a balance pan. Every clock ever built relies on a single audacious trick: finding a motion in nature that repeats reliably—the sweep of a shadow, the drip of water, the swing of brass, the vibration of quartz, or the quantum hum of an atom—and counting its cycles."
+      - "Part I traces humanity’s five-thousand-year quest to refine that count across twenty orders of magnitude. Along the way, precision timekeeping did far more than tell the hour: it navigated open oceans, synchronized global railways, and by 2026 produced optical and nuclear clocks sensitive enough to weigh Earth’s gravity across a single millimeter."
+    directory:
+      - num: "01"
+        label: "Shadow, Water, and Sky — Ancient Horology, Analemma & Calendars"
+        target: ch01
+      - num: "02"
+        label: "Gears, Pendulums & the Conquest of the Sea — Su Song to Harrison H4"
+        target: ch02
+      - num: "03"
+        label: "Crystals, Atoms, Optical Lattices & Nuclei — Quartz to 2026 Th-229"
+        target: ch03
+      - num: "I"
+        label: "Pause & Reflect I — When We Invented Uniform Time, What Did We Lose?"
+        target: reflect-1
+    svg: p1_ladder_locator
+    svg_title: "Part I Horological Precision Span Across the Cosmic Ladder"
+    footer_label: "CAPTURING THE RIVER"

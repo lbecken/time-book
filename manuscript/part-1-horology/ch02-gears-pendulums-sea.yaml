@@ -1,0 +1,132 @@
+pages:
+  - id: ch02
+    type: chapter_hero
+    theme: theme-p1
+    vernier:
+      pos: 0.29
+      label: "1 S • PENDULUM"
+    running_left: "PART I • CAPTURING THE RIVER"
+    running_right: "CHAPTER 02"
+    ch_num: "02"
+    title: "Gears, Pendulums &amp;<br/>the Conquest of the Sea"
+    deck: "From a twelve-meter Song Dynasty astronomical tower to John Harrison’s sea watch, mechanical escapements tore time loose from the sun—and remade navigation, work, and civilization."
+    left_paragraphs:
+      - "In <strong>1088 CE</strong>, polymath <strong>Su Song</strong> unveiled a twelve-meter water-driven astronomical clocktower in the Song Dynasty capital of Kaifeng. Inside his <em>Cosmic Engine</em>, thirty-six tipping scoop buckets locked onto an ingenious lever-and-detent <strong>escapement</strong> that arrested a great wheel tick by tick—releasing power in discrete beats rather than a continuous rush—while driving a rotating armillary sphere via humanity’s earliest known endless power-transmitting <strong>chain drive</strong>."
+      - "Two centuries later, iron mechanical turret clocks climbed into European cathedral belfries from Milan to <strong>Salisbury Cathedral (1386)</strong>. Driven by heavy falling weights and regulated by a swinging crossbar called a <strong>verge-and-foliot</strong>, these early machines drifted by fifteen minutes a day. Yet they triggered a cultural earthquake: unlike sundials whose twelve daylight hours stretched in summer and shrank in winter, iron gears struck <strong>equal, uniform hours</strong> day and night—whether the sky shone or froze in cloud."
+    pullquote:
+      text: "“Equal hours announced the victory of a new cultural and economic order—the liberation of time from local daylight and seasonal weather.”"
+      cite: "— David S. Landes, Revolution in Time (1983)"
+    right_paragraphs:
+      - "Within four hundred years, that mechanical tick leapt from rough cathedral bells to precision brass pendulums and spring-driven marine chronometers capable of holding time to five seconds across an Atlantic crossing—unlocking global longitude and eventually binding entire continents onto synchronized railway timetables."
+    metrics:
+      - value: "1088 CE"
+        label: "Su Song’s Cosmic Engine in Kaifeng with water escapement &amp; chain drive"
+        gold: false
+      - value: "60× leap"
+        label: "Huygens’ 1656 pendulum cuts daily clock drift from ~15 min to ~15 s"
+        gold: true
+      - value: "5.1 sec"
+        label: "Total drift of Harrison’s H4 over an 81-day Atlantic trial to Jamaica (1761)"
+        gold: false
+      - value: "1884 CE"
+        label: "International Meridian Conference sets Greenwich &amp; 24 global time zones"
+        gold: true
+    footer_label: "CHAPTER 02 • GEARS, PENDULUMS & THE SEA"
+
+  - id: ch02-pendulum
+    type: editorial_spread
+    theme: theme-p1
+    vernier:
+      pos: 0.29
+      label: "1 S • ISOCHRONISM"
+    running_left: "PART I • CAPTURING THE RIVER"
+    running_right: "2.2 • GALILEO, HUYGENS & THE ESCAPEMENT REVOLUTION"
+    kicker: "Section 2.2"
+    title: "Galileo, Huygens &amp; the Escapement Revolution"
+    lead: "Every mechanical clock needs two partners: a steady natural oscillator to keep the beat, and an escapement to nudge it without stealing its rhythm."
+    cols:
+      left:
+        - text: "Medieval verge-and-foliot clocks had no intrinsic beat of their own. Push the crown wheel harder and the foliot swung faster; let cold tallow thicken in the bearings and the cathedral fell behind noon. Legend holds that a nineteen-year-old <strong>Galileo Galilei</strong> spotted the remedy in Pisa’s cathedral around 1583: timing a swinging bronze chandelier against his own pulse, he noticed that wide and narrow arcs took nearly the same duration—<strong>isochronism</strong>."
+      right:
+        - text: "In <strong>1656</strong>, Dutch physicist <strong>Christiaan Huygens</strong> coupled a swinging pendulum to clockwork for the first time, immediately slashing daily error sixtyfold from fifteen minutes to fifteen seconds—and soon to under a single second after English makers introduced the low-arc <strong>anchor escapement</strong> (~1670). For the first time in history, clock dials gained a <strong>minute hand</strong>, and soon afterward a second hand."
+    linen_band:
+      kicker: "Under the Hood • The Pendulum Law &amp; Cycloidal Perfection"
+      prose: "For small angles, a simple pendulum’s full period <strong>T</strong> depends solely on its length <strong>L</strong> and local gravity <strong>g</strong>—never on the bob’s mass. In 1673 (<em>Horologium Oscillatorium</em>), Huygens proved that constraining the suspension thread between curved <strong>cycloidal cheeks</strong> makes the period strictly isochronous even at wide swings. A 0.994 m “seconds pendulum” beats once per half-swing (T = 2 s)—so precisely that pendulum clocks doubled as instruments mapping Earth’s gravity."
+      math_lines:
+        - "<span class='m-accent'>Small-Angle Period:</span> T = 2π &radic;(L / g)"
+        - "<span class='m-accent'>Seconds Pendulum:</span> &nbsp;L = g / π<sup>2</sup> &approx; 0.994 m (T = 2 s)"
+        - "<span class='m-accent'>Precision Leap:</span> &nbsp;&nbsp;&nbsp;&plusmn;900 s/day &rarr; &plusmn;15 s/day (60&times;)"
+      cite: "Refs: C. Huygens, Horologium Oscillatorium (1673); Royal Museums Greenwich Horology Archives."
+    svg_bottom: ch02_escapement_mechanics
+    footer_label: "CHAPTER 02 • GALILEO, HUYGENS & ESCAPEMENTS"
+
+  - id: ch02-harrison
+    type: specimen_dark
+    theme: theme-p1
+    vernier:
+      pos: 0.26
+      label: "5 HZ • HARRISON H4"
+    running_left: "SPECIMEN 2.3 • MARINE HOROLOGY"
+    running_right: "ROYAL MUSEUMS GREENWICH • 1759"
+    kicker: "The Watch That Solved the Oceans"
+    title: "John Harrison’s H4 Marine Chronometer"
+    subtitle: "Unable to swing a pendulum aboard a pitching frigate, a self-taught Yorkshire carpenter miniaturized timekeeping into a 13-centimeter silver sea watch—losing just 5.1 seconds in eighty-one days to Jamaica."
+    plate: ch02_harrison
+    plate_alt: "Macro museum view of an ornate gilt-brass 18th-century marine chronometer movement showing floral-engraved balance cock, steel fusee chain, ruby pivots, and interlocking gear train"
+    svg: ch02_harrison_callouts
+    footnote_left: "<strong>The 1714 Longitude Crisis.</strong> After four Royal Navy warships wrecked off the Isles of Scilly in 1707, Britain’s Parliament offered £20,000 for determining longitude at sea within half a degree. Because Earth turns 15° per hour, every <strong>4 seconds of clock error equals 1 nautical mile</strong> at the equator."
+    footnote_right: "<strong>A Sea Trial Triumphant (1761).</strong> After thirty years building giant sea clocks (H1–H3), Harrison reversed course with his compact H4. Sailing aboard HMS <em>Deptford</em> to Port Royal, Jamaica, H4 ran 5.1 seconds slow—within 1.25 nautical miles, shattering Parliament’s prize requirement twentyfold."
+    footer_label: "SPECIMEN 2.3 • HARRISON H4 MARINE CHRONOMETER"
+
+  - id: ch02-railway
+    type: editorial_spread
+    theme: theme-p1
+    vernier:
+      pos: 0.31
+      label: "24 ZONES • GREENWICH"
+    running_left: "PART I • CAPTURING THE RIVER"
+    running_right: "2.4 • MONASTERIES TO GREENWICH"
+    kicker: "Section 2.4"
+    title: "Monasteries to Greenwich: How Clocks Conquered Society"
+    lead: "Once clocks grew portable and reliable, humanity surrendered local noon to the telegraph wire—wiring the entire planet onto a single master grid."
+    cols:
+      left:
+        - text: "For centuries, every town kept its own sky. Local noon arrived in Bristol eleven minutes after London, and thirty minutes after London in Penzance—an irrelevance at the pace of a stagecoach. Steam locomotives shattered that patchwork overnight. When trains raced westward at sixty miles an hour across conflicting town clocks, missed connections turned into fatal head-on collisions."
+      right:
+        - text: "In <strong>November 1840</strong>, Britain’s <strong>Great Western Railway</strong> ordered every station from Paddington to Bristol to run on London time—creating “Railway Time.” By 1852, electric telegraph pulses carried Royal Observatory Greenwich time across Britain. On <strong>October 13, 1884</strong>, delegates from twenty-five nations met in Washington at the <strong>International Meridian Conference</strong>, anchoring zero longitude at Greenwich and carving Earth into <strong>twenty-four standard time zones</strong>."
+    full_table:
+      title: "Six Milestones in the Social Synchronization of Clock Time"
+      headers:
+        - "Era / Date"
+        - "Institution / System"
+        - "Synchronization Reach"
+        - "How Society Changed"
+      rows:
+        - ["c. 530–1300", "Benedictine Monasteries", "Single abbey &amp; bells", "Seven canonical prayer hours codified strict daily schedules"]
+        - ["1300–1600", "Civic Cathedral Clocks", "Walled market town", "Equal mechanical hours regulated guilds, markets &amp; wages"]
+        - ["1760–1830", "Industrial Factories", "Mill town &amp; whistle", "Time transformed into metered hourly labor rather than task"]
+        - ["Nov 1840", "Great Western Railway", "Regional rail corridor", "First adoption of unified “Railway Time” over local solar noon"]
+        - ["1852–1880", "Greenwich Telegraph", "Nationwide (UK Legal)", "Galvanic pulses &amp; time-balls broadcast Observatory seconds"]
+        - ["Oct 1884", "Meridian Conference", "Planetary (24 Zones)", "Greenwich Prime Meridian (0°) established Universal Day"]
+    linen_band:
+      brass: true
+      kicker: "Under the Hood • Turning Seconds into Longitude"
+      prose: "Earth completes one 360° mean solar rotation every 86,400 seconds—sweeping <strong>15° per hour</strong>, <strong>1° every 4 minutes</strong>, and <strong>1 arcminute (1 nautical mile at the equator) every 4 seconds</strong>. A navigator who notes local solar noon by sextant while reading Greenwich time on a chronometer instantly knows east–west position across trackless ocean."
+      math_lines:
+        - "<span class='m-accent'>Rotation Rate:</span> 360° / 24 h = 15° / hr = 0.25° / min"
+        - "<span class='m-accent'>Longitude:</span> &nbsp;&nbsp;&nbsp;&nbsp;Lon = 15° &times; (t<sub>local noon</sub> &minus; t<sub>GMT</sub>)"
+        - "<span class='m-accent'>H4 1761 Error:</span> 5.1 s &rarr; 0.021° &approx; 1.25 nautical miles"
+    xrefs:
+      - target: ch03
+        kicker: "Next Chapter →"
+        title: "Crystals, Atoms & Nuclei"
+        desc: "How vibrating quartz, caesium beams, strontium lasers, and thorium nuclei left brass gears behind."
+      - target: reflect-1
+        kicker: "Contemplative Pause →"
+        title: "Pause & Reflect I"
+        desc: "When humanity traded breathing solar hours for uniform railway seconds, what did we gain—and lose?"
+      - target: ch14
+        kicker: "Modern Navigation →"
+        title: "Ch. 14: Gravity Bends Time"
+        desc: "How GPS satellites inherit Harrison’s quest—requiring +38.7 µs/day of Einsteinian corrections."
+    footer_label: "CHAPTER 02 • MONASTERIES TO GREENWICH"

@@ -1,0 +1,40 @@
+pages:
+  - id: part-7
+    type: part_plate
+    theme: theme-p7
+    plate: part7_opener
+    plate_alt: "A lone cloaked traveler stepping along a luminous golden river past mossy ruined stone aqueducts beneath ancient trees and glowing celestial orbital rings"
+    roman: "VII"
+    caption: "<strong>The Semi-Infinite Horizon.</strong> A solitary witness walks a golden river past weathered aqueducts beneath turning celestial rings—born at a definite earthly hour yet stepping onward past ruins, forests, and stars without a closing shore."
+    scale_footer: "[t₀, ∞) • THE SEMI-INFINITE RAY"
+
+  - id: part-7-intro
+    type: part_intro
+    theme: theme-p7
+    vernier:
+      pos: 0.90
+      label: "[t₀, ∞)"
+    roman: "VII"
+    title: "The Semi-Infinite<br/>Life"
+    subtitle: "Born at a Definite Moment, Yet Living Forever"
+    epigraph_quote: "“Patience is exercised by those mortals whose time units are short; true maturity transcends patience by a forbearance born of real understanding.”"
+    epigraph_cite: "The Urantia Book • Paper 118:1"
+    intro_paragraphs:
+      - "Across six parts we have chased time outward—through brass escapements and strontium laser lattices, across sixty-five orders of cosmic scale, inside the brain’s circadian pacemaker, down the light cones of Einstein’s spacetime, and to the rim of entropy and causality. Now we turn the telescope back toward the human interior and ask our boldest closing question."
+      - "What would happen to feeling, conscience, memory, and love if a person were born at a real historical hour <strong>t₀</strong>—with parents, childhood, and a native century—yet never died? Drawing on cinema, cognitive neuroscience, analytic philosophy, and <em>The Urantia Book</em>, Part VII traces an unbounded life across six unfolding epochs before returning home to our own four thousand weeks."
+    directory:
+      - num: "21"
+        label: "From Groundhog Day to Unbounded Ascent"
+        target: ch21
+      - num: "22"
+        label: "Six Epochs of an Immortal Mind"
+        target: ch22
+      - num: "23"
+        label: "Epilogue: Why Finitude Makes Us Human"
+        target: ch23
+      - num: "VII"
+        label: "Pause & Reflect VII: Standing Awake Inside the River"
+        target: reflect-7
+    svg: p7_ladder_locator
+    svg_title: "PART VII ON THE 152-ORDER COSMIC TIME LADDER • FROM MORTAL BIRTH t₀ TOWARD INFINITY"
+    footer_label: "THE SEMI-INFINITE LIFE"

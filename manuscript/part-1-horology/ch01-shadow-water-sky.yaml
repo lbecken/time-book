@@ -1,0 +1,146 @@
+pages:
+  - id: ch01
+    type: chapter_hero
+    theme: theme-p1
+    vernier:
+      pos: 0.32
+      label: "10⁴ S • SUNDIAL"
+    running_left: "PART I • CAPTURING THE RIVER"
+    running_right: "CHAPTER 01"
+    ch_num: "01"
+    title: "Shadow, Water,<br/>and Sky"
+    deck: "Long before brass gears existed, our ancestors turned notched bones, winter-solstice corridors, dripping alabaster jars, and the turning stars into humanity’s first calendars and clocks."
+    left_paragraphs:
+      - "Humanity’s earliest surviving timekeepers were neither brass nor stone, but incised bone. Thirty-five thousand years ago in southern Africa, someone carved twenty-nine crisp notches along a baboon fibula—the <strong>Lebombo bone</strong>—closely mirroring the 29.5-day synodic cycle of the Moon; millennia later beside Lake Edward, the <strong>Ishango bone</strong> grouped tallies whose astronomical or arithmetic intent still fascinates scholars. By <strong>3200 BCE</strong>, Neolithic builders in Ireland erected <strong>Newgrange</strong>, aligning a nineteen-meter stone passage so a single beam of winter-solstice dawn pierces the dark chamber for seventeen minutes each December."
+      - "Monumental horizons like Newgrange and <strong>Stonehenge</strong> (~2500 BCE) anchored the turning year, yet daily life demanded finer slices. Around 1500 BCE, Egyptian priests paired portable L-shaped shadow clocks by day with star-sighting plumb lines called <strong>merkhets</strong> by night. When clouds hid the stars, temple astronomer <strong>Amenemhet</strong> crafted the famous <strong>Karnak clepsydra</strong> (~1400 BCE)—a tapered alabaster vessel whose sloped interior kept water pressure nearly uniform as twelve interior columns marked the passing hours of darkness."
+    pullquote:
+      text: "“I made a water-clock of alabaster, so that the king might know the hours of the night in every season of the year.”"
+      cite: "— Inscription of Amenemhet, Royal Astronomer of Amenhotep I (c. 1500 BCE)"
+    right_paragraphs:
+      - "Yet sky clocks carried a quiet stubbornness built straight into celestial mechanics. Daylight stretched in summer and shrank in winter, forcing ancient hours to breathe unevenly with the seasons. Even worse, Earth’s daily spin, the Moon’s monthly circuit, and the Sun’s annual orbit refused to divide evenly into one another—launching a four-thousand-year mathematical struggle between sky, water, and calendar."
+    metrics:
+      - value: "~3200 BCE"
+        label: "Newgrange winter-solstice solar passage aligned in Ireland"
+        gold: false
+      - value: "Base-60"
+        label: "Babylonian sexagesimal system giving 60 minutes & 60 seconds"
+        gold: true
+      - value: "365.2422 d"
+        label: "True tropical solar year between successive spring equinoxes"
+        gold: false
+      - value: "±16 min"
+        label: "Maximum annual divergence between sundial noon and mean clock time"
+        gold: true
+    footer_label: "CHAPTER 01 • SHADOW, WATER, AND SKY"
+
+  - id: ch01-plate
+    type: panorama_narrative
+    theme: theme-p1
+    vernier:
+      pos: 0.37
+      label: "24 HR • SEXAGESIMAL"
+    plate: ch01_horology
+    plate_alt: "Ancient Egyptian temple colonnade showing a carved alabaster clepsydra water clock, a bronze sundial gnomon, and a golden shaft of sunlight piercing from a roof oculus"
+    hero_height: "90mm"
+    object_pos: "center 56%"
+    plate_caption: "<strong>Plate 1.1 — Sun and Water in the Temple Hall.</strong> Egyptian priests combined solar shadow dials by day with tapered alabaster clepsydrae by night, uniting terrestrial flow with the twelve-part rhythm of the sky."
+    kicker: "Section 1.1"
+    title: "Why Sixty Minutes and Twenty-Four Hours?"
+    lead: "Every modern wristwatch preserves a 4,000-year-old treaty between Egyptian astronomy and Babylonian arithmetic."
+    left_blocks:
+      - dropcap: true
+        text: "Why does a circle hold 360 degrees, a day hold 24 hours, and every hour split into 60 minutes of 60 seconds? None of these numbers comes from nature’s decimal preference for ten fingers. They survive as intellectual fossils of two Bronze Age civilizations whose bookkeeping outlived every empire that conquered them."
+      - text: "Ancient Egypt bequeathed us the <strong>twenty-four-hour day</strong>. Priests divided the night sky into thirty-six star groups called <em>decans</em>; during summer nights, twelve decans rose consecutively between dusk and dawn. Mirroring those twelve nocturnal intervals onto ten sunlit hours framed by dawn and twilight yielded twelve hours of day and twelve of night—though their length expanded and contracted with the seasons."
+    right_blocks:
+      - text: "Mesopotamia supplied the subdivisions. Inheriting Sumerian counting around 2000 BCE, <strong>Babylonian astronomers</strong> worked in <strong>sexagesimal (base-60)</strong> fractions. Because 60 splits cleanly into halves, thirds, quarters, fifths, sixths, tenths, and twelfths without messy remainders, Greek astronomer <strong>Ptolemy</strong> adopted Babylonian base-60 fractions in his <em>Almagest</em> (c. 150 CE)."
+      - text: "Translators into Latin later rendered the first sexagesimal division (1/60) as <em>pars minuta prima</em>—the “first small part,” or <strong>minute</strong>—and the second division (1/3,600) as <em>pars minuta secunda</em>, our <strong>second</strong>. Four millennia after cuneiform tablets dried in the Tigris sun, digital quartz watches still count in Babylon."
+    linen_band:
+      kicker: "Under the Hood • Why Sixty Is Arithmetic Gold"
+      prose: "In base-10, dividing a unit into thirds yields an endless decimal (0.333…). Base-60 is a <strong>superior highly composite number</strong>: it has <strong>12 exact divisors</strong> (1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60)—twice as many as 100 despite being smaller. Astronomers could halve, quarter, or trisect angles and hours without fractions ever breaking down."
+      math_lines:
+        - "<span class='m-accent'>12 Divisors:</span> 1,2,3,4,5,6,10,12,15,20,30,60"
+        - "<span class='m-accent'>1 Solar Day:</span> 24 h = 1,440 min = 86,400 s"
+        - "<span class='m-accent'>1 Circle:</span> &nbsp;&nbsp;&nbsp;360° &times; 60&prime; &times; 60&Prime; = 1,296,000&Prime;"
+      cite: "Refs: O. Neugebauer, The Exact Sciences in Antiquity (1957); A. Aveni, Empires of Time (1989)."
+    footer_label: "CHAPTER 01 • WHY SIXTY MINUTES & TWENTY-FOUR HOURS"
+
+  - id: ch01-analemma
+    type: editorial_spread
+    theme: theme-p1
+    vernier:
+      pos: 0.33
+      label: "±16 MIN • ANALEMMA"
+    running_left: "PART I • CAPTURING THE RIVER"
+    running_right: "1.2 • SUNDIALS & THE EQUATION OF TIME"
+    kicker: "Section 1.2"
+    title: "Sundials, the Equation of Time &amp; the Analemma"
+    lead: "Even a perfectly built sundial disagrees with a mechanical clock by up to sixteen minutes—tracing a silent figure-eight across the sky."
+    cols:
+      left:
+        - text: "Stand a brass gnomon parallel to Earth’s rotational axis and its shadow sweeps a crisp solar dial across stone. Yet if you compare true solar noon—the instant the Sun crosses due south—against an accurate wristwatch set to local meridian time, the two almost never coincide. In mid-February the sundial lags <strong>14.2 minutes slow</strong>; by early November it races <strong>16.4 minutes fast</strong>."
+      right:
+        - text: "If you photograph the Sun from the same spot at the exact same clock hour throughout a year, its shifting altitudes and early-or-late arrivals weave an asymmetric figure-eight known as the <strong>celestial analemma</strong>. Only four times each year—around April 15, June 13, September 1, and December 25—does true solar time match the fictional, uniform <strong>mean solar day</strong> kept by our clocks."
+    linen_band:
+      kicker: "Under the Hood • Two Orbital Imperfections Behind the Equation of Time"
+      prose: "The discrepancy—historically called the <strong>Equation of Time</strong> (Apparent Solar &minus; Mean Solar)—arises from two overlapping geometric waves. First, Earth’s orbit is slightly elliptical (eccentricity <em>e</em> = 0.0167): by Kepler’s second law, Earth speeds up near January perihelion and slows near July aphelion, creating a once-yearly &plusmn;7.7 min wave. Second, Earth’s <strong>23.44° axial tilt</strong> (obliquity) projects constant ecliptic speed unevenly onto the celestial equator, adding a twice-yearly &plusmn;9.9 min wave."
+      math_lines:
+        - "<span class='m-accent'>Eccentricity:</span> EoT<sub>ecc</sub> &approx; &minus;7.66 sin(M) min"
+        - "<span class='m-accent'>Obliquity:</span> &nbsp;&nbsp;EoT<sub>obl</sub> &approx; +9.86 sin(2B) min"
+        - "<span class='m-accent'>Total Range:</span> &nbsp;&minus;14.2 m (Feb 11) to +16.4 m (Nov 3)"
+      cite: "Refs: J. Meeus, Astronomical Algorithms (1998); U.S. Naval Observatory Almanac Office."
+    svg_bottom: ch01_analemma_eot
+    footer_label: "CHAPTER 01 • EQUATION OF TIME & ANALEMMA"
+
+  - id: ch01-calendars
+    type: editorial_spread
+    theme: theme-p1
+    vernier:
+      pos: 0.34
+      label: "365.2422 D • CALENDARS"
+    running_left: "PART I • CAPTURING THE RIVER"
+    running_right: "1.3 • SUN VS. MOON & CALENDAR REFORMS"
+    kicker: "Section 1.3"
+    title: "Sun vs. Moon &amp; the Architecture of Calendars"
+    lead: "No whole number of days fits a lunar month, and no whole number of lunar months fits a solar year—forcing civilizations to invent leap days."
+    cols:
+      left:
+        - text: "Every agrarian society faced an unforgiving cosmic mismatch. Twelve lunar months (12 &times; 29.5306 days) total just <strong>354.37 days</strong>—falling nearly eleven days short of the seasons every single year. Strictly lunar calendars, such as the Islamic Hijri year, gracefully drift backward through winter and summer over thirty-three years; lunisolar calendars like the Babylonian, Hebrew, and traditional Chinese systems periodically insert an entire thirteenth “intercalary” month (the nineteen-year <strong>Metonic cycle</strong>) to pin festivals back to harvest and spring."
+      right:
+        - text: "Egypt abandoned the Moon for civic bookkeeping, adopting a crisp 365-day year that crept out of sync by one full day every four years. In <strong>46 BCE</strong>, guided by Alexandrian astronomer Sosigenes, Julius Caesar instituted the <strong>Julian calendar</strong>, adding a leap day every fourth year (365.25 days). Yet even that eleven-minute annual excess accumulated into ten full lost days by the sixteenth century—prompting <strong>Pope Gregory XIII</strong> and astronomer <strong>Aloysius Lilius</strong> in October 1582 to skip ten dates outright and refine the leap rule for millennia."
+    full_table:
+      title: "Six Great Calendrical Solutions Compared Against the True Tropical Year"
+      headers:
+        - "Calendar System"
+        - "Era / Origin"
+        - "Mean Year Length"
+        - "Annual Drift"
+        - "Key Structural Innovation"
+      rows:
+        - ["Babylonian", "~500 BCE", "365.2468 d (avg)", "~6.6 min/yr", "19-year Metonic lunisolar cycle (7 leap months)"]
+        - ["Egyptian Civil", "~2700 BCE", "365.0000 d", "−5 h 49 m/yr", "12 × 30-day months + 5 epagomenal festival days"]
+        - ["Mayan Haab / Long", "~300 BCE+", "365 d / 360-d tun", "Tracked separately", "Interlocking 260-day Tzolk’in + continuous day count"]
+        - ["Julian Reform", "46 BCE", "365.2500 d", "+11 min 14 s/yr", "1 leap day every 4 years (1 day drift in 128 yr)"]
+        - ["Gregorian Reform", "1582 CE", "365.2425 d", "+26.8 s/yr", "Skip century leap years unless divisible by 400"]
+        - ["Tropical Year", "Modern Astro.", "365.24219 d", "Reference (0)", "True equinox-to-equinox solar orbital return"]
+    linen_band:
+      brass: true
+      kicker: "Under the Hood • Tropical Year Arithmetic & Leap-Year Convergence"
+      prose: "The Gregorian calendar skips three leap days every four centuries (1700, 1800, 1900 are common years; 2000 is leap), delivering 97 leap days per 400 years. Its mean length of <strong>365.2425 days</strong> overshoots the true tropical year (<strong>365.24219 days</strong>) by barely <strong>26.8 seconds per year</strong>—requiring roughly <strong>3,300 years</strong> to drift by a single day."
+      math_lines:
+        - "<span class='m-accent'>Gregorian Mean:</span> 365 + 97 / 400 = 365.24250 d"
+        - "<span class='m-accent'>Tropical Year:</span> &nbsp;365 d 5 h 48 m 45 s = 365.24219 d"
+        - "<span class='m-accent'>Residual Error:</span> +0.00031 d/yr &approx; 1 day / 3,230 yr"
+    xrefs:
+      - target: ch02
+        kicker: "Next Chapter →"
+        title: "Gears, Pendulums & the Sea"
+        desc: "How Su Song, medieval cathedrals, Huygens, and Harrison replaced sky shadows with oscillating machines."
+      - target: ch03
+        kicker: "Jump Ahead →"
+        title: "Optical Lattices & 2026 Clocks"
+        desc: "Why modern atomic timekeeping finally detached the second from Earth’s wobbling spin—and ended leap seconds."
+      - target: part-2
+        kicker: "Wider Scale →"
+        title: "Part II: The Grand Scale"
+        desc: "Zoom outward from 365-day calendars to the 13.787-billion-year Cosmic Calendar."
+    footer_label: "CHAPTER 01 • SUN VS. MOON & CALENDARS"

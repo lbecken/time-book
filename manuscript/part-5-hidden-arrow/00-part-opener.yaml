@@ -1,0 +1,40 @@
+pages:
+  - id: part-5
+    type: part_plate
+    theme: theme-p5
+    plate: part5_opener
+    plate_alt: "Luminous golden geometric crystal shattering into drifting carmine clouds and expanding ripples of entropy across dark cosmic space"
+    roman: "V"
+    caption: "<strong>Plate V — The Shattering of Symmetry.</strong> From a single pristine crystalline state, matter disperses into swirling ripples and incandescent dust. Although every microscopic collision obeys time-reversible laws, the universe as a whole travels decisively down a one-way slope of rising entropy."
+    scale_footer: "ΔS ≥ 0 • ENTROPY & QUANTUM"
+
+  - id: part-5-intro
+    type: part_intro
+    theme: theme-p5
+    vernier:
+      pos: 0.40
+      label: "13.8 GYR"
+    roman: "V"
+    title: "The Hidden<br/>Arrow"
+    subtitle: "Entropy, the Big Bang, and the Quantum Realm"
+    epigraph_quote: "“Let us draw an arrow arbitrarily. If as we follow it we find more and more of the random element in the state of the world, then the arrow points towards the future. This one-way property of time has no analogue in space.”"
+    epigraph_cite: "Sir Arthur Eddington — The Nature of the Physical World (1927)"
+    intro_paragraphs:
+      - "Einstein’s spacetime unified space and time into a single four-dimensional geometry, yet it left an astonishing riddle untouched: <strong>why does time point one way?</strong> Every fundamental equation of mechanics, electromagnetism, relativity, and wave mechanics works seamlessly in reverse. Watch a film of two colliding billiard balls backward and no physical law protests; watch a shattered teacup reassemble itself and leap onto a table, and the entire universe shouts impossible."
+      - "In Part V we trace this <strong>hidden arrow of time</strong> across three interlocking scales. First we follow Ludwig Boltzmann and the Past Hypothesis back to the uncannily smooth Big Bang 13.8 billion years ago. Next we map how seven distinct physical and mental arrows interlock—and how living organisms surf entropy’s downhill tide. Finally we descend into quantum decoherence, opposing quantum arrows, and quantum gravity, where time itself threatens to vanish from the equations."
+    directory:
+      - num: "15"
+        label: "The Paradox of Irreversibility"
+        target: ch15
+      - num: "16"
+        label: "The Seven Arrows of Time"
+        target: ch16
+      - num: "17"
+        label: "Time in the Quantum Realm and Quantum Gravity"
+        target: ch17
+      - num: "P·V"
+        label: "Pause & Reflect V — Without Entropy, Nothing Could Be Remembered or Loved"
+        target: reflect-5
+    svg: p5_ladder_locator
+    svg_title: "Cosmic Time Scale Locator — Part V (Planck Quantum Scale to the Big Bang)"
+    footer_label: "THE HIDDEN ARROW"

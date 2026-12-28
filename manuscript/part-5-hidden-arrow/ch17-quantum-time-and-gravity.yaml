@@ -1,0 +1,171 @@
+pages:
+  - id: ch17
+    type: chapter_hero
+    theme: theme-p5
+    vernier:
+      pos: 0.04
+      label: "PLANCK"
+    running_left: "PART V  •  THE HIDDEN ARROW"
+    running_right: "CHAPTER 17"
+    ch_num: "17"
+    title: "Time in the Quantum Realm<br/>and Quantum Gravity"
+    deck: "In quantum mechanics, time stands outside as an untouchable clock; in General Relativity, it bends with matter—fuse the two, and time vanishes altogether."
+    left_paragraphs:
+      - "Every measurable property in quantum mechanics—position, momentum, spin, energy—is represented by a mathematical machine called a <strong>Hermitian operator</strong>, allowing particles to dwell in blurred superpositions of two places or two energies at once. Yet time refuses to join the club. In <strong>1933</strong>, Austrian theorist <strong>Wolfgang Pauli</strong> proved a stark theorem: because any physical system must possess a lowest ground-state energy rather than falling infinitely downward, no self-adjoint “time operator” can exist."
+      - "Instead, time enters the Schrödinger equation as a classical background parameter <em>t</em>—read off an external laboratory wall clock rather than measured on the particle itself. Even Heisenberg’s celebrated energy–time uncertainty relation, <strong>&Delta;<em>E</em> &Delta;<em>t</em> &ge; ħ/2</strong>, sets not an imprecision in reading a watch, but the minimum timescale &Delta;<em>t</em> required for a quantum state with energy spread &Delta;<em>E</em> to evolve noticeably."
+    pullquote:
+      text: "“Time is the great stumbling block whenever we try to marry the quantum world to Einstein’s curved spacetime.”"
+      cite: "The Problem of Time in Quantum Gravity"
+    right_paragraphs:
+      - "That mismatch ignites a seismic crisis. General Relativity treats time as a flexible geometric fabric warped by mass; quantum theory demands a rigid external stage on which wavefunctions march. When physicists combine both theories into the <strong>Wheeler–DeWitt equation</strong>, the time variable drops out completely (<strong>Ĥ|&Psi;<span style=\"font-family:'DisplaySerif',serif;font-weight:400;\">⟩</span> = 0</strong>)—forcing twenty-first-century thinkers into four bold, rival visions of what time fundamentally is."
+    metrics:
+      - value: "ħ / 2"
+        label: "Minimum energy–time evolution bound (ΔE Δt ≥ ħ/2)"
+        gold: false
+      - value: "2025"
+        label: "Al-Khalili &amp; Rocco show open quantum systems yield two opposing arrows"
+        gold: true
+      - value: "Ĥ|Ψ<span style=\"font-family:'DisplaySerif',serif;font-weight:400;\">⟩</span> = 0"
+        label: "Timeless Wheeler–DeWitt equation of canonical quantum gravity"
+        gold: true
+      - value: "4 Visions"
+        label: "Rovelli, Barbour, Smolin &amp; Al-Khalili clash over ultimate time"
+        gold: false
+    footer_label: "CHAPTER 17  •  TIME IN THE QUANTUM REALM & QUANTUM GRAVITY"
+
+  - id: ch17-decoherence
+    type: editorial_spread
+    theme: theme-p5
+    vernier:
+      pos: 0.16
+      label: "10^-20 S"
+    running_left: "CHAPTER 17  •  QUANTUM TIME & QUANTUM GRAVITY"
+    running_right: "SECTION 17.1"
+    kicker: "Section 17.1"
+    title: "Decoherence &amp; Quantum Darwinism"
+    lead: "How delicate quantum superpositions bleed into stray photons in a hundred-billionth of a nanosecond—forging objective classical facts."
+    cols:
+      left:
+        - subhead: "Why Cats Never Stay Blurred"
+        - text: "For an isolated electron sealed in an ultracold vacuum, the Schrödinger equation runs forward and backward with flawless reversibility. Waves interfere cleanly, and a particle can glide through two slits simultaneously. Why, then, do macroscopic objects—dust motes, teacups, Schrödinger’s proverbial cat—never linger in crisp quantum superpositions, and why does every measurement feel stubbornly one-way?"
+        - text: "The decisive mechanism is <strong>quantum decoherence</strong>, pioneered by H. Dieter Zeh and developed extensively by <strong>Wojciech Zurek</strong>. No large object is truly alone. Even inside intergalactic darkness, cosmic microwave photons scatter off a grain of dust; in an ordinary room, trillions of air molecules and thermal photons collide with it every instant. Each stray bounce entangles the object’s location with the surrounding environment, dispersing delicate phase coherence across countless unrecoverable degrees of freedom in as little as <strong>10<sup>&minus;20</sup> seconds</strong>."
+      right:
+        - pullquote:
+            text: "“The environment is not merely a source of noise—it acts as a tireless witness broadcasting classical reality.”"
+            cite: "Wojciech Zurek, Quantum Darwinism"
+        - subhead: "Quantum Darwinism &amp; Redundant Records"
+        - text: "Zurek went a crucial step further with <strong>Quantum Darwinism</strong>. Certain robust “pointer states”—such as a chair standing solidly in one corner rather than two—survive continual environmental bombardment and imprint <strong>thousands of redundant copies</strong> of themselves onto outgoing photons. When two observers glance at the chair, each intercepts a tiny independent fraction of those reflected photons and agrees completely on where it sits."
+        - text: "Crucially, decoherence alone is still rooted in time-symmetric quantum equations; its relentless one-way arrow arises because incoming ambient photons arrive largely unentangled with the chair—another quiet gift of the universe’s low-entropy Past Hypothesis, turning quantum entanglement into an irreversible local arrow of shared records."
+    linen_band:
+      brass: true
+      kicker: "Decoherence Timescales  •  From Isolated Qubits to Classical Dust"
+      prose: "<strong>Speed of Classical Emergence:</strong> While superconducting qubits inside cryogenic dilution refrigerators preserve phase coherence for milliseconds, a 10-micron dust grain exposed to room-temperature air loses spatial superposition in roughly <strong>10<sup>&minus;20</sup> seconds</strong>—twenty orders of magnitude faster than a neural blink."
+      stats:
+        - val: "~1 ms"
+          lbl: "Cryogenic trapped-ion / superconducting qubit"
+          color: "#1E356B"
+        - val: "~10<sup>&minus;13</sup> s"
+          lbl: "Large C<sub>60</sub> fullerene in warm gas"
+          color: "#15605E"
+        - val: "~10<sup>&minus;20</sup> s"
+          lbl: "10 &mu;m dust grain in room air"
+          color: "#8E242B"
+        - val: "~10<sup>&minus;31</sup> s"
+          lbl: "Macroscopic object in sunlight"
+          color: "#9E6F21"
+        - val: "100%"
+          lbl: "Redundant copies imprinted on stray photons"
+          color: "#2A5B47"
+    footer_label: "SECTION 17.1  •  DECOHERENCE & QUANTUM DARWINISM"
+
+  - id: ch17-opposing-arrows
+    type: editorial_spread
+    theme: theme-p5
+    vernier:
+      pos: 0.18
+      label: "QUANTUM"
+    running_left: "CHAPTER 17  •  QUANTUM TIME & QUANTUM GRAVITY"
+    running_right: "SECTION 17.2"
+    kicker: "Section 17.2"
+    title: "Two Opposing Quantum Arrows &amp; Entanglement Clocks"
+    lead: "A 2025 breakthrough shows open quantum systems preserve symmetry by spawning twin arrows—while entanglement itself can tick as an internal clock."
+    cols:
+      left:
+        - text: "Textbooks long assumed that coupling a quantum system to a warm environment automatically imposes a single forward arrow of dissipation. In <strong>January 2025</strong>, University of Surrey physicists <strong>Thomas Guff, Chintalpati Umashankar Shastry, Andrea Rocco, and Jim Al-Khalili</strong> overturned that assumption in <em>Scientific Reports</em>."
+        - text: "Retaining strict mathematical care over the memory kernel of the surrounding thermal bath, the Surrey team discovered that the resulting open-system equations remain fully <strong>time-reversal symmetric</strong>: instead of one privileged direction, they naturally generate <strong>two opposing arrows of time</strong> radiating symmetrically outward—one forward (+<em>t</em>), one backward (&minus;<em>t</em>)—from an initial state at <em>t</em> = 0."
+      right:
+        - text: "Even more astonishingly, quantum mechanics hints at how time can emerge inside a universe that does not change at all. In <strong>1983</strong>, <strong>Don Page</strong> and <strong>William Wootters</strong> showed that a globally frozen, zero-energy quantum state can contain rich internal dynamics whenever it splits into two entangled halves: an internal <strong>clock subsystem <em>C</em></strong> and the rest of the <strong>system <em>S</em></strong>."
+        - text: "Demonstrated experimentally with entangled photon pairs (Moreva et al., 2013) and refined across 2024–2026 quantum-metrology studies, the <strong>Page–Wootters mechanism</strong> reveals a startling duality: an external god’s-eye viewer sees absolute stillness, while observers inside the entangled web experience faithful Schrödinger time."
+    svg_bottom: ch17_quantum_arrows_pw
+    footer_label: "SECTION 17.2  •  OPPOSING QUANTUM ARROWS & ENTANGLEMENT CLOCKS"
+
+  - id: ch17-entanglement-clock
+    type: editorial_spread
+    theme: theme-p5
+    vernier:
+      pos: 0.02
+      label: "PLANCK"
+    running_left: "CHAPTER 17  •  QUANTUM TIME & QUANTUM GRAVITY"
+    running_right: "SECTION 17.3"
+    kicker: "Section 17.3"
+    title: "The Timeless Wheeler–DeWitt Equation"
+    lead: "Quantize Einstein’s gravity directly, and the letter t evaporates from the master equation of the universe."
+    cols:
+      left:
+        - subhead: "When Spacetime Becomes Quantum"
+        - text: "At everyday scales, gravity is far too gentle to disturb atoms, and quantum fuzziness is far too tiny to rattle planets. Yet inside the crushed heart of a black hole or during the first <strong>5.39 &times; 10<sup>&minus;44</sup> seconds</strong> of the Big Bang (the Planck time), both theories collide head-on. Space and time themselves must fluctuate in quantum superpositions."
+        - text: "In <strong>1967</strong>, <strong>John Archibald Wheeler</strong> and <strong>Bryce DeWitt</strong> applied standard canonical quantization to General Relativity’s Hamiltonian constraint, seeking a “wavefunction of the entire universe” |&Psi;&rang;. Because Einstein’s theory grants no privileged external coordinate clock—general covariance treats all smooth relabelings of time identically—the time derivative <em>iħ&thinsp;d/dt</em> vanished on the right-hand side."
+      right:
+        - subhead: "The Frozen Formalism Crisis"
+        - text: "What remained was the hauntingly spare <strong>Wheeler–DeWitt equation</strong>: <strong>Ĥ|&Psi;<span style=\"font-family:'DisplaySerif',serif;font-weight:400;\">⟩</span> = 0</strong>. Literally read, it proclaims that the quantum state of the cosmos never changes! This clash—known across theoretical physics as the <strong>Problem of Time</strong>—exposes the deepest fault line in modern science."
+        - text: "If fundamental quantum gravity contains no external clock <em>t</em>, how does our vibrant universe of exploding supernovae, aging faces, and ticking atomic lattices emerge? The Page–Wootters framework offers one leading bridge: cosmic geometry itself—such as the expanding volume of space or a quantum matter field—serves as an internal clock <em>C</em> against which every other variable evolves."
+    linen_band:
+      kicker: "Quantum Foundations  •  Three Pillars of the Problem of Time"
+      prose: "<strong>From External Parameter to Relational Entanglement:</strong> Pauli’s theorem bars a simple time operator in ordinary QM; Wheeler–DeWitt erases external <em>t</em> completely in quantum gravity; and Page–Wootters restores relational evolution by projecting the timeless global state |&Psi;<span style=\"font-family:'DisplaySerif',serif;font-weight:400;\">⟩</span> onto an entangled clock reading <span style=\"font-family:'DisplaySerif',serif;font-weight:400;\">⟨</span><em>t<sub>C</sub></em>|."
+      math_lines:
+        - '<span class="m-accent">Pauli (1933):</span>  t is a classical parameter, not an operator'
+        - '<span class="m-accent">Wheeler–DeWitt:</span>  Ĥ |&Psi;<span style="font-family:''DisplaySerif'',serif;font-weight:400;">⟩</span> = 0  (no external t)'
+        - '<span class="m-accent">Page–Wootters:</span>  |&psi;<sub>S</sub>(t)<span style="font-family:''DisplaySerif'',serif;font-weight:400;">⟩</span> = <span style="font-family:''DisplaySerif'',serif;font-weight:400;">⟨</span>t<sub>C</sub> | &Psi;<span style="font-family:''DisplaySerif'',serif;font-weight:400;">⟩</span>'
+      cite: "DeWitt, Phys. Rev. 160 (1967); Page &amp; Wootters, Phys. Rev. D 27 (1983)."
+    footer_label: "SECTION 17.3  •  THE TIMELESS WHEELER–DEWITT EQUATION"
+
+  - id: ch17-quantum-gravity
+    type: editorial_spread
+    theme: theme-p5
+    vernier:
+      pos: 0.03
+      label: "QUANTUM GR"
+    running_left: "CHAPTER 17  •  QUANTUM TIME & QUANTUM GRAVITY"
+    running_right: "SECTION 17.4"
+    kicker: "Section 17.4"
+    title: "Four Rival Visions of Ultimate Time"
+    lead: "At the frontier of twenty-first-century physics, leading thinkers split starkly over whether time is an emergent illusion or reality’s deepest bedrock."
+    cols:
+      left:
+        - text: "Faced with the timeless Wheeler–DeWitt equation, physicists have not reached consensus—instead, four bold philosophical and mathematical camps contend for the soul of time. In <strong>Loop Quantum Gravity</strong>, Italian theorist <strong>Carlo Rovelli</strong> embraces timelessness at the Planck grain: fundamental reality is a relational web of quantum events without a master clock, and flowing time emerges statistically from our blurred thermal perspective."
+        - text: "British independent physicist <strong>Julian Barbour</strong> goes even further, envisioning a static museum of spatial configurations he calls <strong><em>Platonia</em></strong>. Every instant is a self-contained “Now” stamped with consistent fossils and neural memories—<strong>time capsules</strong>—that conjure an overwhelming sense of motion without anything actually moving."
+      right:
+        - text: "Canadian-American theorist <strong>Lee Smolin</strong> mounts a fierce rebellion in <em>Time Reborn</em>. Dismissing timeless laws as a hangover from extrapolating laboratory boxes to the entire cosmos, Smolin argues that time is the single most fundamental, irreducible feature of nature—so primary that even the laws of physics themselves may slowly evolve."
+        - text: "In his 2026 monograph <strong><em>On Time</em></strong> and Royal Institution Christmas Lectures, <strong>Jim Al-Khalili</strong> charts a realist middle course: time is neither a cognitive trick nor easily explained away by static geometry. Uniting quantum thermodynamics, cosmology, and gravity remains physics’ grand unfinished bridge—and sets the stage for our next leap: if spacetime is real and malleable, can we bend the river backward?"
+    full_table:
+      title: "The Frontier Debate  •  Four Competing Models of Ultimate Physical Time"
+      headers: ["Thinker &amp; Framework", "Status of Time", "Core Mechanism", "Signature Metaphor / Work"]
+      rows:
+        - ["Carlo Rovelli (LQG)", "Emergent &amp; relational", "Thermal Time Hypothesis; coarse-grained ignorance", "Web of local events (<em>The Order of Time</em>)"]
+        - ["Julian Barbour", "Fundamentally timeless", "Static configuration space (<em>Platonia</em>) of Nows", "Memory-rich “time capsules” (<em>The End of Time</em>)"]
+        - ["Lee Smolin", "Irreducibly fundamental", "Real global becoming; cosmological natural selection", "Evolving physical laws (<em>Time Reborn</em>)"]
+        - ["Jim Al-Khalili (2026)", "Physically real", "Uniting open quantum arrows, gravity &amp; cosmology", "Master physical arrow (<em>On Time</em>, 2026)"]
+    xrefs:
+      - kicker: "Part V Meditation"
+        title: "Pause &amp; Reflect V"
+        target: reflect-5
+        desc: "A nocturnal meditation on entropy’s bittersweet bargain: loss, memory, and love."
+      - kicker: "Next Part"
+        title: "Part VI: Bending the River"
+        target: part-6
+        desc: "Can General Relativity let travelers leap into the future—or loop into the past?"
+      - kicker: "Relativity Contrast"
+        title: "The Block Universe"
+        target: ch13
+        desc: "Revisit Einstein’s four-dimensional spacetime cathedral and the mystery of “Now.”"
+    footer_label: "SECTION 17.4  •  FOUR RIVAL VISIONS OF ULTIMATE TIME"

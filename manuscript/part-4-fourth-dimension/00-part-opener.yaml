@@ -1,0 +1,46 @@
+pages:
+  # =========================================================================
+  # PART IV VERSO: FULL-BLEED ART PLATE
+  # =========================================================================
+  - id: part-4
+    type: part_plate
+    theme: theme-p4
+    plate: part4_opener
+    plate_alt: "Luminous brass-wireframe spacetime gravity well with golden past and future Minkowski light cones radiating from a central star-like event vertex"
+    roman: "IV"
+    caption: "<strong>Plate IV.0 — The Woven Continuum.</strong> Gravity bends the geometric mesh of space while the invariant speed of light carves twin causal cones above and below every instant—fusing three spatial dimensions and one temporal dimension into four-dimensional spacetime."
+    scale_footer: "c = 299,792,458 m/s • 4D SPACETIME"
+
+  # =========================================================================
+  # PART IV RECTO: MONUMENTAL PART INTRO & DIRECTORY
+  # =========================================================================
+  - id: part-4-intro
+    type: part_intro
+    theme: theme-p4
+    vernier:
+      pos: 0.25
+      label: "c • 4D SPACETIME"
+    roman: "IV"
+    title: "The Fourth<br/>Dimension"
+    subtitle: "Einstein, Curved Spacetime, and the Mystery of “Now”"
+    epigraph_quote: "“Henceforth space by itself, and time by itself, are doomed to fade away into mere shadows, and only a kind of union of the two will preserve an independent reality.”"
+    epigraph_cite: "— Hermann Minkowski, Address in Cologne (21 September 1908)"
+    intro_paragraphs:
+      - "For more than two centuries after Isaac Newton, physics rested upon a comforting invisible scaffold: a single cosmic master clock ticking identically on Earth, on Jupiter, and at the farthest edge of the Milky Way. Clocks could lose seconds through faulty gears, and human minds could stretch a nervous minute into an apparent hour, yet beneath every imperfect instrument flowed one universal, unbending river of absolute time."
+      - "In the opening decades of the twentieth century, Albert Einstein and Hermann Minkowski tore that scaffold apart. Speed slows clocks; motion tilts what distant observers call “now”; and gravity bends the rate of time itself—from GPS satellites overhead down to a single millimeter inside a laser-trapped cloud of atoms. Part IV steps inside the four-dimensional geometry that replaced Newton’s master clock."
+    directory:
+      - num: "12"
+        target: ch12
+        label: "Shattering Absolute Time — Light Clocks, Lorentz & Cosmic Muons"
+      - num: "13"
+        target: ch13
+        label: "Light Cones, Andromeda & the Block Universe — When Is Now?"
+      - num: "14"
+        target: ch14
+        label: "Gravity Bends Time — From GPS Satellites to Millimeter Clocks"
+      - num: "IV"
+        target: reflect-4
+        label: "Pause & Reflect IV — Where Does Flow Live in the Block?"
+    svg: p4_ladder_locator
+    svg_title: "Part IV Span Across the Cosmic Ladder — From Muon Microseconds to Galactic Simultaneity"
+    footer_label: "THE FOURTH DIMENSION"

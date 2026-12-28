@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-label="Annotated midline neuroanatomy of the human circadian master clock: retina, optic chiasm, SCN, and pineal gland">
+<circle cx="438" cy="267" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="438" cy="267" r="2.6" fill="#FBF9F4"/>
+<polyline points="438,267 266,94 212,94" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="204" y="90" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">MIDLINE MASTER CLOCK (SCN)</text>
+<text x="204" y="106" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">~20,000 hypothalamic neurons perched</text>
+<text x="204" y="120" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">on the midline between hemispheres</text>
+<circle cx="334" cy="318" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="334" cy="318" r="2.6" fill="#FBF9F4"/>
+<polyline points="334,318 240,224 212,224" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="204" y="220" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">MELANOPSIN RETINA (ipRGCs)</text>
+<text x="204" y="236" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Non-visual cells sense ~480 nm sky</text>
+<text x="204" y="250" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">blue; entrains even in outer blindness</text>
+<circle cx="396" cy="298" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="396" cy="298" r="2.6" fill="#FBF9F4"/>
+<polyline points="396,298 250,488 212,488" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="204" y="484" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">OPTIC CHIASM &amp; RHT</text>
+<text x="204" y="500" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Retinohypothalamic tract branches</text>
+<text x="204" y="514" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">directly from optic nerves to SCN</text>
+<circle cx="472" cy="237" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="472" cy="237" r="2.6" fill="#FBF9F4"/>
+<polyline points="472,237 650,94 686,94" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="694" y="90" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">SCN → PINEAL CIRCUIT</text>
+<text x="694" y="106" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Multi-synaptic neural pathway relays</text>
+<text x="694" y="120" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">dawn and dusk cues across the midline</text>
+<circle cx="506" cy="261" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="506" cy="261" r="2.6" fill="#FBF9F4"/>
+<polyline points="506,261 660,261 686,261" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="694" y="257" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">MIDLINE PINEAL GLAND</text>
+<text x="694" y="273" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Evening darkness triggers melatonin,</text>
+<text x="694" y="287" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">signaling biological night body-wide</text>
+<circle cx="499" cy="386" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.72"/>
+<circle cx="499" cy="386" r="2.6" fill="#FBF9F4"/>
+<polyline points="499,386 650,488 686,488" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="694" y="484" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">PERIPHERAL ORGAN SIGNALS</text>
+<text x="694" y="500" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#E8E4DA">Autonomic nerves &amp; cortisol conduct</text>
+<text x="694" y="514" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.6" fill="#B7B4AC">cellular clocks in liver, heart &amp; gut</text>
+</svg>

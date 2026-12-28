@@ -1,0 +1,139 @@
+pages:
+  - id: ch04
+    type: chapter_hero
+    theme: theme-p2
+    vernier:
+      pos: 0.05
+      label: "PLANCK → COSMOS"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "CHAPTER 04"
+    ch_num: "04"
+    title: "The Ladder<br/>of Duration"
+    deck: "More than sixty orders of magnitude separate the shortest meaningful tick of quantum gravity from the present age of the cosmos—and ninety more stretch ahead."
+    left_paragraphs:
+      - "Listen to your own resting pulse. That quiet one-second beat sits neither at the floor of physical time nor near its ceiling, but suspended across an almost incomprehensible chasm. Divide one second by a billion and you enter the <strong>nanosecond</strong>, the interval light needs to cross a single foot of cable. Divide by a billion again and you reach the <strong>attosecond</strong>, the native tempo of electrons orbiting atomic nuclei. Descend twenty-six further powers of ten and smooth classical spacetime itself dissolves at the <strong>Planck time</strong>—5.39 &times; 10<sup>&minus;44</sup> seconds."
+      - "Climb upward and the multiples widen just as relentlessly. Only nine powers of ten above a heartbeat lies an entire eighty-year human lifespan; barely eight powers of ten beyond that sits the <strong>13.787-billion-year</strong> age of the observable universe. Together, the ladder from quantum foam to cosmic history spans sixty-two orders of magnitude—and gazing forward to the Hawking evaporation of supermassive black holes widens nature’s ledger past <strong>152 powers of ten</strong>."
+    pullquote:
+      text: "“These units necessarily retain their meaning for all times and for all civilizations, even extraterrestrial and non-human ones.”"
+      cite: "— Max Planck, Prussian Academy of Sciences (1899)"
+    right_paragraphs:
+      - "No ordinary ruler can draw such a span. If one second occupied a single millimeter on paper, the age of the universe would stretch 435 billion kilometers—seventy times the distance to Pluto—while a zeptosecond would shrink trillions of times smaller than a proton. Only a <strong>logarithmic ladder</strong>, where each equal rung multiplies duration by ten, lets a mortal mind survey the whole architecture of time at a single glance."
+    metrics:
+      - value: "5.39&times;10<sup>&minus;44</sup> s"
+        label: "Planck time (t<sub>P</sub>): quantum-gravity floor of classical spacetime"
+        gold: false
+      - value: "247 zs"
+        label: "Shortest duration ever directly measured (light crossing H<sub>2</sub>, 2020)"
+        gold: false
+      - value: "10<sup>&minus;18</sup> s"
+        label: "Attosecond scale of electron dynamics (2023 Nobel Prize in Physics)"
+        gold: true
+      - value: "13.787 Gyr"
+        label: "Current age of the observable universe (4.35&times;10<sup>17</sup> s, Planck)"
+        gold: true
+    footer_label: "CHAPTER 04 • THE LADDER OF DURATION"
+
+  - id: ch04-ultrafast
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.14
+      label: "247 ZS • ULTRAFAST"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "4.1 • BELOW THE BLINK OF AN EYE"
+    kicker: "Section 4.1"
+    title: "Below the Blink of an Eye"
+    lead: "Descending from chemical bonds and orbiting electrons to nuclear flashes, inflation, and the quantum floor of spacetime."
+    cols:
+      left:
+        - text: "For millennia, anything swifter than a tenth of a second vanished into an indivisible blur. That barrier broke when chemist <strong>Ahmed Zewail</strong> (1999 Nobel Prize in Chemistry) deployed <strong>femtosecond</strong> (10<sup>&minus;15</sup> s) laser pulses as ultrashort strobes—filming atoms vibrating apart and snapping into new molecules in mid-reaction."
+        - text: "Yet electrons race around atomic nuclei a thousand times faster still. Sculpting extreme-ultraviolet light bursts from noble gases, <strong>Pierre Agostini</strong>, <strong>Ferenc Krausz</strong>, and <strong>Anne L’Huillier</strong> (2023 Nobel Prize in Physics) crossed the <strong>attosecond</strong> (10<sup>&minus;18</sup> s) frontier: as many attoseconds fit in one heartbeat as heartbeats have elapsed since the Big Bang."
+      right:
+        - text: "In October 2020, <strong>Sven Grundmann</strong>, <strong>Reinhard D&ouml;rner</strong>, and colleagues at Goethe University Frankfurt clocked the shortest duration ever directly measured: <strong>247 zeptoseconds</strong> (2.47 &times; 10<sup>&minus;19</sup> s)—the time an X-ray photon takes to cross a single hydrogen molecule (H<sub>2</sub>), read from photoelectron interference."
+        - text: "Beneath zeptoseconds, laboratory lasers yield to particle physics and cosmology: the strong nuclear force acts near <strong>10<sup>&minus;23</sup> s</strong>; primordial <strong>cosmic inflation</strong> erupted around <strong>10<sup>&minus;36</sup> s</strong>; and at <strong>5.39 &times; 10<sup>&minus;44</sup> s</strong> stands the Planck wall, where quantum gravity forbids any sharper division of time."
+    linen_band:
+      kicker: "Under the Hood &bull; Max Planck’s Natural Tick of Spacetime"
+      prose: "Combining nature’s three deepest constants—the reduced Planck constant (<strong>&#x0127;</strong>), Newton’s gravitational constant (<strong>G</strong>), and the speed of light (<strong>c</strong>)—yields a unique clock independent of Earth, atoms, or culture. Below one <strong>Planck time</strong>, Heisenberg fluctuations warp spacetime into quantum foam."
+      cite: "Refs: M. Planck (1899), Sitzungsber. Preuss. Akad. Wiss.; S. Grundmann et al. (2020), Science 370; Nobel Committee (2023)."
+      math_lines:
+        - "<span class=\"m-accent\">Planck Time:</span> &nbsp;t<sub>P</sub> = &radic;(&#x0127;G / c<sup>5</sup>) &approx; 5.391 &times; 10<sup>&minus;44</sup> s"
+        - "<span class=\"m-accent\">Planck Length:</span> l<sub>P</sub> = c &middot; t<sub>P</sub> &approx; 1.616 &times; 10<sup>&minus;35</sup> m"
+        - "<span class=\"m-accent\">H<sub>2</sub> Crossing:</span> &nbsp;247 zs = 2.47 &times; 10<sup>&minus;19</sup> s (10<sup>&minus;21</sup> s/zs)"
+        - "<span class=\"m-accent\">Attosecond:</span> &nbsp;&nbsp;1 as = 10<sup>&minus;18</sup> s (light: 0.30 nm)"
+    full_table:
+      title: "Milestones of the Sub-Second Universe (Planck Wall to Nanosecond)"
+      headers: ["Duration", "Named Scale", "Physical Event or Experimental Benchmark"]
+      rows:
+        - ["5.39 &times; 10<sup>&minus;44</sup> s", "Planck time", "Quantum-gravity threshold where classical spacetime dissolves"]
+        - ["10<sup>&minus;36</sup> – 10<sup>&minus;32</sup> s", "Cosmic inflation", "Exponential expansion stretches primordial space by &ge; 10<sup>26</sup>&times;"]
+        - ["~10<sup>&minus;23</sup> s", "Nuclear crossing", "Light traverses an atomic nucleus; strong-force hadron lifetimes"]
+        - ["2.47 &times; 10<sup>&minus;19</sup> s", "247 zeptoseconds", "Shortest interval ever measured: photon crossing H<sub>2</sub> bond (2020)"]
+        - ["10<sup>&minus;18</sup> s", "Attosecond", "Valence &amp; inner-shell electron motion in atoms (2023 Nobel Prize)"]
+        - ["10<sup>&minus;15</sup> s", "Femtosecond", "Chemical bonds stretching, breaking &amp; forming (Zewail, 1999 Nobel)"]
+        - ["10<sup>&minus;9</sup> s", "Nanosecond", "Light travels 29.98 cm (~1 foot); ~3 cycles of a 3 GHz processor"]
+    footer_label: "CHAPTER 04 • BELOW THE BLINK OF AN EYE"
+
+  - id: ch04-tower-atlas
+    type: visual_atlas
+    theme: theme-p2
+    vernier:
+      pos: 0.30
+      label: "152 ORDERS • ATLAS"
+    running_left: "PART II • VISUAL ATLAS"
+    running_right: "FIGURE 4.1 • THE LOGARITHMIC TOWER OF DURATION"
+    kicker: "Scale Atlas • 152 Orders: 10<sup>&minus;44</sup> s to 10<sup>100</sup> yr"
+    title: "The Ladder of Duration"
+    key_html: "<strong>Each decade</strong> = 10&times; duration<br/><strong>62 orders</strong> past &nbsp;&bull;&nbsp; <strong>+90 orders</strong> future"
+    svg_main: ch04_65_orders_tower
+    bottom_notes:
+      - head: "The Geometric Midpoint"
+        body: "Halfway logarithmically between Planck time (10<sup>&minus;44</sup> s) and cosmic age (4.35&times;10<sup>17</sup> s) sits ~10<sup>&minus;13</sup> s—closer to molecular vibrations than to a human heartbeat."
+      - head: "Empirical Frontier"
+        body: "Direct measurement currently spans 36 orders of magnitude—from 247 zeptoseconds in Frankfurt to 13.8-Gyr starlight—leaving 25 quantum-gravity decades below."
+      - head: "Deep-Future Asymmetry"
+        body: "Looking ahead, stellar burnout (10<sup>14</sup> yr) and supermassive black hole evaporation (10<sup>100</sup> yr) stretch ninety further powers of ten beyond today."
+    footer_label: "FIGURE 4.1 • 152 ORDERS OF MAGNITUDE"
+
+  - id: ch04-human-to-cosmic
+    type: editorial_spread
+    theme: theme-p2
+    vernier:
+      pos: 0.33
+      label: "1 S → 10⁹ S • HUMAN"
+    running_left: "PART II • THE GRAND SCALE"
+    running_right: "4.2 • THE MIDDLE CORRIDOR & BEYOND"
+    kicker: "Section 4.2"
+    title: "The Middle Corridor &amp; Beyond"
+    lead: "Why lived human awareness occupies a narrow strip between milliseconds and centuries—and how science navigates powers of ten."
+    cols:
+      left:
+        - subhead: "Inside the Sensory Corridor"
+          text: "Our biological clocks inhabit a remarkably tight neighborhood near the geometric middle of the cosmic past. Below roughly <strong>80 milliseconds</strong>, the human nervous system fuses separate flashes and clicks into a single simultaneous instant. Above that threshold, lived experience unfolds across a resting <strong>heartbeat</strong> (~1 s), a rotating <strong>solar day</strong> (86,400 s), an orbital <strong>Julian year</strong> (3.156 &times; 10<sup>7</sup> s), and an eighty-year mortal lifetime totaling roughly <strong>2.5 billion seconds</strong>—barely four thousand weeks."
+        - text: "Even inside everyday engineering, speed defies intuition. Computer pioneer <strong>Grace Hopper</strong> famously handed navy admirals 29.98-centimeter lengths of wire—one <strong>nanosecond</strong> of light—to make signal latency tangible. A single heartbeat carries light 300,000 kilometers, nearly to the Moon; yet across intergalactic space, that same lightning beam crawls for millions of years."
+      right:
+        - subhead: "Temporal Horizons Across Science"
+          text: "Once duration exceeds three remembered generations, direct human witness gives way to nested scientific horizons. <strong>Historical and climatic archives</strong> (10<sup>3</sup>–10<sup>6</sup> yr) read tree rings, lake sediments, and Antarctic ice bubbles; <strong>geological Deep Time</strong> (10<sup>7</sup>–10<sup>9</sup> yr) tracks colliding continents and decaying uranium inside zircons; and <strong>cosmological time</strong> (10<sup>10</sup>–10<sup>100</sup> yr) measures the expansion of space, stellar alchemy, and the slow fade of black holes."
+        - text: "Walking this tower requires unlearning linear habit and cultivating <strong>logarithmic intuition</strong>. Every single step up the exponent does not add a modest slice of time—it opens an entirely new physical regime with its own governing forces, stability rules, and clocks. Equipped with that logarithmic compass, we are ready to climb straight to the origin of the universe itself."
+    linen_band:
+      kicker: "Under the Hood &bull; Logarithmic Thinking &amp; Causal Light Horizons"
+      prose: "Because natural durations span over 150 powers of ten, physicists index phenomena by their <strong>order of magnitude</strong>, log<sub>10</sub>(t / 1 s). Multiplying any time interval by the vacuum speed of light (<strong>c = 299,792,458 m/s</strong>) immediately reveals the maximum spatial horizon across which cause and effect can communicate within that single tick."
+      cite: "Refs: P. & P. Morrison, Powers of Ten (1982); F. C. Adams & G. Laughlin, Rev. Mod. Phys. 69 (1997)."
+      math_lines:
+        - "<span class=\"m-accent\">1 nanosecond:</span> &nbsp;c &middot; 10<sup>&minus;9</sup> s = 29.98 cm (~1 foot)"
+        - "<span class=\"m-accent\">1 second:</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c &middot; 1 s = 299,792 km (~7.5 orbits)"
+        - "<span class=\"m-accent\">80-yr life:</span> &nbsp;&nbsp;&nbsp;2.52 &times; 10<sup>9</sup> s (~4,174 weeks)"
+        - "<span class=\"m-accent\">Cosmic age:</span> &nbsp;&nbsp;&nbsp;4.35 &times; 10<sup>17</sup> s (13.787 Gyr)"
+    xrefs:
+      - target: ch05
+        kicker: "Next Chapter →"
+        title: "The Birth of Time"
+        desc: "Watch the earliest rungs unfold—from cosmic inflation to the first shining stars."
+      - target: ch06
+        kicker: "Deep Time Anchor"
+        title: "Our Razor-Thin Moment"
+        desc: "Locate humanity’s brief flicker inside 4.54 billion years of Earth history."
+      - target: ch07
+        kicker: "The Upper Rungs"
+        title: "The Deep Future"
+        desc: "Follow the ladder past Earth’s end to 10¹⁰⁰-year black hole evaporation."
+    footer_label: "CHAPTER 04 • THE MIDDLE CORRIDOR &amp; BEYOND"
