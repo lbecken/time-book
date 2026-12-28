@@ -35,7 +35,7 @@ def verify_pdf_structure(pdf_path: Path) -> None:
     with pikepdf.open(pdf_path) as pdf:
         page_count = len(pdf.pages)
         print(f"[QA] Pages: {page_count}")
-        assert page_count == 8, f"Expected exactly 8 pages in sample proof, got {page_count}"
+        assert page_count == 14, f"Expected exactly 14 pages in Grand Folio sample edition, got {page_count}"
 
         # Rule 1a: No deprecated /Dests
         assert "/Dests" not in pdf.Root, "FAIL: /Catalog /Dests still present!"
@@ -67,7 +67,7 @@ def verify_pdf_structure(pdf_path: Path) -> None:
                 assert (rect[2] - rect[0]) > 1 and (rect[3] - rect[1]) > 1, f"FAIL: Zero-size /Rect on page {idx}"
                 assert rect[0] >= mbox[0] - 2 and rect[2] <= mbox[2] + 2, f"FAIL: /Rect X out of MediaBox on page {idx}"
                 link_count += 1
-        assert link_count >= 15, f"Expected >= 15 internal navigation links, found {link_count}"
+        assert link_count >= 18, f"Expected >= 18 internal navigation links, found {link_count}"
         print(f"[QA] Rule 1b PASS: {link_count} internal /Link annotations verified (/GoTo /XYZ 0 top null).")
 
         # Rule 1c: Outlines exist
@@ -105,36 +105,36 @@ def verify_pdf_structure(pdf_path: Path) -> None:
 
 
 def verify_poppler_and_render(pdf_path: Path) -> None:
-    # 1. Verify pdftohtml resolves TOC links cleanly on Page 1
+    # 1. Verify pdftohtml resolves TOC links cleanly on Page 3
     out = subprocess.check_output(
-        ["pdftohtml", "-xml", "-i", "-stdout", "-f", "1", "-l", "1", str(pdf_path)],
+        ["pdftohtml", "-xml", "-i", "-stdout", "-f", "3", "-l", "3", str(pdf_path)],
         text=True,
     )
-    for pg in range(2, 9):
-        assert f'#{pg}"' in out, f"FAIL: pdftohtml TOC target #{pg} did not resolve!"
-    print("[QA] Poppler pdftohtml PASS: Page 1 TOC links cleanly resolve to target pages #2 through #8.")
+    for pg in (1, 4, 6, 13, 14):
+        assert f'#{pg}"' in out, f"FAIL: pdftohtml TOC target #{pg} did not resolve on Page 3!"
+    print("[QA] Poppler pdftohtml PASS: Page 3 TOC links cleanly resolve to target pages #1, #4, #6, #13, #14.")
 
-    # 2. Render all 8 pages to PNG at 150 DPI for full visual inspection
+    # 2. Render all 14 pages to PNG at 140 DPI for full visual inspection
+    dpi = 140
     prefix = QA_DIR / "page"
-    for old in QA_DIR.glob("page-*.png"):
+    for old in QA_DIR.glob("*.png"):
         old.unlink()
-    subprocess.check_call(["pdftoppm", "-png", "-r", "150", str(pdf_path), str(prefix)])
+    subprocess.check_call(["pdftoppm", "-png", "-r", str(dpi), str(pdf_path), str(prefix)])
     pngs = sorted(QA_DIR.glob("page-*.png"))
-    assert len(pngs) == 8, f"Expected 8 rendered PNGs, got {len(pngs)}"
+    assert len(pngs) == 14, f"Expected 14 rendered PNGs, got {len(pngs)}"
     print(f"[QA] Rendered {len(pngs)} page PNGs to {QA_DIR}")
 
-    # 3. Text-selection geometry spot check on dense text page (Page 3)
-    dpi = 150
-    p3_png = QA_DIR / "page-3.png"
-    if not p3_png.exists():
-        p3_png = QA_DIR / "page-03.png"
+    # 3. Text-selection geometry spot check on dense text page (Page 7 — Chapter 6 Hero)
+    p7_png = QA_DIR / "page-07.png"
+    if not p7_png.exists():
+        p7_png = QA_DIR / "page-7.png"
     bbox_xml = subprocess.check_output(
-        ["pdftotext", "-bbox-layout", "-f", "3", "-l", "3", str(pdf_path), "-"],
+        ["pdftotext", "-bbox-layout", "-f", "7", "-l", "7", str(pdf_path), "-"],
         text=True,
     )
     root = ET.fromstring(bbox_xml)
     ns = {"x": "http://www.w3.org/1999/xhtml"}
-    img = Image.open(p3_png).convert("RGBA")
+    img = Image.open(p7_png).convert("RGBA")
     overlay = Image.new("RGBA", img.size, (0, 0, 0, 0))
     draw = ImageDraw.Draw(overlay)
     scale = dpi / 72.0
@@ -144,9 +144,9 @@ def verify_poppler_and_render(pdf_path: Path) -> None:
         y0 = float(w.attrib["yMin"]) * scale
         x1 = float(w.attrib["xMax"]) * scale
         y1 = float(w.attrib["yMax"]) * scale
-        draw.rectangle([x0, y0, x1, y1], fill=(43, 58, 138, 45), outline=(43, 58, 138, 140), width=1)
+        draw.rectangle([x0, y0, x1, y1], fill=(30, 53, 107, 45), outline=(30, 53, 107, 145), width=1)
         word_cnt += 1
-    out_bbox = QA_DIR / "qa_bbox_page3.png"
+    out_bbox = QA_DIR / "qa_bbox_page7.png"
     Image.alpha_composite(img, overlay).convert("RGB").save(out_bbox)
     print(f"[QA] Text-selection bbox overlay saved ({word_cnt} words): {out_bbox}")
 

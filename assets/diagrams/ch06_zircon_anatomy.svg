@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-label="Annotated anatomy of a 4.404 billion year old Jack Hills Hadean zircon crystal">
+<circle cx="395" cy="290" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.7"/>
+<circle cx="395" cy="290" r="2.6" fill="#FBF9F4"/>
+<polyline points="395,290 260,125 195,125" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="187" y="121" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">4.404 GYR CORE</text>
+<text x="187" y="137" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#E8E4DA">Oldest intact mineral fragment</text>
+<text x="187" y="151" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#B7B4AC">ever recovered on Earth</text>
+<circle cx="520" cy="232" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.7"/>
+<circle cx="520" cy="232" r="2.6" fill="#FBF9F4"/>
+<polyline points="520,232 650,100 710,100" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="718" y="96" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">OSCILLATORY ZONING</text>
+<text x="718" y="112" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#E8E4DA">Concentric growth bands crystallizing</text>
+<text x="718" y="126" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#B7B4AC">inside Earth’s first continental magma</text>
+<circle cx="625" cy="295" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.7"/>
+<circle cx="625" cy="295" r="2.6" fill="#FBF9F4"/>
+<polyline points="625,295 695,265 725,265" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="733" y="261" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">URANIUM–LEAD SEAL</text>
+<text x="733" y="277" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#E8E4DA">Lattice welcomes U⁴⁺ ions while</text>
+<text x="733" y="291" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#B7B4AC">rejecting initial Pb²⁺ at formation</text>
+<circle cx="485" cy="392" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.7"/>
+<circle cx="485" cy="392" r="2.6" fill="#FBF9F4"/>
+<polyline points="485,392 635,505 695,505" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="703" y="501" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">LIQUID OCEAN SIGNATURE</text>
+<text x="703" y="517" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#E8E4DA">Elevated oxygen-18 (δ¹⁸O) proves cool</text>
+<text x="703" y="531" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#B7B4AC">surface water 140 Myr after Earth formed</text>
+<circle cx="325" cy="365" r="7" fill="none" stroke="#D4AF6A" stroke-width="1" opacity="0.7"/>
+<circle cx="325" cy="365" r="2.6" fill="#FBF9F4"/>
+<polyline points="325,365 230,500 195,500" fill="none" stroke="#D4AF6A" stroke-width="1.15"/>
+<text x="187" y="496" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" letter-spacing="1.2" fill="#D4AF6A">DUAL-CLOCK CONCORDIA</text>
+<text x="187" y="512" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#E8E4DA">²³⁸U/²⁰⁶Pb and ²³⁵U/²⁰⁷Pb verified</text>
+<text x="187" y="526" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" fill="#B7B4AC">along micro-fractures to rule out leakage</text>
+</svg>

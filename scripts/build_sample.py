@@ -48,14 +48,19 @@ def data_uri(path: Path) -> str:
 def load_context(standalone: bool = False) -> dict:
     raw = yaml.safe_load(MANUSCRIPT.read_text(encoding="utf-8"))
     svgs = {
-        "cosmic_calendar": (DIAGRAMS_DIR / "ch06_cosmic_calendar.svg").read_text(encoding="utf-8"),
-        "linear_vs_log": (DIAGRAMS_DIR / "ch06_linear_vs_log_zoom.svg").read_text(encoding="utf-8"),
-        "radiometric": (DIAGRAMS_DIR / "ch06_radiometric_clocks.svg").read_text(encoding="utf-8"),
+        "cosmic_calendar": (DIAGRAMS_DIR / "ch06_cosmic_calendar_atlas.svg").read_text(encoding="utf-8"),
+        "final_minute": (DIAGRAMS_DIR / "ch06_final_minute.svg").read_text(encoding="utf-8"),
+        "linear_vs_log": (DIAGRAMS_DIR / "ch06_linear_vs_log_tufte.svg").read_text(encoding="utf-8"),
+        "radiometric": (DIAGRAMS_DIR / "ch06_radiometric_tufte.svg").read_text(encoding="utf-8"),
+        "zircon_anatomy": (DIAGRAMS_DIR / "ch06_zircon_anatomy.svg").read_text(encoding="utf-8"),
+        "ladder_locator": (DIAGRAMS_DIR / "ch06_ladder_locator.svg").read_text(encoding="utf-8"),
     }
     plate_files = {
+        "cover": PLATES_DIR / "book_cover_observatory.jpg",
         "part2_opener": PLATES_DIR / "part2_opener_deep_time.jpg",
         "siccar_point": PLATES_DIR / "ch06_siccar_point_strata.jpg",
         "zircon": PLATES_DIR / "ch06_zircon_crystal.jpg",
+        "trilobite": PLATES_DIR / "ch06_trilobite_specimen_clean.jpg",
         "reflect_horizon": PLATES_DIR / "ch06_reflect_horizon.jpg",
     }
     if standalone:
@@ -134,7 +139,7 @@ def render_raw_pdf(html_path: Path, raw_pdf_path: Path) -> None:
         if overflows:
             browser.close()
             raise RuntimeError(f"LAYOUT OVERFLOW DETECTED (vertical clipping): {overflows}")
-        print("[LAYOUT GATE PASS] All pages fit cleanly inside 215mm × 275mm trim (0px clipping).")
+        print("[LAYOUT GATE PASS] All 14 pages fit cleanly inside 245mm × 295mm Grand Folio trim (0px clipping).")
         page.pdf(
             path=str(raw_pdf_path),
             prefer_css_page_size=True,
@@ -259,7 +264,7 @@ def postprocess_pdf(raw_pdf_path: Path, final_pdf_path: Path) -> None:
                 if target_page_obj.objgen not in valid_page_objgens:
                     raise RuntimeError(f"Link target is not an indirect page in pdf.pages: {target_page_obj}")
 
-                top_y = round(float(target_page_obj.get("/MediaBox", [0, 0, 609.45, 779.53])[3]), 2)
+                top_y = round(float(target_page_obj.get("/MediaBox", [0, 0, 694.49, 836.22])[3]), 2)
                 if "/Dest" in annot:
                     del annot["/Dest"]
                 annot["/A"] = pikepdf.Dictionary(
@@ -276,7 +281,7 @@ def postprocess_pdf(raw_pdf_path: Path, final_pdf_path: Path) -> None:
         # 3. Build hierarchical PDF sidebar Outlines with explicit /GoTo /XYZ 0 top null
         def make_goto_action(page_idx_0: int) -> pikepdf.Dictionary:
             pobj = pdf.pages[page_idx_0].obj
-            top_y = round(float(pobj.get("/MediaBox", [0, 0, 609.45, 779.53])[3]), 2)
+            top_y = round(float(pobj.get("/MediaBox", [0, 0, 694.49, 836.22])[3]), 2)
             return pikepdf.Dictionary(
                 Type=pikepdf.Name("/Action"),
                 S=pikepdf.Name("/GoTo"),
@@ -285,20 +290,28 @@ def postprocess_pdf(raw_pdf_path: Path, final_pdf_path: Path) -> None:
 
         with pdf.open_outline() as outline:
             outline.root.clear()
-            outline.root.append(pikepdf.OutlineItem("Sample Proof Contents", action=make_goto_action(0)))
+            outline.root.append(pikepdf.OutlineItem("Cover — The Unstoppable River", action=make_goto_action(0)))
+            outline.root.append(pikepdf.OutlineItem("Epigraph & Observatory Vernier Key", action=make_goto_action(1)))
+            outline.root.append(pikepdf.OutlineItem("Table of Contents", action=make_goto_action(2)))
 
-            part2_item = pikepdf.OutlineItem("Part II: The Grand Scale", action=make_goto_action(1))
-            ch6_item = pikepdf.OutlineItem("Chapter 6: Our Razor-Thin Moment", action=make_goto_action(2))
-            ch6_item.children.append(pikepdf.OutlineItem("6.1 Standing Over the Abyss of Time", action=make_goto_action(2)))
-            ch6_item.children.append(pikepdf.OutlineItem("6.2 Diaries Written in Stone and Atoms", action=make_goto_action(3)))
-            ch6_item.children.append(pikepdf.OutlineItem("6.3 The Four-Billion-Year Ascent of Life", action=make_goto_action(4)))
-            ch6_item.children.append(pikepdf.OutlineItem("Visual Atlas: The Cosmic Calendar", action=make_goto_action(5)))
-            ch6_item.children.append(pikepdf.OutlineItem("6.4 Linear Truth vs. Logarithmic Intuition", action=make_goto_action(6)))
+            part2_item = pikepdf.OutlineItem("Part II: The Grand Scale", action=make_goto_action(3))
+            part2_item.children.append(pikepdf.OutlineItem("Part II Introduction & Cosmic Ladder", action=make_goto_action(4)))
+
+            ch6_item = pikepdf.OutlineItem("Chapter 6: Our Razor-Thin Moment", action=make_goto_action(5))
+            ch6_item.children.append(pikepdf.OutlineItem("Plate 6.1: Hutton's Unconformity (Siccar Point)", action=make_goto_action(5)))
+            ch6_item.children.append(pikepdf.OutlineItem("6.1 Standing Over the Abyss of Time", action=make_goto_action(6)))
+            ch6_item.children.append(pikepdf.OutlineItem("Specimen 6.2: 4.4-Gyr Jack Hills Zircon", action=make_goto_action(7)))
+            ch6_item.children.append(pikepdf.OutlineItem("6.2 Diaries Written in Stone and Atoms", action=make_goto_action(8)))
+            ch6_item.children.append(pikepdf.OutlineItem("6.3 The Four-Billion-Year Ascent of Life", action=make_goto_action(9)))
+            ch6_item.children.append(pikepdf.OutlineItem("Visual Atlas: The Cosmic Calendar", action=make_goto_action(10)))
+            ch6_item.children.append(pikepdf.OutlineItem("6.4 Linear Truth vs. Logarithmic Lens", action=make_goto_action(11)))
             part2_item.children.append(ch6_item)
+
             part2_item.children.append(
-                pikepdf.OutlineItem("Pause & Reflect II: Small in Duration, Vast in Witness", action=make_goto_action(7))
+                pikepdf.OutlineItem("Pause & Reflect II: Small in Duration, Vast in Witness", action=make_goto_action(12))
             )
             outline.root.append(part2_item)
+            outline.root.append(pikepdf.OutlineItem("Sources, Picture Credits & Colophon", action=make_goto_action(13)))
 
         # 4. Delete deprecated /Catalog /Dests and /Names /Dests
         if "/Dests" in pdf.Root:
@@ -317,11 +330,12 @@ def postprocess_pdf(raw_pdf_path: Path, final_pdf_path: Path) -> None:
 
         # 6. Set clean document metadata
         with pdf.open_metadata() as meta:
-            meta["dc:title"] = "The Unstoppable River — Sample Chapter Proof (Chapter 6)"
+            meta["dc:title"] = "The Unstoppable River — Grand Folio Sample Edition (Chapter 6)"
             meta["dc:creator"] = ["The Unstoppable River Book Project"]
             meta["dc:description"] = (
-                "Phase 1 editorial and visual design proof: Part II Opener, "
-                "Chapter 6 (Our Razor-Thin Moment), and Pause & Reflect II."
+                "14-page Grand Folio (245 x 295 mm) editorial and visual design proof: "
+                "Cover, Epigraph, Contents, Part II Opener, Chapter 6 (Our Razor-Thin Moment), "
+                "Pause & Reflect II, and Sources & Colophon."
             )
 
         pdf.save(final_pdf_path, linearize=True)

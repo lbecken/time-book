@@ -23,11 +23,16 @@ time-book/
 ├── docs/
 │   ├── BOOK_PLAN.md              # Master editorial, visual & architectural blueprint
 │   └── RESEARCH_DOSSIER.md       # Deep research notes, verified metrics & primary citations
-├── manuscript/                   # (Upcoming) Modular chapter Markdown + YAML metadata
-├── assets/                       # (Upcoming) Editorial plates, photos, vector SVGs, static fonts
-├── design/                       # (Upcoming) Print CSS grid system & Jinja2 HTML templates
-├── scripts/                      # (Upcoming) Diagram generators, HTML/PDF build & QA scripts
-└── dist/                         # (Upcoming) Compiled interactive PDF book & Web edition
+├── manuscript/                   # Modular chapter YAML/Markdown sources
+├── assets/
+│   ├── fonts/                    # 100% static TrueType fonts (EB Garamond 12 + IBM Plex suite)
+│   ├── plates/                   # Bespoke editorial art plates & isolated museum specimens
+│   └── diagrams/                 # Programmatic borderless Tufte/DK vector SVGs
+├── design/
+│   ├── styles/book.css           # Grand Folio (245 × 295 mm) Observatory Atlas print grid
+│   └── templates/                # Jinja2 spread templates
+├── scripts/                      # Diagram generators, Chromium/pikepdf build & QA suite
+└── dist/                         # Compiled interactive 14-page Grand Folio PDF & Web editions
 ```
 
 ---
@@ -36,12 +41,14 @@ time-book/
 
 - [x] Deep interdisciplinary research across horology, cosmology, neuroscience, relativity, thermodynamics, quantum foundations, time travel, *The Urantia Book*, and philosophy of immortality ([`docs/RESEARCH_DOSSIER.md`](docs/RESEARCH_DOSSIER.md))
 - [x] Complete Master Book Plan, visual design system, diagram inventory, and publishing pipeline ([`docs/BOOK_PLAN.md`](docs/BOOK_PLAN.md))
-- [x] **Phase 1: Sample Chapter Design Proof** — Part II Opener, Chapter 6 (*Our Razor-Thin Moment*), and *Pause & Reflect II* built to print-grade interactive PDF ([`dist/sample_chapter_ch06.pdf`](dist/sample_chapter_ch06.pdf)) and responsive Web Edition ([`dist/sample_chapter_ch06.html`](dist/sample_chapter_ch06.html))
-- [ ] Editorial review & approval of Sample Chapter Proof
+- [x] **Phase 1 (v2 Grand Folio Redesign): Sample Edition Proof** — 14-page (`245 × 295 mm`) *Horological Observatory Atlas* sample spanning Cover, Epigraph & Vernier Key, Architectural Contents, Part II Opener Spread, Chapter 6 (*Our Razor-Thin Moment* with floating 4.4-Gyr Zircon & Cambrian Trilobite specimens, borderless Tufte/DK diagrams, and Cosmic Calendar Atlas), Nocturnal *Pause & Reflect II*, and Sources & Colophon:
+  - Print-Grade Interactive PDF: [`dist/sample_chapter_ch06.pdf`](dist/sample_chapter_ch06.pdf) (14 pages, 15 `/Type0` CIDFonts, `0` `/Type3`, 23 verified `/GoTo /XYZ` links, hierarchical `/Outlines`, `0px` clipping)
+  - Web Editions: [`dist/sample_chapter_ch06.html`](dist/sample_chapter_ch06.html) & standalone [`dist/sample_chapter_ch06_standalone.html`](dist/sample_chapter_ch06_standalone.html)
+- [ ] Editorial review & approval of Grand Folio Sample Edition
 - [ ] Phase 2–8: Part-by-Part Writing, Diagram Generation & Art Direction
 - [ ] Phase 9: Final Print-Grade Interactive PDF & Web Edition Release
 
-## Building the Sample Chapter Proof
+## Building the Grand Folio Sample Edition
 
 ```bash
 python3 scripts/generate_ch06_diagrams.py

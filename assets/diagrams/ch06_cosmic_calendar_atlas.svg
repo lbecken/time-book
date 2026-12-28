@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-label="The Cosmic Calendar: 13.8 billion years compressed into twelve months">
+<line x1="0.0" y1="0.0" x2="281.3" y2="0.0" stroke="#111E40" stroke-width="2.4"/>
+<text x="0.0" y="22.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#111E40">JANUARY</text>
+<text x="281.3" y="21.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">13.8 – 12.6 Gyr</text>
+<line x1="0.0" y1="30.0" x2="281.3" y2="30.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="3.5" cy="46.5" r="2.3" fill="#111E40"/>
+<text x="12.0" y="50.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Jan 1, 00:00:</tspan> Big Bang &amp; cosmic inflation</text>
+<circle cx="3.5" cy="68.5" r="2.3" fill="#111E40"/>
+<text x="12.0" y="72.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Jan 1, 00:14:</tspan> Cosmic Microwave Background</text>
+<circle cx="3.5" cy="90.5" r="2.3" fill="#111E40"/>
+<text x="12.0" y="94.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Jan 10:</tspan> First stars &amp; galaxies (JWST)</text>
+<line x1="309.3" y1="0.0" x2="590.7" y2="0.0" stroke="#111E40" stroke-width="2.4"/>
+<text x="309.3" y="22.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#111E40">FEBRUARY</text>
+<text x="590.7" y="21.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">12.6 – 11.5 Gyr</text>
+<line x1="309.3" y1="30.0" x2="590.7" y2="30.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="312.8" cy="46.5" r="2.3" fill="#111E40"/>
+<text x="321.3" y="50.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Feb:</tspan> Early galaxy assembly &amp; primordial</text>
+<text x="321.3" y="67.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">quasar supermassive black holes</text>
+<line x1="618.7" y1="0.0" x2="900.0" y2="0.0" stroke="#111E40" stroke-width="2.4"/>
+<text x="618.7" y="22.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#111E40">MARCH</text>
+<text x="900.0" y="21.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">11.5 – 10.3 Gyr</text>
+<line x1="618.7" y1="30.0" x2="900.0" y2="30.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="622.2" cy="46.5" r="2.3" fill="#111E40"/>
+<text x="630.7" y="50.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Mar 15:</tspan> Proto-Milky Way halo forms by</text>
+<text x="630.7" y="67.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">accreting ancient dwarf galaxies</text>
+<line x1="0.0" y1="158.0" x2="281.3" y2="158.0" stroke="#1E356B" stroke-width="2.4"/>
+<text x="0.0" y="180.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#1E356B">APRIL</text>
+<text x="281.3" y="179.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">10.3 – 9.2 Gyr</text>
+<line x1="0.0" y1="188.0" x2="281.3" y2="188.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="3.5" cy="204.5" r="2.3" fill="#1E356B"/>
+<text x="12.0" y="208.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Apr:</tspan> Peak star-formation rate across</text>
+<text x="12.0" y="225.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">the cosmos (“Cosmic Noon”)</text>
+<line x1="309.3" y1="158.0" x2="590.7" y2="158.0" stroke="#1E356B" stroke-width="2.4"/>
+<text x="309.3" y="180.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#1E356B">MAY</text>
+<text x="590.7" y="179.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">9.2 – 8.0 Gyr</text>
+<line x1="309.3" y1="188.0" x2="590.7" y2="188.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="312.8" cy="204.5" r="2.3" fill="#1E356B"/>
+<text x="321.3" y="208.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">May 1:</tspan> Milky Way spiral disk settles;</text>
+<text x="321.3" y="225.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">generations of stars enrich gas</text>
+<line x1="618.7" y1="158.0" x2="900.0" y2="158.0" stroke="#1E356B" stroke-width="2.4"/>
+<text x="618.7" y="180.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#1E356B">JUNE</text>
+<text x="900.0" y="179.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">8.0 – 6.9 Gyr</text>
+<line x1="618.7" y1="188.0" x2="900.0" y2="188.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="622.2" cy="204.5" r="2.3" fill="#1E356B"/>
+<text x="630.7" y="208.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Jun:</tspan> Supernovae &amp; neutron-star mergers</text>
+<text x="630.7" y="225.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">seed clouds with C, O, Si, Fe, Au</text>
+<line x1="0.0" y1="316.0" x2="281.3" y2="316.0" stroke="#2F4E75" stroke-width="2.4"/>
+<text x="0.0" y="338.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#2F4E75">JULY</text>
+<text x="281.3" y="337.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">6.9 – 5.7 Gyr</text>
+<line x1="0.0" y1="346.0" x2="281.3" y2="346.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="3.5" cy="362.5" r="2.3" fill="#2F4E75"/>
+<text x="12.0" y="366.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Jul:</tspan> Dark energy begins gradually</text>
+<text x="12.0" y="383.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">overtaking cosmic gravity</text>
+<line x1="309.3" y1="316.0" x2="590.7" y2="316.0" stroke="#2F4E75" stroke-width="2.4"/>
+<text x="309.3" y="338.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#2F4E75">AUGUST</text>
+<text x="590.7" y="337.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">5.7 – 4.6 Gyr</text>
+<line x1="309.3" y1="346.0" x2="590.7" y2="346.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="312.8" cy="362.5" r="2.3" fill="#2F4E75"/>
+<text x="321.3" y="366.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Aug:</tspan> Pre-solar molecular nebula</text>
+<text x="321.3" y="383.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">collapses in the Orion Spur</text>
+<line x1="618.7" y1="316.0" x2="900.0" y2="316.0" stroke="#1C5D5E" stroke-width="2.4"/>
+<text x="618.7" y="338.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#1C5D5E">SEPTEMBER</text>
+<text x="900.0" y="337.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">4.6 – 3.4 Gyr</text>
+<line x1="618.7" y1="346.0" x2="900.0" y2="346.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="622.2" cy="362.5" r="2.3" fill="#1C5D5E"/>
+<text x="630.7" y="366.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Sep 2:</tspan> Sun &amp; Earth form (4.54 Gyr)</text>
+<circle cx="622.2" cy="384.5" r="2.3" fill="#1C5D5E"/>
+<text x="630.7" y="388.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="600" fill="#141821">Sep 6:</text>
+<text x="630.7" y="401.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">Oldest Jack Hills zircons (4.40 Gyr)</text>
+<circle cx="622.2" cy="414.5" r="2.3" fill="#1C5D5E"/>
+<text x="630.7" y="418.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Sep 14:</tspan> Earliest microbial life (~4.0 Gyr)</text>
+<line x1="0.0" y1="474.0" x2="281.3" y2="474.0" stroke="#1C5D5E" stroke-width="2.4"/>
+<text x="0.0" y="496.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#1C5D5E">OCTOBER</text>
+<text x="281.3" y="495.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">3.4 – 2.3 Gyr</text>
+<line x1="0.0" y1="504.0" x2="281.3" y2="504.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="3.5" cy="520.5" r="2.3" fill="#1C5D5E"/>
+<text x="12.0" y="524.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Oct 12:</tspan> Photosynthetic cyanobacteria</text>
+<circle cx="3.5" cy="542.5" r="2.3" fill="#1C5D5E"/>
+<text x="12.0" y="546.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Oct 29:</tspan> Great Oxidation Event (~2.4 Gyr)</text>
+<line x1="309.3" y1="474.0" x2="590.7" y2="474.0" stroke="#355E4B" stroke-width="2.4"/>
+<text x="309.3" y="496.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#355E4B">NOVEMBER</text>
+<text x="590.7" y="495.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">2.3 – 1.1 Gyr</text>
+<line x1="309.3" y1="504.0" x2="590.7" y2="504.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="312.8" cy="520.5" r="2.3" fill="#355E4B"/>
+<text x="321.3" y="524.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Nov 9:</tspan> Complex eukaryotic cells appear</text>
+<circle cx="312.8" cy="542.5" r="2.3" fill="#355E4B"/>
+<text x="321.3" y="546.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Nov 28:</tspan> Multicellular life emerges</text>
+<rect x="610.7" y="468.0" width="297.3" height="146.0" fill="#F2ECE0"/>
+<line x1="618.7" y1="474.0" x2="900.0" y2="474.0" stroke="#9E6F21" stroke-width="2.4"/>
+<text x="618.7" y="496.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#9E6F21">DECEMBER</text>
+<text x="900.0" y="495.5" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.0" fill="#6E6A60">1.1 Gyr – Present</text>
+<line x1="618.7" y1="504.0" x2="900.0" y2="504.0" stroke="#CFC9BC" stroke-width="0.6"/>
+<circle cx="622.2" cy="520.5" r="2.3" fill="#9E6F21"/>
+<text x="630.7" y="524.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" fill="#3B404C"><tspan font-weight="600" fill="#141821">Dec 17:</tspan> Cambrian Explosion (539 Myr)</text>
+<circle cx="622.2" cy="542.5" r="2.3" fill="#9E6F21"/>
+<text x="630.7" y="546.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="600" fill="#141821">Dec 25–30:</text>
+<text x="630.7" y="559.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">Dinosaurs (impact Dec 30, 06:24)</text>
+<circle cx="622.2" cy="572.5" r="2.3" fill="#9E6F21"/>
+<text x="630.7" y="576.0" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="600" fill="#141821">Dec 31, 23:48:</text>
+<text x="630.7" y="589.5" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.0" fill="#3B404C">Homo sapiens arrives (300 kyr)</text>
+</svg>

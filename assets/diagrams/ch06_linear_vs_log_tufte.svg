@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 264" width="900" height="264" role="img" aria-label="Linear versus Logarithmic comparison of 13.8 billion years">
+<text x="12" y="15" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" letter-spacing="1.0" fill="#141821">A. TRUE LINEAR SCALE</text>
+<text x="888" y="15" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.2" fill="#8E242B">Homo sapiens = 0.0022% of width (0.02 px — invisible without zoom)</text>
+<rect x="12" y="34" width="587.8" height="23" fill="#111E40"/>
+<rect x="599.8" y="34" width="34.3" height="23" fill="#1E356B"/>
+<rect x="634.1" y="34" width="219.7" height="23" fill="#1C5D5E"/>
+<rect x="853.8" y="34" width="34.2" height="23" fill="#9E6F21"/>
+<rect x="885.8" y="30" width="2.4" height="31" fill="#8E242B"/>
+<text x="305.9" y="49" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.8" font-weight="600" fill="#FBF9F4">Before Earth (9.26 Gyr — 67%)</text>
+<text x="743.9" y="49" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.5" font-weight="600" fill="#FBF9F4">Microbial Earth (3.46 Gyr)</text>
+<line x1="853.8" y1="34" x2="853.8" y2="27" stroke="#9E6F21" stroke-width="1.1"/>
+<text x="882.0" y="25" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="8.8" font-weight="600" fill="#9E6F21">Cambrian (539 Myr)</text>
+<line x1="12.0" y1="57" x2="12.0" y2="66" stroke="#6E6A60" stroke-width="0.9"/>
+<text x="12.0" y="77" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.2" font-weight="600" fill="#141821">Big Bang <tspan font-family="'BookMono', 'IBM Plex Mono', monospace" font-weight="400" fill="#6E6A60">13.8 Gyr</tspan></text>
+<line x1="599.8" y1="57" x2="599.8" y2="66" stroke="#6E6A60" stroke-width="0.9"/>
+<text x="595.8" y="77" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.2" font-weight="600" fill="#141821">Earth forms <tspan font-family="'BookMono', 'IBM Plex Mono', monospace" font-weight="400" fill="#6E6A60">4.54 Gyr</tspan></text>
+<text x="888.0" y="77" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.1" font-weight="700" fill="#8E242B">Dinosaurs + all human history → right edge</text>
+<line x1="12" y1="95" x2="888" y2="95" stroke="#E3DDD0" stroke-width="1"/>
+<text x="12" y="116" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="10.2" font-weight="700" letter-spacing="1.0" fill="#141821">B. LOGARITHMIC LENS</text>
+<text x="888" y="116" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="9.2" fill="#1E356B">Each equal step zooms 10× closer to today (years before present)</text>
+<line x1="12" y1="178" x2="888" y2="178" stroke="#1E356B" stroke-width="1.8"/>
+<line x1="17.7" y1="173" x2="17.7" y2="159" stroke="#111E40" stroke-width="1.1"/>
+<text x="17.7" y="144" text-anchor="start" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#111E40">Big Bang</text>
+<text x="17.7" y="156" text-anchor="start" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">13.8 Gyr</text>
+<line x1="63.7" y1="183" x2="63.7" y2="212" stroke="#1E356B" stroke-width="1.1"/>
+<text x="63.7" y="226" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#1E356B">Earth Forms</text>
+<text x="63.7" y="238" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">4.54 Gyr</text>
+<line x1="151.8" y1="173" x2="151.8" y2="159" stroke="#1C5D5E" stroke-width="1.1"/>
+<text x="151.8" y="144" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#1C5D5E">Cambrian Life</text>
+<text x="151.8" y="156" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">539 Myr</text>
+<line x1="238.7" y1="183" x2="238.7" y2="212" stroke="#1C5D5E" stroke-width="1.1"/>
+<text x="238.7" y="226" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#1C5D5E">K–Pg Impact</text>
+<text x="238.7" y="238" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">66 Myr</text>
+<line x1="369.3" y1="173" x2="369.3" y2="159" stroke="#355E4B" stroke-width="1.1"/>
+<text x="369.3" y="144" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#355E4B">Genus Homo</text>
+<text x="369.3" y="156" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">2.8 Myr</text>
+<line x1="461.7" y1="183" x2="461.7" y2="212" stroke="#9E6F21" stroke-width="1.1"/>
+<text x="461.7" y="226" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#9E6F21">Homo sapiens</text>
+<text x="461.7" y="238" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">300 kyr</text>
+<line x1="594.8" y1="173" x2="594.8" y2="159" stroke="#9E6F21" stroke-width="1.1"/>
+<text x="594.8" y="144" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#9E6F21">Agriculture</text>
+<text x="594.8" y="156" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">12 kyr</text>
+<line x1="629.4" y1="183" x2="629.4" y2="212" stroke="#A64B2A" stroke-width="1.1"/>
+<text x="629.4" y="226" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#A64B2A">Writing</text>
+<text x="629.4" y="238" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">5.2 kyr</text>
+<line x1="738.7" y1="173" x2="738.7" y2="159" stroke="#A64B2A" stroke-width="1.1"/>
+<text x="738.7" y="144" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#A64B2A">Pendulum</text>
+<text x="738.7" y="156" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">1656 CE</text>
+<polyline points="806.9,183 806.9,203 820.9,212" fill="none" stroke="#8E242B" stroke-width="1.1"/>
+<text x="820.9" y="226" text-anchor="middle" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#8E242B">Atomic Clock</text>
+<text x="820.9" y="238" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">1955 CE</text>
+<line x1="888.0" y1="173" x2="888.0" y2="159" stroke="#8E242B" stroke-width="1.1"/>
+<text x="888.0" y="144" text-anchor="end" font-family="'BookSans', 'IBM Plex Sans', sans-serif" font-size="9.4" font-weight="700" fill="#8E242B">Now</text>
+<text x="888.0" y="156" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.4" fill="#3B404C">2026 CE</text>
+<line x1="31.0" y1="172" x2="31.0" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="9.0" y="188" width="44" height="14" fill="#FBF9F4"/>
+<text x="31.0" y="198" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">10<tspan dy="-3.5" font-size="6.6">10</tspan><tspan dy="3.5"> yr</tspan></text>
+<line x1="126.3" y1="172" x2="126.3" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="104.3" y="188" width="44" height="14" fill="#FBF9F4"/>
+<text x="126.3" y="198" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">10<tspan dy="-3.5" font-size="6.6">9</tspan><tspan dy="3.5"> yr</tspan></text>
+<line x1="221.5" y1="172" x2="221.5" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="199.5" y="188" width="44" height="14" fill="#FBF9F4"/>
+<text x="221.5" y="198" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">10<tspan dy="-3.5" font-size="6.6">8</tspan><tspan dy="3.5"> yr</tspan></text>
+<line x1="316.7" y1="172" x2="316.7" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="294.7" y="188" width="44" height="14" fill="#FBF9F4"/>
+<text x="316.7" y="198" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">10<tspan dy="-3.5" font-size="6.6">7</tspan><tspan dy="3.5"> yr</tspan></text>
+<line x1="411.9" y1="172" x2="411.9" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="389.9" y="188" width="44" height="14" fill="#FBF9F4"/>
+<text x="411.9" y="198" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">10<tspan dy="-3.5" font-size="6.6">6</tspan><tspan dy="3.5"> yr</tspan></text>
+<line x1="507.1" y1="172" x2="507.1" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="485.1" y="188" width="44" height="14" fill="#FBF9F4"/>
+<text x="507.1" y="198" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">10<tspan dy="-3.5" font-size="6.6">5</tspan><tspan dy="3.5"> yr</tspan></text>
+<line x1="602.3" y1="172" x2="602.3" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="580.3" y="188" width="44" height="14" fill="#FBF9F4"/>
+<text x="602.3" y="198" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">10<tspan dy="-3.5" font-size="6.6">4</tspan><tspan dy="3.5"> yr</tspan></text>
+<line x1="697.6" y1="172" x2="697.6" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="675.6" y="188" width="44" height="14" fill="#FBF9F4"/>
+<text x="697.6" y="198" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">1,000 yr</text>
+<line x1="792.8" y1="172" x2="792.8" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="768.8" y="188" width="44" height="14" fill="#FBF9F4"/>
+<text x="790.8" y="198" text-anchor="middle" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">100 yr</text>
+<line x1="888.0" y1="172" x2="888.0" y2="184" stroke="#1E356B" stroke-width="1"/>
+<rect x="858.0" y="188" width="32" height="14" fill="#FBF9F4"/>
+<text x="888.0" y="198" text-anchor="end" font-family="'BookMono', 'IBM Plex Mono', monospace" font-size="8.6" fill="#6E6A60">10 yr</text>
+<circle cx="17.7" cy="178" r="4.2" fill="#FBF9F4" stroke="#111E40" stroke-width="2.1"/>
+<circle cx="63.7" cy="178" r="4.2" fill="#FBF9F4" stroke="#1E356B" stroke-width="2.1"/>
+<circle cx="151.8" cy="178" r="4.2" fill="#FBF9F4" stroke="#1C5D5E" stroke-width="2.1"/>
+<circle cx="238.7" cy="178" r="4.2" fill="#FBF9F4" stroke="#1C5D5E" stroke-width="2.1"/>
+<circle cx="369.3" cy="178" r="4.2" fill="#FBF9F4" stroke="#355E4B" stroke-width="2.1"/>
+<circle cx="461.7" cy="178" r="4.2" fill="#FBF9F4" stroke="#9E6F21" stroke-width="2.1"/>
+<circle cx="594.8" cy="178" r="4.2" fill="#FBF9F4" stroke="#9E6F21" stroke-width="2.1"/>
+<circle cx="629.4" cy="178" r="4.2" fill="#FBF9F4" stroke="#A64B2A" stroke-width="2.1"/>
+<circle cx="738.7" cy="178" r="4.2" fill="#FBF9F4" stroke="#A64B2A" stroke-width="2.1"/>
+<circle cx="806.9" cy="178" r="4.2" fill="#FBF9F4" stroke="#8E242B" stroke-width="2.1"/>
+<circle cx="888.0" cy="178" r="4.2" fill="#FBF9F4" stroke="#8E242B" stroke-width="2.1"/>
+</svg>
