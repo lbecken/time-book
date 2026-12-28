@@ -401,8 +401,8 @@
   "credit": "Library of Congress, Washington",
   "licence": "Public domain",
   "source": "https://www.loc.gov/pictures/item/2015645126/",
-  "w": 1800,
-  "h": 931
+  "w": 2296,
+  "h": 1101
  },
  "wheat1": {
   "file": "wheat1.jpg",
@@ -457,5 +457,14 @@
   "source": "https://www.artic.edu/artworks/16560",
   "w": 1200,
   "h": 842
+ },
+ "vishnu": {
+  "file": "vishnu.jpg",
+  "title": "Vishnu on the serpent Ananta, with Lakshmi and Brahma, chromolithograph",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/ycr73tez",
+  "w": 1800,
+  "h": 1250
  }
 }

@@ -15,7 +15,8 @@ T=[
 ('horse','img/src2/horse.jpg',2300,'Eadweard Muybridge, “Sallie Gardner” running, Palo Alto, June 1878',LOC,P0,l+'97502309/',{}),
 ('bird','img/src2/bird.jpg',1800,'Étienne-Jules Marey, Bird in Flight, 1886',MET,CC0,m+'286544',{}),
 ('seurat','img/src2/seurat.jpg',1686,'Georges Seurat, A Sunday on La Grande Jatte, 1884–86',AIC,CC0,a+'27992',{}),
-('broadway','img/src2/broadway.jpg',1800,'Lunch hour on lower Broadway, New York, 1892',LOC,P0,l+'2015645126/',{}),
+('broadway','img/src2/broadway.jpg',2296,'Lunch hour on lower Broadway, New York, 1892',LOC,P0,l+'2015645126/',dict(crop=(.0955,.5,.4925,.868))),
+('vishnu','img/src2/vishnu.jpg',1800,'Vishnu on the serpent Ananta, with Lakshmi and Brahma, chromolithograph',WEL,P0,w+'ycr73tez',{}),
 *[(f'wheat{i}',f'img/src2/wheat{i}.jpg',1200,'Claude Monet, '+t+', 1890–91',AIC,CC0,a+n,{}) for i,t,n in((1,'Stacks of Wheat (End of Summer)','64818'),(2,'Stack of Wheat','111318'),(3,'Stacks of Wheat (End of Day, Autumn)','14624'),(4,'Stack of Wheat (Thaw, Sunset)','100191'),(5,'Stacks of Wheat (Sunset, Snow Effect)','81545'),(6,'Stack of Wheat (Snow Effect, Overcast Day)','16560'))],
 ]
 for id,src,wd,t,cr,li,pg,o in T:
