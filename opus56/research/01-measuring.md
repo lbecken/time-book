@@ -142,6 +142,14 @@ Fact dossier, compiled 28 Dec 2026. Confidence tags: (high) authoritative source
 - Riefler (1889): 0.01 s/day (high) [source: NIST Walk]. Shortt free pendulum (1921): about 1 s/year; a 1984 test found stability of 200 µs/day, equal to 1 s in 12 years, and it was sensing the Moon and Sun's tidal pull (high) [source: Wikipedia citing Boucheron 1985-86, https://en.wikipedia.org/wiki/Shortt%E2%80%93Synchronome_clock]
 - Wristwatches: Breguet made one for Caroline Murat, Queen of Naples (ordered 1810, delivered 1812, now lost) (high) [source: Louvre/Breguet, https://mini-site.louvre.fr/breguet/EN/html/1.2.1.6.html]. Men thought them feminine until the First World War (high) [source: Bloomberg, https://www.bloomberg.com/news/articles/2019-09-24/how-world-war-i-changed-watches-forever]
 
+**Added while writing chapter 4**
+- Strasbourg cathedral clocks: first 1352-54; second completed 1574 (Dasypodius, Habrecht); present movement by Schwilgué, built 1838-43 (sources differ on the inauguration date) (high) [source: https://en.wikipedia.org/wiki/Strasbourg_astronomical_clock]
+- H4 is about 13 cm across and ticks five times a second; the Board held back the second £10,000 until "other makers could produce similar timekeepers" (high) [source: RMG, https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem; size, Wikipedia "John Harrison"]
+- Final payment of £8,750 voted by Parliament in 1773, when Harrison was 80 (high) [source: https://en.wikipedia.org/wiki/John_Harrison]
+- Foucault pendulum, Panthéon: 67 m, period about 16.5 s (high) [source: https://en.wikipedia.org/wiki/List_of_Foucault_pendulums]
+- Met table clock 17.190.634, 1568: signed Caspar Behaim, movement *probably* Jeremias Metzger; 36.2 cm high (med; the Met page itself could not be opened, read through a search summary and the Met API) [source: https://www.metmuseum.org/art/collection/search/209211]
+- Farming reached Greece about 7000-6500 BC (high) [source: https://en.wikipedia.org/wiki/Neolithic_Greece]
+
 ## 5. ONE TIME FOR ALL
 
 - Before railways every town kept its own noon. Bristol ran about 10 min behind London, Oxford 5 (high) [source: https://secretbristol.com/corn-exchange-clock-bristol-time/]

@@ -28,7 +28,7 @@
  },
  "metzger-night": {
   "file": "metzger-night.jpg",
-  "title": "Astronomical table clock, Jeremias Metzger, Augsburg, 1568",
+  "title": "Astronomical table clock, signed by Caspar Behaim, movement probably by Jeremias Metzger, 1568",
   "credit": "The Metropolitan Museum of Art, New York",
   "licence": "CC0",
   "source": "https://www.metmuseum.org/art/collection/search/209211",
@@ -95,8 +95,8 @@
   "credit": "Illustration made for this book",
   "licence": "Own work",
   "source": "",
-  "w": 600,
-  "h": 840
+  "w": 2000,
+  "h": 2800
  },
  "flip": {
   "file": "flip.jpg",
