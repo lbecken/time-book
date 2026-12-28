@@ -106,5 +106,221 @@
   "source": "",
   "w": 3300,
   "h": 1980
+ },
+ "earth": {
+  "file": "earth.jpg",
+  "title": "Eastern Hemisphere, Suomi NPP satellite",
+  "credit": "NASA Goddard Space Flight Center",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001788",
+  "w": 2400,
+  "h": 2400
+ },
+ "stonehenge": {
+  "file": "stonehenge.jpg",
+  "title": "Stonehenge, photochrom print, c. 1890-1900",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/item/2002708089/",
+  "w": 2300,
+  "h": 2309
+ },
+ "senenmut": {
+  "file": "senenmut.jpg",
+  "title": "Astronomical ceiling from the tomb of Senenmut, c. 1473-1458 BC. Facsimile by Charles K. Wilkinson",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/544566",
+  "w": 1134,
+  "h": 1280
+ },
+ "aztecstone": {
+  "file": "aztecstone.jpg",
+  "title": "Coronation Stone of Moctezuma Xocoyotzin, 1503",
+  "credit": "The Art Institute of Chicago",
+  "licence": "CC0",
+  "source": "https://www.artic.edu/artworks/75644",
+  "w": 1567,
+  "h": 2009
+ },
+ "junepage": {
+  "file": "junepage.jpg",
+  "title": "Calendar page for June, from a Book of Hours, Rouen, c. 1510",
+  "credit": "The Cleveland Museum of Art",
+  "licence": "CC0",
+  "source": "https://www.clevelandart.org/art/2011.65.b",
+  "w": 1500,
+  "h": 2196
+ },
+ "kenyah": {
+  "file": "kenyah.jpg",
+  "title": "Two Kenyah people consulting the shadow pole, Sarawak. Platinum print, early 20th century",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/uxynse9t",
+  "w": 2243,
+  "h": 2981
+ },
+ "shadowclock": {
+  "file": "shadowclock.jpg",
+  "title": "Shadow clock, marble, Thebes, 305-30 BC",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/576278",
+  "w": 1700,
+  "h": 1225
+ },
+ "butterfield": {
+  "file": "butterfield.jpg",
+  "title": "Butterfield sundial, France, 1700s",
+  "credit": "The Cleveland Museum of Art",
+  "licence": "CC0",
+  "source": "https://www.clevelandart.org/art/1942.490",
+  "w": 1500,
+  "h": 1696
+ },
+ "baboon": {
+  "file": "baboon.jpg",
+  "title": "Water clock with a baboon, faience, 664-30 BC",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/572126",
+  "w": 1300,
+  "h": 1360
+ },
+ "winds": {
+  "file": "winds.jpg",
+  "title": "Tower of the Winds, Athens, 19th-century photograph",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/item/94513366/",
+  "w": 1700,
+  "h": 2297
+ },
+ "elephant": {
+  "file": "elephant.jpg",
+  "title": "The Elephant Clock, folio from al-Jazari, dated 1315",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/451402",
+  "w": 2300,
+  "h": 3215
+ },
+ "hourglass": {
+  "file": "hourglass.jpg",
+  "title": "Hourglass, 18th century",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/202374",
+  "w": 900,
+  "h": 1416
+ },
+ "lievens": {
+  "file": "lievens.jpg",
+  "title": "Jan Lievens, Philosopher with an Hourglass, 17th century",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/392073",
+  "w": 1200,
+  "h": 1350
+ },
+ "gare": {
+  "file": "gare.jpg",
+  "title": "Claude Monet, Arrival of the Normandy Train, Gare Saint-Lazare, 1877",
+  "credit": "The Art Institute of Chicago",
+  "licence": "CC0",
+  "source": "https://www.artic.edu/artworks/16571",
+  "w": 1686,
+  "h": 1265
+ },
+ "greenwich": {
+  "file": "greenwich.jpg",
+  "title": "Observatory, Greenwich. Half of a stereograph, Keystone View Company, 1904",
+  "credit": "Library of Congress, Prints and Photographs Division",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/item/2019637858/",
+  "w": 1500,
+  "h": 1662
+ },
+ "atomtrap": {
+  "file": "atomtrap.jpg",
+  "title": "A laser cooling experiment: sodium atoms held by six laser beams, 1991",
+  "credit": "H. Mark Helfer / NIST",
+  "licence": "Public domain",
+  "source": "https://www.nist.gov/atomic-clocks/brief-history-atomic-time",
+  "w": 1500,
+  "h": 2250
+ },
+ "nistf4": {
+  "file": "nistf4.jpg",
+  "title": "The caesium fountain clock NIST-F4, Boulder, Colorado",
+  "credit": "R. Eskalis / NIST",
+  "licence": "Public domain",
+  "source": "https://www.nist.gov/atomic-clocks/fountains-atoms-exquisite-timekeepers",
+  "w": 1560,
+  "h": 1256
+ },
+ "nbs1": {
+  "file": "nbs1.jpg",
+  "title": "NBS-1, the first caesium clock of the US National Bureau of Standards",
+  "credit": "NIST",
+  "licence": "Public domain",
+  "source": "https://www.nist.gov/atomic-clocks/brief-history-atomic-time",
+  "w": 1700,
+  "h": 1310
+ },
+ "bean": {
+  "file": "bean.jpg",
+  "title": "Vapour cell of an experimental chip-scale optical clock, with a coffee bean",
+  "credit": "M. Hummon / NIST",
+  "licence": "Public domain",
+  "source": "https://www.nist.gov/atomic-clocks/brief-history-atomic-time",
+  "w": 1400,
+  "h": 1138
+ },
+ "alion": {
+  "file": "alion.jpg",
+  "title": "At work on the aluminium-ion clock, NIST, 2025",
+  "credit": "R. Jacobson / NIST",
+  "licence": "Public domain",
+  "source": "https://www.nist.gov/news-events/news/2025/07/nist-ion-clock-sets-new-record-most-accurate-clock-world",
+  "w": 2400,
+  "h": 1600
+ },
+ "moon": {
+  "file": "moon.jpg",
+  "w": 150,
+  "h": 150,
+  "title": "Full Moon, Lunar Reconnaissance Orbiter",
+  "credit": "NASA Goddard Space Flight Center",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000868"
+ },
+ "station": {
+  "file": "station.jpg",
+  "title": "A station clock with two minute hands (3D illustration)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 2300,
+  "h": 2760
+ },
+ "antikythera": {
+  "file": "antikythera.jpg",
+  "title": "The gears of the Antikythera mechanism, exploded (3D illustration)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 4200,
+  "h": 2009
+ },
+ "elevendays": {
+  "file": "elevendays.jpg",
+  "title": "William Hogarth, An Election Entertainment, 1755 (detail)",
+  "credit": "The Metropolitan Museum of Art, New York",
+  "licence": "CC0",
+  "source": "https://www.metmuseum.org/art/collection/search/368373",
+  "w": 1174,
+  "h": 856
  }
 }

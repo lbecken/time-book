@@ -288,6 +288,45 @@ Sources: NIST Walk (URL in §4) and entries above; verge from arXiv 1604.06681 a
 - **NIST's Walk** says medieval Europe's technology "virtually ceased". Do not repeat that; its clock figures are fine.
 - **Not verified, so omitted:** the 1073 Chinese drought origin of incense clocks; Robertus Anglicus' 1271 clockmaker remark; any accuracy figure for Su Song.
 
+## 11. ADDED WHILE WRITING PART 1 (28 Dec 2026)
+
+Checked against the source given, in some cases through a search summary of it. "Computed" means calculated for this book; the scripts are in `book/tools/` and `book/lib/`.
+
+**Prologue**
+- One minute of the world: 252 births, 121 deaths [UN, Vital Statistics Report, Series A 2026, https://unstats.un.org/unsd/demographic-social/products/vitstats/Sets/Series_A_2026.pdf]; about 44 lightning flashes a second [NASA, https://ntrs.nasa.gov/search.jsp?R=20020051098]. Red blood cells: 2-3 million a second (med; estimates differ); all cells about 330 billion a day [Sender & Milo 2021, doi:10.1038/s41591-020-01182-9]. Orbit, sunlight, caesium and fingernail figures computed.
+- "Time" is the most used noun, then "person" and "year" (Oxford English Corpus, June 2006) (high) [https://www.nbcnews.com/id/wbna13474716]
+
+**Chapters 1 and 2**
+- Moon phases, equation of time and analemma for 2027: computed from JPL DE421. Extremes +16 min 27 s (3 Nov) and -14 min 12 s (11 Feb).
+- Newgrange: light enters for 17 minutes around the winter solstice; passage 19 m (high) [Ray 1989, https://ui.adsabs.harvard.edu/abs/1989Natur.337..343R/abstract]
+- Nebra disc: 32 stars, two edge arcs of 82 degrees, five phases of making (high) [https://en.wikipedia.org/wiki/Nebra_sky_disc; https://www.oeaw.ac.at/en/news/the-nebra-sky-disc-dates-from-the-early-bronze-age]
+- Senenmut: facsimile by C. K. Wilkinson [https://www.metmuseum.org/art/collection/search/544566]; reading of the 24-part circles left open [https://aea.mcmaster.ca/index.php/en/database/ars/ar1-type-menu/tomb-of-senenmut]
+- 46 BC had 445 days = 355 + 23 + 67 (high)
+- No evidence of "eleven days" riots [Poole 1995, https://insight.cumbria.ac.uk/id/eprint/684/]
+- "It is no holiday if you have to have it alone": letter to Pravda, 1929 (med; read in translation) [https://www.history.com/news/soviet-union-stalin-weekend-labor-policy]
+
+**Chapter 3**
+- Karnak water jar: shape and month scales [https://aea.mcmaster.ca/index.php/en/database/water-clocks/wco-1-amenhotep-iii-karnak]. Computed: outflow speed of level stays within 16% until nine tenths of the depth is gone.
+- Ctesibius [https://www.cabinet.ox.ac.uk/node/9787; https://mathshistory.st-andrews.ac.uk/HistTopics/Water_clocks/]; Tower of the Winds, 12 m, eight sides [https://www.worldhistory.org/article/1044/tower-of-the-winds]
+- Su Song [https://collection.sciencemuseumgroup.org.uk/objects/co894]; al-Jazari and incense clocks [https://www.cabinet.ox.ac.uk/node/9789]
+- Kenyah shadow pole [Hose & McDougall 1912; picture https://wellcomecollection.org/works/uxynse9t]
+
+**Chapter 5**
+- Bristol Corn Exchange clock with two minute hands [https://atlasobscura.com/places/corn-exchange-dualtime-clock]; *Curtis v. March* [https://dorchestercivicsociety.org.uk/dorchester-time/]
+- London-Bristol in 1841 in about four hours, most of a day by coach (med: widely repeated, period timetable not seen)
+- French station clocks: outside Paris time, inside five minutes slow until 1911 (high) [https://en.wikipedia.org/wiki/Railway_time; IANA tz list]
+- 1884 vote on 13 Oct: 21 ayes, 1 no, 2 abstentions; Salvador added later, 22. Greenwich charts: 65% of ships, 72% of tonnage. Letters proposed Jerusalem, Bethlehem and the Great Pyramid (high) [Gutenberg 17759]
+- France, law of 9 March 1911: Paris mean time "retarded by nine minutes twenty-one seconds" (high)
+- Ruth Belville: from 1892 to about 1940; father from 1836, then mother; about GBP 4 a year (high) [https://www.rmg.co.uk/stories/time/greenwich-time-lady-ruth-belville]
+- Computed from tz 2026e and 5,761 land points: 58% of land keeps within 30 minutes of the Sun, 39% is more than 30 minutes ahead, under 3% is behind. Kashgar 2 h 56 ahead, Nome 2 h 02, Vigo 1 h 35, Mendoza 1 h 35 (standard time).
+
+**Chapter 6**
+- Maxwell 1870 confirmed word for word, with the spelling "wave-length", in *Scientific Papers* II (1890) [https://archive.org/details/scientificpapers02maxwuoft]
+- Seasonal length of day: April is about 1.1 ms longer than July, both in 1962-90 and 2015-26. Computed from IERS EOP 20 C04.
+- 28th CGPM: UTC runs without leap seconds from 20 May 2027; limit of one hour on UT1-UTC [https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027; section 6 above]
+- GPS: about 20,200 km, some 30 satellites in service (32 in Apr 2026) [https://www.gps.gov/node/198; Lockheed Martin 2026]. Signal delays on p. 72 computed from the drawing's geometry: 68 to 74 ms.
+- GPS ranging drift without relativity: 38 us x c = 11.4 km a day.
+
 ## SOURCES (main)
 
 - Agnew, D. C. "A global timekeeping problem postponed by global warming." *Nature* 628, 333 (2024). doi:10.1038/s41586-024-07170-0

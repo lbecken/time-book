@@ -7,7 +7,7 @@ const faces = fs.readdirSync(__dirname + '/fonts').filter(f => f.endsWith('.ttf'
   return `@font-face{font-family:${m[1].replace("SerifD","BookDisplay").replace("Serif","BookSerif")};src:url(../fonts/${f});font-weight:${m[3]};${m[2] ? `font-stretch:${m[2]}%;` : ''}font-style:${m[4] ? 'italic' : 'normal'};unicode-range:${R}}`;
 }).join('\n');
 (async () => {
-  const pages = files.flatMap(f => { const m = require('./chapters/' + f); return typeof m === 'function' ? m() : m; });
+  const pages = []; for (const f of files) { const m = require('./chapters/' + f); pages.push(...(typeof m === 'function' ? m(pages) : m)); }
   fs.mkdirSync(__dirname + '/build', { recursive: true });
   const html = `<!doctype html><html lang="en-GB"><meta charset="utf-8"><title>The Unstoppable River</title><base href="../"><style>${faces.replace(/\.\.\/fonts/g, 'fonts')}</style><link rel="stylesheet" href="styles/book.css"><body>${pages.join('\n')}</body></html>`;
   const out = `${__dirname}/build/${name}.html`; fs.writeFileSync(out, html);
@@ -19,7 +19,7 @@ const faces = fs.readdirSync(__dirname + '/fonts').filter(f => f.endsWith('.ttf'
     const mm = 96 / 25.4, bad = [];
     for (const pg of document.querySelectorAll('.page')) {
       const P = pg.getBoundingClientRect(), n = pg.dataset.n, folio = !!pg.querySelector('.folio'), lim = P.bottom - (folio ? 15.5 : 5) * mm;
-      const leaves = [...pg.querySelectorAll('p,h1,h2,h3,h4,.cap,.lead,.quote,.q,.ref,.big,.eq,td,th,.t0,.by')].filter(e => !e.closest('.folio') && !e.closest('svg') && e.textContent.trim() && !e.closest('[data-ok]'));
+      const leaves = [...pg.querySelectorAll('p,h1,h2,h3,h4,.cap,.lead,.quote,.q,.ref,.big,.eq,.pause,td,th,.t0,.by')].filter(e => !e.closest('.folio') && !e.closest('svg') && e.textContent.trim() && !e.closest('[data-ok]'));
       for (const e of leaves) for (const r of e.getClientRects()) { if (r.width < 1) continue;
         if (r.bottom > lim + 1 || r.top < P.top + 3 * mm || r.left < P.left + 4 * mm || r.right > P.right - 4 * mm) { bad.push(`p${n} out of area: "${e.textContent.trim().slice(0, 50)}" b=${((r.bottom - P.top) / mm).toFixed(0)}mm r=${((r.right - P.left) / mm).toFixed(0)}mm`); break; } }
       const boxes = leaves.filter(e => !leaves.some(o => o !== e && e.contains(o))).flatMap(e => [...e.getClientRects()].filter(r => r.width > 2 && r.height > 2).map(r => ({ e, r })));

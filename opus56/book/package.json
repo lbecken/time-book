@@ -1,1 +1,15 @@
-{ "name": "the-unstoppable-river", "private": true, "description": "Builds the book from HTML to PDF", "scripts": { "sample": "node build.js sample 00-front 01-opener 04-mechanical 15-atlas 26-loop 27-forever 28-eternal 99-credits" }, "dependencies": { "d3-geo": "^3.1.1", "topojson-client": "^3.1.0" } }
+{
+  "name": "the-unstoppable-river",
+  "private": true,
+  "description": "Builds the book from HTML to PDF",
+  "scripts": {
+    "sample": "node build.js sample 00-front 01-opener 04-mechanical 15-atlas 26-loop 27-forever 28-eternal 99-credits",
+    "part1": "node build.js part1 00-front 00b-prologue 01-opener 01-sky 02-calendars 03-shadow 04-mechanical 05-onetime 06-atom 15-atlas 26-loop 27-forever 28-eternal 99-credits"
+  },
+  "dependencies": {
+    "@photostructure/tz-lookup": "^11.8.0",
+    "d3-geo": "^3.1.1",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

@@ -1,7 +1,7 @@
 # TIME: The unstoppable river. Book plan
 
 304 pages, 250 × 300 mm portrait, PDF for screen. Seven parts, 29 chapters, a prologue and an epilogue.
-Pages marked ✅ are finished in the sample.
+Pages marked ✅ are finished.
 
 ## 1. The idea
 
@@ -31,38 +31,38 @@ A curious adult who likes being taken seriously. Plain words, short explanations
 | 4–5 ✅ | Augustine's "What, then, is time?"; imprint; title |
 | 6–7 ✅ | Contents, drawn to scale |
 | 8–9 ✅ | This book is also a clock; things that come back |
-| 10–11 | **Prologue.** One minute, everywhere at once: a birth, a heartbeat, a landslide, a photon, a glacier |
-| 12–13 | Eight meanings of one small word: duration, date, order, rhythm, change, now, history, eternity |
-| 14–15 | How to read this book; the seven questions |
+| 10–11 ✅ | **Prologue.** One minute, everywhere at once: births, heartbeats, lightning, sunlight, fingernails |
+| 12–13 ✅ | Eight meanings of one small word: duration, date, order, rhythm, change, now, history, eternity |
+| 14–15 ✅ | How to read this book; the seven questions |
 
 ### Part 1 · Measuring time (16–75)
 | Pages | Spread | Main picture |
 |---|---|---|
 | 16–17 ✅ | Part opener | Star trails from the Space Station |
-| 18–19 | **1 The sky is a clock.** Opener | Sunrise over a stone circle |
-| 20–21 | Day, month, year: three wheels that do not mesh | The 10.9-day gap drawn as gears |
-| 22–23 | Two noons are never the same length | Figure-eight of the Sun through a year |
-| 24–25 | The first markers: what is evidence, what is hope | Notched bones, Newgrange, Nebra disc, with certainty dots |
-| 26–27 | Why 24, why 60, why seven | Wheel that derives the order of the weekdays |
-| 28–29 | **2 The calendar makers.** Opener | Maya or Aztec date stone |
-| 30–31 | Caesar's year of confusion; the ten days that vanished | October 1582 as a torn page |
-| 32–33 | What year is it in 2027? | Twelve calendars on one wheel |
-| 34–35 | Ten hours a day: the calendars that failed | French decimal watch, Soviet five-day week |
-| 36–37 | **3 Shadow, water, sand, fire.** Opener | Egyptian shadow clock |
-| 38–39 | How a sundial works | Cutaway, with a dial to build |
-| 40–41 | Water that counts | Karnak, Ctesibius and the Tower of the Winds in section |
-| 42–43 | The bronze computer of Antikythera | Exploded 3D gear train |
-| 44–45 | An elephant, a tower and a stick of incense | Al-Jazari; Su Song's tower in cutaway |
+| 18–19 ✅ | **1 The sky is a clock.** Opener | Stonehenge in the 1890s |
+| 20–21 ✅ | Day, month, year: three wheels that do not mesh | The 10.9-day gap drawn as gears |
+| 22–23 ✅ | Two noons are never the same length | Figure-eight of the Sun through a year |
+| 24–25 ✅ | The first markers: what is evidence, what is hope | Notched bones, Newgrange, Nebra disc, with certainty dots |
+| 26–27 ✅ | Why 24, why 60, why seven | Wheel that derives the order of the weekdays |
+| 28–29 ✅ | **2 The calendar makers.** Opener | Aztec coronation stone, 1503 |
+| 30–31 ✅ | Caesar's year of confusion; the ten days that vanished | October 1582 complete; two thousand years of spring |
+| 32–33 ✅ | What year is it in 2027? | Twelve calendars on one wheel |
+| 34–35 ✅ | Ten hours a day: the calendars that failed | French decimal dial, Soviet five-day week |
+| 36–37 ✅ | **3 Shadow, water, sand, fire.** Opener | A Kenyah shadow pole in Borneo |
+| 38–39 ✅ | How a sundial works | Cutaway, with a dial to build |
+| 40–41 ✅ | Water that counts | Karnak, Ctesibius and the Tower of the Winds in section |
+| 42–43 ✅ | The bronze computer of Antikythera | Exploded 3D gear train |
+| 44–45 ✅ | An elephant, a tower and a stick of incense | Al-Jazari; Su Song's tower in cutaway |
 | 46–57 ✅ | **4 The mechanical hour** (six spreads) | 3D escapement, decoded Prague dial, pendulums to scale, globe, seven centuries of accuracy |
-| 58–59 | **5 One time for all.** Opener | Railway station clock with two minute hands |
-| 60–61 | When every town had its own noon | Map of Britain in local times |
-| 62–63 | The vote for Greenwich; the woman who sold the time | 1884 conference tally; Ruth Belville |
-| 64–65 | The torn map of time zones | World map: 37 offsets, not 24 |
-| 66–67 | **6 Into the atom.** Opener | Glowing caesium fountain |
-| 68–69 | What an atom does nine billion times a second | Exploded atomic clock |
-| 70–71 | Who decides what time it is? | 450 clocks, one monthly average; the end of the leap second in 2027 |
-| 72–73 | The clock in your pocket | GPS, Einstein included |
-| 74–75 | What is a clock, really? | The nucleus as the next clock; Pause |
+| 58–59 ✅ | **5 One time for all.** Opener | Railway station clock with two minute hands |
+| 60–61 ✅ | When every town had its own noon | Map of Britain in local times |
+| 62–63 ✅ | The vote for Greenwich; the woman who sold the time | 1884 conference tally; Ruth Belville |
+| 64–65 ✅ | The torn map of time zones | World map: 37 offsets, not 24 |
+| 66–67 ✅ | **6 Into the atom.** Opener | Sodium atoms held by laser light, 1991 |
+| 68–69 ✅ | What an atom does nine billion times a second | A caesium fountain in five steps |
+| 70–71 ✅ | Who decides what time it is? | 450 clocks, one monthly average; the end of the leap second in 2027 |
+| 72–73 ✅ | The clock in your pocket | GPS, Einstein included |
+| 74–75 ✅ | What is a clock, really? | The nucleus as the next clock; Pause |
 
 ### Part 2 · Feeling time (76–117)
 | Pages | Spread | Main picture |
@@ -198,7 +198,7 @@ A curious adult who likes being taken seriously. Plain words, short explanations
 | 294–295 | **Epilogue.** Six o'clock again | The clock from p. 258 shows 6:01. What will you do with today? |
 
 ### Reference (296–304)
-Glossary 296–297 · Notes and sources 298–301 · Picture credits 302 (✅ for the sample) · Index 303 · Back cover 304, where the river reaches the present.
+Glossary 296–297 · Sources 298–300 · Picture credits 301 (300–301 ✅ for the finished pages) · Index 302–303 · Back cover 304, where the river reaches the present.
 
 ## 4. Coverage of your brief
 
@@ -211,14 +211,14 @@ Glossary 296–297 · Notes and sources 298–301 · Picture credits 302 (✅ fo
 | Scales of time compared | Chapter 15, the page clock, the scale bars |
 | How passing time feels | Part 2 |
 | The fourth dimension, Einstein | Chapters 16–18 |
-| Born once, never dies; *Groundhog Day* extended | Chapters 26–28 (36 pages with their neighbours) |
+| Born once, never dies; *Groundhog Day* extended | Chapters 26–28 (30 pages) |
 | Beginning of the universe; human appearance and evolution | Chapters 12–14 |
 | The unstoppable river | The central image, the title, the running river |
 
 ## 5. *The Urantia Book* as a recurring voice
 
 - It has its own look: dark blue, gold, and a dot with an open line (a beginning and no end).
-- It appears in the front matter, briefly in Parts 2, 3 and 5, and prominently throughout Part 7, with chapter 28 as its home.
+- It appears in the front matter, closes Part 1 (p. 75), returns briefly in Parts 2, 3 and 5, and prominently throughout Part 7, with chapter 28 as its home.
 - It is introduced honestly: a 1955 religious text that presents itself as revelation, with unidentified human authorship.
 - It is quoted exactly, with paper, section and paragraph. It is never evidence for a physical claim. Where it conflicts with measurement, the measurement stands.
 - It gets real opponents (Williams, Epicurus, Lucretius) and real company (seven traditions on pp. 286–287).
@@ -242,7 +242,7 @@ Glossary 296–297 · Notes and sources 298–301 · Picture credits 302 (✅ fo
 
 | Stage | Content |
 |---|---|
-| 1 | Rest of Part 1 and the prologue |
+| 1 ✅ | Rest of Part 1 and the prologue |
 | 2 | Parts 2 and 3 |
 | 3 | Parts 4, 5 and 6 |
 | 4 | Part 7 and the epilogue |
