@@ -1,0 +1,1244 @@
+/* ==========================================================================
+   THE UNSTOPPABLE RIVER — DK × Academic Monograph Design System
+   Page Trim: Illustrated Quarto (215mm × 275mm)
+   Typography: 100% Static TrueType IBM Plex Superfamily (0 variable fonts)
+   ========================================================================== */
+
+/* --- Static Font Declarations (Contiguous weight ranges prevent faux-bold) --- */
+@font-face {
+  font-family: 'BookSerif';
+  src: url('../../assets/fonts/IBMPlexSerif-Light.ttf') format('truetype');
+  font-weight: 100 349;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookSerif';
+  src: url('../../assets/fonts/IBMPlexSerif-Regular.ttf') format('truetype');
+  font-weight: 350 474;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookSerif';
+  src: url('../../assets/fonts/IBMPlexSerif-Italic.ttf') format('truetype');
+  font-weight: 100 549;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'BookSerif';
+  src: url('../../assets/fonts/IBMPlexSerif-Medium.ttf') format('truetype');
+  font-weight: 475 549;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookSerif';
+  src: url('../../assets/fonts/IBMPlexSerif-SemiBold.ttf') format('truetype');
+  font-weight: 550 649;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookSerif';
+  src: url('../../assets/fonts/IBMPlexSerif-Bold.ttf') format('truetype');
+  font-weight: 650 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookSerif';
+  src: url('../../assets/fonts/IBMPlexSerif-BoldItalic.ttf') format('truetype');
+  font-weight: 550 900;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'BookSans';
+  src: url('../../assets/fonts/IBMPlexSans-Light.ttf') format('truetype');
+  font-weight: 100 349;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookSans';
+  src: url('../../assets/fonts/IBMPlexSans-Regular.ttf') format('truetype');
+  font-weight: 350 474;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookSans';
+  src: url('../../assets/fonts/IBMPlexSans-Italic.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'BookSans';
+  src: url('../../assets/fonts/IBMPlexSans-Medium.ttf') format('truetype');
+  font-weight: 475 549;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookSans';
+  src: url('../../assets/fonts/IBMPlexSans-SemiBold.ttf') format('truetype');
+  font-weight: 550 649;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookSans';
+  src: url('../../assets/fonts/IBMPlexSans-Bold.ttf') format('truetype');
+  font-weight: 650 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'BookMono';
+  src: url('../../assets/fonts/IBMPlexMono-Regular.ttf') format('truetype');
+  font-weight: 100 474;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookMono';
+  src: url('../../assets/fonts/IBMPlexMono-Medium.ttf') format('truetype');
+  font-weight: 475 549;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'BookMono';
+  src: url('../../assets/fonts/IBMPlexMono-SemiBold.ttf') format('truetype');
+  font-weight: 550 900;
+  font-style: normal;
+}
+
+/* --- Design Tokens --- */
+:root {
+  --paper: #FAF8F3;
+  --paper-card: #FFFFFF;
+  --paper-tint: #F2EFE6;
+  --ink: #1B1F26;
+  --ink-soft: #38404D;
+  --muted: #5A6475;
+  --rule: #DDD6C8;
+  --rule-strong: #C5BCA9;
+
+  /* 7 Part Accent Colors */
+  --p1: #B47B17; /* Horology Brass */
+  --p2: #2B3A8A; /* Cosmic Indigo */
+  --p2-dark: #182254;
+  --p2-light: #EAEDF8;
+  --p3: #C44D2D; /* Neural Coral */
+  --p4: #0E7470; /* Relativistic Teal */
+  --p5: #9B1C31; /* Entropy Crimson */
+  --p6: #5B2CA0; /* Event-Horizon Violet */
+  --p7: #2A6049; /* Existential Sage */
+
+  /* Active Part Accent (Part II) */
+  --accent: var(--p2);
+  --accent-dark: var(--p2-dark);
+  --accent-light: var(--p2-light);
+  --gold: #B47B17;
+  --gold-soft: #F9F1E2;
+
+  --page-w: 215mm;
+  --page-h: 275mm;
+}
+
+@page {
+  size: 215mm 275mm;
+  margin: 0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+html, body {
+  font-family: 'BookSerif', Georgia, serif;
+  color: var(--ink);
+  background: #232730;
+  font-size: 9.15pt;
+  line-height: 1.49;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* --- Web Preview Top Bar (Hidden in Print) --- */
+.web-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(24, 34, 84, 0.96);
+  backdrop-filter: blur(8px);
+  color: #FAF8F3;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'BookSans', sans-serif;
+  font-size: 12.5px;
+  border-bottom: 1px solid rgba(255,255,255,0.14);
+}
+.web-toolbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #F4D58D;
+}
+.web-toolbar-nav {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.web-toolbar-nav a {
+  color: #E2E8F8;
+  padding: 3px 9px;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+.web-toolbar-nav a:hover {
+  background: rgba(255,255,255,0.14);
+}
+
+@media print {
+  html, body {
+    background: var(--paper);
+  }
+  .web-toolbar {
+    display: none !important;
+  }
+  .book-container {
+    padding: 0 !important;
+    gap: 0 !important;
+  }
+  .page {
+    box-shadow: none !important;
+    margin: 0 !important;
+  }
+}
+
+.book-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 28px 0 48px;
+  gap: 24px;
+}
+
+/* --- Fixed Quarto Book Page Frame --- */
+.page {
+  position: relative;
+  width: var(--page-w);
+  height: var(--page-h);
+  background: var(--paper);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  page-break-after: always;
+  break-after: page;
+  display: flex;
+  flex-direction: column;
+}
+.page:last-child {
+  page-break-after: auto;
+  break-after: auto;
+}
+
+.page-inner {
+  position: relative;
+  flex: 1;
+  padding: 11mm 15mm 11mm 14mm;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Running Header & Footer --- */
+.running-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 2mm;
+  margin-bottom: 3.8mm;
+  border-bottom: 0.75pt solid var(--rule);
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.2pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.running-header .rh-accent {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.running-footer {
+  margin-top: auto;
+  padding-top: 2.4mm;
+  border-top: 0.6pt solid var(--rule);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.4pt;
+  color: var(--muted);
+}
+.footer-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-weight: 600;
+  padding: 1.5px 6px;
+  border-radius: 3px;
+}
+.footer-home:hover {
+  background: var(--accent-light);
+}
+.page-num {
+  font-family: 'BookMono', monospace;
+  font-weight: 600;
+  font-size: 8.2pt;
+  color: var(--ink);
+  background: var(--paper-tint);
+  padding: 1px 7px;
+  border-radius: 3px;
+}
+
+/* --- Outer Margin Thumb Tab (Clickable to Part Opener) --- */
+.thumb-tab {
+  position: absolute;
+  right: 0;
+  top: 22mm;
+  width: 6.2mm;
+  height: 31mm;
+  background: var(--accent);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px 0 0 3px;
+  font-family: 'BookSans', sans-serif;
+  font-size: 6.3pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  writing-mode: vertical-rl;
+  z-index: 10;
+}
+
+/* ==========================================================================
+   PAGE 1: SAMPLE PROOF COVER & INTERACTIVE CONTENTS
+   ========================================================================== */
+.proof-banner {
+  background: linear-gradient(135deg, var(--accent-dark) 0%, var(--accent) 100%);
+  color: #FFFFFF;
+  padding: 7.5mm 11mm 6.5mm;
+  border-radius: 6px;
+  margin-bottom: 4.5mm;
+  position: relative;
+  overflow: hidden;
+}
+.proof-kicker {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.6pt;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #F4D58D;
+  margin-bottom: 1.8mm;
+}
+.proof-title {
+  font-family: 'BookSerif', serif;
+  font-size: 24.5pt;
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.6mm;
+}
+.proof-subtitle {
+  font-family: 'BookSerif', serif;
+  font-style: italic;
+  font-size: 11.2pt;
+  color: #DCE3F9;
+  margin-bottom: 3.2mm;
+}
+.proof-meta-bar {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-family: 'BookMono', monospace;
+  font-size: 7.1pt;
+  color: #EBD8AE;
+  padding-top: 2.5mm;
+  border-top: 0.6pt solid rgba(255,255,255,0.22);
+}
+
+.section-label {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.5pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 2mm;
+}
+
+.toc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.7mm;
+  margin-bottom: 4.5mm;
+}
+.toc-row {
+  display: grid;
+  grid-template-columns: 17mm 1fr 12mm;
+  align-items: center;
+  background: var(--paper-card);
+  border: 0.75pt solid var(--rule);
+  border-left: 3pt solid var(--accent);
+  border-radius: 4px;
+  padding: 2.0mm 3.4mm;
+  transition: border-color 0.15s;
+}
+.toc-row.toc-gold {
+  border-left-color: var(--gold);
+  background: var(--gold-soft);
+}
+.toc-tag {
+  font-family: 'BookMono', monospace;
+  font-size: 7.2pt;
+  font-weight: 600;
+  color: var(--accent);
+}
+.toc-gold .toc-tag {
+  color: var(--gold);
+}
+.toc-name {
+  font-family: 'BookSans', sans-serif;
+  font-size: 8.8pt;
+  font-weight: 700;
+  color: var(--ink);
+}
+.toc-desc {
+  display: block;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.3pt;
+  font-weight: 400;
+  color: var(--muted);
+  margin-top: 0.3mm;
+}
+.toc-pg {
+  text-align: right;
+  font-family: 'BookMono', monospace;
+  font-size: 8.2pt;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.three-layers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3mm;
+  margin-bottom: 4.2mm;
+}
+.layer-card {
+  background: var(--paper-card);
+  border: 0.75pt solid var(--rule);
+  border-top: 2.4pt solid var(--accent);
+  border-radius: 4px;
+  padding: 2.8mm 3.2mm;
+}
+.layer-card.lc-gold { border-top-color: var(--gold); }
+.layer-card.lc-sage { border-top-color: var(--p7); }
+.layer-card h4 {
+  font-family: 'BookSans', sans-serif;
+  font-size: 8.1pt;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 1.1mm;
+}
+.layer-card p {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.3pt;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.palette-strip {
+  background: var(--paper-tint);
+  border: 0.75pt solid var(--rule);
+  border-radius: 5px;
+  padding: 2.8mm 4mm;
+}
+.swatch-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2.2mm;
+  margin-top: 2mm;
+}
+.swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.swatch-chip {
+  width: 100%;
+  height: 4.5mm;
+  border-radius: 3px;
+  margin-bottom: 1mm;
+}
+.swatch-label {
+  font-family: 'BookSans', sans-serif;
+  font-size: 6.4pt;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.2;
+}
+.swatch-sub {
+  font-family: 'BookSans', sans-serif;
+  font-size: 6pt;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   PAGE 2: FULL-BLEED PART II OPENER
+   ========================================================================== */
+.page-part-opener {
+  background: #0F1530;
+  color: #FFFFFF;
+}
+.part-opener-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.part-opener-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(11, 16, 40, 0.94) 0%,
+    rgba(15, 22, 54, 0.78) 38%,
+    rgba(15, 22, 54, 0.25) 68%,
+    rgba(11, 16, 40, 0.40) 100%
+  );
+}
+.part-opener-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 15mm 16mm 14mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.part-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.8pt;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #E7D2A2;
+}
+.part-top-bar a {
+  color: #E7D2A2;
+  background: rgba(15, 22, 54, 0.55);
+  padding: 3px 9px;
+  border-radius: 3px;
+  border: 0.6pt solid rgba(231, 210, 162, 0.35);
+}
+.part-bottom-block {
+  max-width: 152mm;
+}
+.part-kicker {
+  font-family: 'BookSans', sans-serif;
+  font-size: 9.5pt;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #F4D58D;
+  margin-bottom: 2.5mm;
+}
+.part-title {
+  font-family: 'BookSerif', serif;
+  font-size: 36pt;
+  font-weight: 700;
+  line-height: 1.04;
+  color: #FFFFFF;
+  margin-bottom: 2.5mm;
+}
+.part-subtitle {
+  font-family: 'BookSerif', serif;
+  font-style: italic;
+  font-size: 14pt;
+  color: #D9E2FF;
+  margin-bottom: 5mm;
+}
+.part-epigraph {
+  border-left: 2pt solid #F4D58D;
+  padding-left: 4mm;
+  margin-bottom: 6mm;
+  font-family: 'BookSerif', serif;
+  font-style: italic;
+  font-size: 9.8pt;
+  line-height: 1.48;
+  color: #EEF1FB;
+  max-width: 126mm;
+}
+.part-epigraph cite {
+  display: block;
+  margin-top: 1.5mm;
+  font-style: normal;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.5pt;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #E7D2A2;
+}
+.part-index-box {
+  background: rgba(13, 19, 46, 0.80);
+  border: 0.75pt solid rgba(244, 213, 141, 0.35);
+  border-radius: 6px;
+  padding: 4mm 5mm;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5mm 6mm;
+}
+.part-idx-item {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-family: 'BookSans', sans-serif;
+  font-size: 8.2pt;
+  color: #CBD4F2;
+  padding: 1.2mm 2mm;
+  border-radius: 3px;
+}
+.part-idx-item.featured {
+  background: rgba(244, 213, 141, 0.16);
+  color: #FFFFFF;
+  font-weight: 700;
+  border: 0.6pt solid rgba(244, 213, 141, 0.45);
+}
+.part-idx-num {
+  font-family: 'BookMono', monospace;
+  font-size: 7.6pt;
+  color: #F4D58D;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   CHAPTER TYPOGRAPHY & DK EDITORIAL COMPONENTS
+   ========================================================================== */
+.chapter-hero {
+  margin-bottom: 3.2mm;
+}
+.chapter-kicker {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.6pt;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1mm;
+}
+.chapter-title {
+  font-family: 'BookSerif', serif;
+  font-size: 22pt;
+  font-weight: 700;
+  line-height: 1.08;
+  color: var(--ink);
+  margin-bottom: 1.4mm;
+}
+.chapter-deck {
+  font-family: 'BookSerif', serif;
+  font-style: italic;
+  font-size: 10.2pt;
+  line-height: 1.38;
+  color: var(--ink-soft);
+  margin-bottom: 3mm;
+}
+
+/* At a Glance 4-Tile Strip */
+.glance-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.5mm;
+  margin-bottom: 3.6mm;
+}
+.glance-tile {
+  background: var(--paper-card);
+  border: 0.75pt solid var(--rule);
+  border-top: 2.4pt solid var(--accent);
+  border-radius: 4px;
+  padding: 2mm 2.6mm;
+}
+.glance-tile.gt-gold { border-top-color: var(--gold); }
+.glance-val {
+  font-family: 'BookMono', monospace;
+  font-size: 9.8pt;
+  font-weight: 600;
+  color: var(--accent-dark);
+  line-height: 1.18;
+  margin-bottom: 0.6mm;
+}
+.gt-gold .glance-val { color: #8A5B09; }
+.glance-lbl {
+  font-family: 'BookSans', sans-serif;
+  font-size: 6.7pt;
+  line-height: 1.28;
+  color: var(--muted);
+}
+
+/* Editorial Section Headings & Drop Cap */
+h2.sec-head {
+  font-family: 'BookSerif', serif;
+  font-size: 12.6pt;
+  font-weight: 700;
+  color: var(--accent-dark);
+  margin-bottom: 2mm;
+  padding-bottom: 1mm;
+  border-bottom: 1.1pt solid var(--accent);
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+}
+h2.sec-head .sec-num {
+  font-family: 'BookMono', monospace;
+  font-size: 8.2pt;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.prose p {
+  margin-bottom: 2.4mm;
+  text-align: justify;
+  hyphens: auto;
+}
+.prose p:last-child {
+  margin-bottom: 0;
+}
+.drop-cap::first-letter {
+  float: left;
+  font-family: 'BookSerif', serif;
+  font-size: 29pt;
+  font-weight: 700;
+  line-height: 0.82;
+  padding-right: 2.2mm;
+  padding-top: 1.2mm;
+  color: var(--accent);
+}
+
+/* Asymmetric DK Grids */
+.grid-8-4 {
+  display: grid;
+  grid-template-columns: 1.85fr 1fr;
+  gap: 5.5mm;
+  align-items: start;
+}
+.grid-6-6 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5mm;
+  align-items: start;
+}
+.grid-5-7 {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 4.5mm;
+  align-items: stretch;
+}
+
+/* Illustrated Plates & Annotated Callout Strips */
+.plate-frame {
+  background: var(--paper-card);
+  border: 0.75pt solid var(--rule);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 3mm;
+}
+.plate-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.plate-caption-bar {
+  padding: 2mm 3.2mm;
+  background: var(--paper-tint);
+  border-top: 0.6pt solid var(--rule);
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.3pt;
+  line-height: 1.36;
+  color: var(--ink-soft);
+}
+.plate-caption-bar strong {
+  color: var(--accent-dark);
+}
+
+.callout-pins-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.2mm;
+  padding: 2.2mm 3mm 2.4mm;
+  background: var(--paper-card);
+  border-top: 0.6pt solid var(--rule);
+}
+.pin-item {
+  font-family: 'BookSans', sans-serif;
+  font-size: 6.9pt;
+  line-height: 1.32;
+  color: var(--ink-soft);
+}
+.pin-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #FFFFFF;
+  font-family: 'BookMono', monospace;
+  font-size: 6.8pt;
+  font-weight: 600;
+  margin-right: 4px;
+}
+.pin-item strong {
+  color: var(--ink);
+  display: block;
+  margin-bottom: 0.4mm;
+}
+
+/* "Under the Hood" Academic Technical Callout */
+.tech-box {
+  background: var(--accent-light);
+  border: 0.8pt solid #C3CBE8;
+  border-top: 2.4pt solid var(--accent);
+  border-radius: 5px;
+  padding: 2.8mm 3.6mm;
+}
+.tech-kicker {
+  font-family: 'BookSans', sans-serif;
+  font-size: 6.8pt;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.9mm;
+}
+.tech-title {
+  font-family: 'BookSans', sans-serif;
+  font-size: 9pt;
+  font-weight: 700;
+  color: var(--accent-dark);
+  margin-bottom: 1.5mm;
+}
+.tech-box p {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.5pt;
+  line-height: 1.4;
+  color: var(--ink);
+  margin-bottom: 1.6mm;
+}
+.eq-block {
+  background: #FFFFFF;
+  border: 0.7pt solid #C9D0EA;
+  border-radius: 4px;
+  padding: 1.8mm 2.6mm;
+  margin: 1.6mm 0;
+  font-family: 'BookMono', monospace;
+  font-size: 7.7pt;
+  color: var(--accent-dark);
+  text-align: center;
+  line-height: 1.45;
+  white-space: nowrap;
+}
+.ratio-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #FFFFFF;
+  border: 0.7pt solid #C9D0EA;
+  border-radius: 4px;
+  margin: 1.6mm 0;
+  font-family: 'BookMono', monospace;
+  font-size: 7.2pt;
+  color: var(--accent-dark);
+}
+.ratio-table td {
+  padding: 1.1mm 2.2mm;
+  border-bottom: 0.4pt solid #E5E9F6;
+  white-space: nowrap;
+}
+.ratio-table tr:last-child td {
+  border-bottom: none;
+}
+.ratio-table .rt-val {
+  font-weight: 600;
+  color: var(--ink);
+  text-align: right;
+}
+.tech-cite {
+  font-family: 'BookSans', sans-serif;
+  font-size: 6.6pt;
+  color: var(--muted);
+  font-style: italic;
+  margin-top: 1.2mm;
+}
+
+/* Margin Rail Cards & Pull Quotes */
+.margin-card {
+  background: var(--paper-tint);
+  border: 0.75pt solid var(--rule);
+  border-left: 2.5pt solid var(--gold);
+  border-radius: 4px;
+  padding: 2.8mm 3.2mm;
+  margin-bottom: 3mm;
+}
+.margin-card h4 {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.4pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #8A5B09;
+  margin-bottom: 1.2mm;
+}
+.margin-card p, .margin-card li {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.4pt;
+  line-height: 1.38;
+  color: var(--ink-soft);
+}
+.margin-card ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3mm;
+}
+.margin-card .mono-time {
+  font-family: 'BookMono', monospace;
+  font-weight: 600;
+  color: var(--accent-dark);
+  margin-right: 4px;
+}
+
+.pull-quote {
+  border-top: 1.4pt solid var(--accent);
+  border-bottom: 0.8pt solid var(--rule-strong);
+  padding: 2.5mm 1mm;
+  margin: 3mm 0;
+}
+.pull-quote p {
+  font-family: 'BookSerif', serif;
+  font-style: italic;
+  font-size: 9.8pt;
+  line-height: 1.38;
+  color: var(--accent-dark);
+  text-align: left;
+  margin-bottom: 1.2mm;
+}
+.pull-quote cite {
+  font-family: 'BookSans', sans-serif;
+  font-style: normal;
+  font-size: 6.9pt;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Embedded Vector SVG Diagrams */
+.diagram-figure {
+  margin: 2mm 0 2.8mm;
+}
+.diagram-figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.diagram-caption {
+  margin-top: 1.4mm;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.3pt;
+  line-height: 1.36;
+  color: var(--muted);
+}
+.diagram-caption strong {
+  color: var(--accent-dark);
+}
+
+/* Geological Eons Visual Strip (Page 5) */
+.eons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2.6mm;
+  margin-bottom: 4.5mm;
+}
+.eon-card {
+  background: var(--paper-card);
+  border: 0.75pt solid var(--rule);
+  border-radius: 5px;
+  overflow: hidden;
+}
+.eon-head {
+  padding: 2mm 2.8mm;
+  color: #FFFFFF;
+  font-family: 'BookSans', sans-serif;
+}
+.eon-head .eon-name {
+  font-size: 8.4pt;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.eon-head .eon-span {
+  display: block;
+  font-family: 'BookMono', monospace;
+  font-size: 6.8pt;
+  opacity: 0.9;
+}
+.eon-body {
+  padding: 2.2mm 2.6mm;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.2pt;
+  line-height: 1.36;
+  color: var(--ink-soft);
+}
+.eon-pct {
+  display: inline-block;
+  margin-top: 1.4mm;
+  font-family: 'BookMono', monospace;
+  font-size: 6.8pt;
+  font-weight: 600;
+  background: var(--paper-tint);
+  color: var(--ink);
+  padding: 1px 5px;
+  border-radius: 3px;
+}
+
+/* Compact Data Table ("The Final Second") */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.6pt;
+  margin-top: 1.5mm;
+}
+.data-table th {
+  background: var(--accent-dark);
+  color: #FFFFFF;
+  text-align: left;
+  padding: 1.8mm 2.6mm;
+  font-weight: 600;
+  font-size: 7.1pt;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.data-table td {
+  padding: 1.6mm 2.6mm;
+  border-bottom: 0.6pt solid var(--rule);
+  color: var(--ink-soft);
+  vertical-align: top;
+}
+.data-table tr:nth-child(even) td {
+  background: var(--paper-tint);
+}
+.data-table .td-mono {
+  font-family: 'BookMono', monospace;
+  font-weight: 600;
+  color: var(--accent-dark);
+  white-space: nowrap;
+}
+
+/* Clickable "Explore Next" Cards (Zero nested <a> tags!) */
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.8mm;
+  margin-top: 2mm;
+}
+.next-card {
+  display: block;
+  background: var(--paper-card);
+  border: 0.8pt solid var(--rule);
+  border-left: 3pt solid var(--accent);
+  border-radius: 4px;
+  padding: 2.3mm 3mm;
+}
+.next-card.nc-gold { border-left-color: var(--gold); }
+.next-card.nc-sage { border-left-color: var(--p7); }
+.nc-kicker {
+  display: block;
+  font-family: 'BookSans', sans-serif;
+  font-size: 6.5pt;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.6mm;
+}
+.nc-gold .nc-kicker { color: var(--gold); }
+.nc-sage .nc-kicker { color: var(--p7); }
+.nc-title {
+  display: block;
+  font-family: 'BookSans', sans-serif;
+  font-size: 8.3pt;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.5mm;
+}
+.nc-sub {
+  display: block;
+  font-family: 'BookSans', sans-serif;
+  font-size: 7pt;
+  color: var(--muted);
+  line-height: 1.32;
+}
+
+/* ==========================================================================
+   PAGE 8: PAUSE & REFLECT II (PHILOSOPHICAL INTERLUDE)
+   ========================================================================== */
+.page-reflect {
+  background: #F6F4EC;
+}
+.reflect-banner {
+  position: relative;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 3.6mm;
+  border: 0.75pt solid var(--rule-strong);
+}
+.reflect-banner img {
+  display: block;
+  width: 100%;
+  height: 34mm;
+  object-fit: cover;
+  object-position: center 48%;
+}
+.reflect-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(16, 22, 50, 0.90) 0%, rgba(16, 22, 50, 0.20) 68%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 4mm 6mm;
+  color: #FFFFFF;
+}
+.reflect-kicker {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.4pt;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #F4D58D;
+  margin-bottom: 0.8mm;
+}
+.reflect-title {
+  font-family: 'BookSerif', serif;
+  font-size: 18.5pt;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.reflect-sub {
+  font-family: 'BookSerif', serif;
+  font-style: italic;
+  font-size: 9.2pt;
+  color: #DCE3F9;
+  margin-top: 0.8mm;
+}
+
+.reflect-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5.5mm;
+  margin-bottom: 3.5mm;
+}
+.reflect-prose p {
+  font-family: 'BookSerif', serif;
+  font-size: 8.65pt;
+  line-height: 1.46;
+  color: var(--ink);
+  margin-bottom: 2.2mm;
+  text-align: justify;
+}
+.reflect-prose p:last-child {
+  margin-bottom: 0;
+}
+.reflect-subhead {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.7pt;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 2mm 0 1.3mm;
+}
+.reflect-prose .reflect-subhead:first-child {
+  margin-top: 0;
+}
+
+.urantia-callout {
+  background: #FFFFFF;
+  border: 0.8pt solid #D9CBB0;
+  border-left: 3pt solid var(--gold);
+  border-radius: 5px;
+  padding: 2.6mm 3.6mm;
+  margin: 2mm 0 2.4mm;
+}
+.urantia-callout blockquote {
+  font-family: 'BookSerif', serif;
+  font-style: italic;
+  font-size: 8.4pt;
+  line-height: 1.42;
+  color: var(--accent-dark);
+  margin-bottom: 1mm;
+}
+.urantia-callout cite {
+  font-family: 'BookSans', sans-serif;
+  font-style: normal;
+  font-size: 6.9pt;
+  font-weight: 600;
+  color: #8A5B09;
+  letter-spacing: 0.04em;
+}
+
+.ponder-box {
+  background: var(--accent-dark);
+  color: #FFFFFF;
+  border-radius: 6px;
+  padding: 3.4mm 4.8mm;
+}
+.ponder-kicker {
+  font-family: 'BookSans', sans-serif;
+  font-size: 7.1pt;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #F4D58D;
+  margin-bottom: 1.6mm;
+}
+.ponder-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4mm;
+}
+.ponder-q {
+  font-family: 'BookSerif', serif;
+  font-size: 8.0pt;
+  line-height: 1.4;
+  color: #E8EEFC;
+}
+.ponder-num {
+  font-family: 'BookMono', monospace;
+  font-size: 7.1pt;
+  color: #F4D58D;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 0.6mm;
+}

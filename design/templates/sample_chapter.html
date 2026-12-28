@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ meta.book_title }} — Sample Chapter Proof (Ch. 6)</title>
+  <link rel="stylesheet" href="{{ css_href }}" />
+</head>
+<body>
+
+  <!-- Floating Web Navigation Bar (Hidden in PDF Print) -->
+  <header class="web-toolbar">
+    <div class="web-toolbar-brand">The Unstoppable River • Sample Chapter Proof</div>
+    <nav class="web-toolbar-nav">
+      <a href="#contents">Contents</a>
+      <a href="#part-2">Part II Opener</a>
+      <a href="#ch06">Ch. 6 Hero</a>
+      <a href="#ch06-clocks">Atomic Clocks</a>
+      <a href="#ch06-evolution">Ascent of Life</a>
+      <a href="#ch06-calendar">Cosmic Calendar</a>
+      <a href="#ch06-scale">Linear vs. Log</a>
+      <a href="#reflect-2">Pause &amp; Reflect II</a>
+    </nav>
+  </header>
+
+  <main class="book-container">
+
+    <!-- ===================================================================
+         PAGE 1: SAMPLE PROOF COVER & INTERACTIVE TABLE OF CONTENTS
+         =================================================================== -->
+    <section class="page" id="contents">
+      <div class="page-inner">
+        <div class="proof-banner">
+          <div class="proof-kicker">Editorial &amp; Visual Design Proof • Phase 1 Sample Chapter</div>
+          <h1 class="proof-title">{{ meta.book_title }}</h1>
+          <div class="proof-subtitle">{{ meta.book_subtitle }}</div>
+          <div class="proof-meta-bar">
+            <span>TRIM: QUARTO 215 × 275 MM</span>
+            <span>FEATURED: PART II OPENER + CH. 06 + PAUSE &amp; REFLECT II</span>
+            <span>REPO: lbecken/time-book</span>
+          </div>
+        </div>
+
+        <div class="section-label">Inside This Review Proof (Click Any Row to Jump)</div>
+        <div class="toc-list">
+          <a class="toc-row" href="#part-2">
+            <span class="toc-tag">PART II</span>
+            <div>
+              <span class="toc-name">The Grand Scale — From the Planck Tick to Deep Time</span>
+              <span class="toc-desc">Full-bleed art plate opener, Hutton epigraph, and clickable Part II chapter directory</span>
+            </div>
+            <span class="toc-pg">p. 02</span>
+          </a>
+          <a class="toc-row" href="#ch06">
+            <span class="toc-tag">CH. 06.1</span>
+            <div>
+              <span class="toc-name">Our Razor-Thin Moment — Standing Over the Abyss of Time</span>
+              <span class="toc-desc">Chapter hero, At-a-Glance metrics, and annotated Siccar Point geological unconformity plate</span>
+            </div>
+            <span class="toc-pg">p. 03</span>
+          </a>
+          <a class="toc-row" href="#ch06-clocks">
+            <span class="toc-tag">CH. 06.2</span>
+            <div>
+              <span class="toc-name">Diaries Written in Stone and Atoms</span>
+              <span class="toc-desc">4.4-Gyr Jack Hills zircon macro plate, Under the Hood U–Pb isochron math &amp; natural clocks</span>
+            </div>
+            <span class="toc-pg">p. 04</span>
+          </a>
+          <a class="toc-row" href="#ch06-evolution">
+            <span class="toc-tag">CH. 06.3</span>
+            <div>
+              <span class="toc-name">The Four-Billion-Year Ascent of Life</span>
+              <span class="toc-desc">Geological eons strip, 24-hour Earth clock sidebar, and the late arrival of Homo sapiens</span>
+            </div>
+            <span class="toc-pg">p. 05</span>
+          </a>
+          <a class="toc-row toc-gold" href="#ch06-calendar">
+            <span class="toc-tag">ATLAS</span>
+            <div>
+              <span class="toc-name">The Cosmic Calendar — 13.8 Billion Years in a Single Year</span>
+              <span class="toc-desc">Flagship 12-month visual centerpiece + 525,600× zoom on the final minute &amp; final second</span>
+            </div>
+            <span class="toc-pg">p. 06</span>
+          </a>
+          <a class="toc-row" href="#ch06-scale">
+            <span class="toc-tag">CH. 06.4</span>
+            <div>
+              <span class="toc-name">Linear Truth vs. Logarithmic Intuition</span>
+              <span class="toc-desc">Dual-scale vector comparison, dimensionless footprint ratios, and clickable cross-references</span>
+            </div>
+            <span class="toc-pg">p. 07</span>
+          </a>
+          <a class="toc-row toc-gold" href="#reflect-2">
+            <span class="toc-tag">REFLECT</span>
+            <div>
+              <span class="toc-name">Pause &amp; Reflect II — Small in Duration, Vast in Witness</span>
+              <span class="toc-desc">Deep Time, the evolutionary "time governor," and expanding time-units (The Urantia Book)</span>
+            </div>
+            <span class="toc-pg">p. 08</span>
+          </a>
+        </div>
+
+        <div class="section-label">The Three-Layer Editorial Architecture</div>
+        <div class="three-layers-grid">
+          <div class="layer-card">
+            <h4>1. Narrative &amp; DK Visuals</h4>
+            <p>Vivid, story-driven science enriched with bespoke art plates, annotated cutaways, timelines, and precision vector diagrams designed for effortless scanning and deep absorption.</p>
+          </div>
+          <div class="layer-card lc-gold">
+            <h4>2. "Under the Hood" Rigor</h4>
+            <p>Dedicated archival technical insets presenting exact equations, decay constants, dimensionless ratios, and primary literature citations—rewarding curiosity without slowing the prose.</p>
+          </div>
+          <div class="layer-card lc-sage">
+            <h4>3. "Pause &amp; Reflect" Depth</h4>
+            <p>Contemplative spreads closing each Part, placing physics and cosmology in dialogue with philosophy, literature, and spiritual perspectives including <em>The Urantia Book</em>.</p>
+          </div>
+        </div>
+
+        <div class="palette-strip">
+          <div class="section-label" style="margin-bottom:0;">Seven-Part Chromatic Navigation System</div>
+          <div class="swatch-row">
+            <div class="swatch"><div class="swatch-chip" style="background:#B47B17"></div><span class="swatch-label">Part I</span><span class="swatch-sub">Horology</span></div>
+            <div class="swatch"><div class="swatch-chip" style="background:#2B3A8A; box-shadow:0 0 0 1.5pt #182254"></div><span class="swatch-label">Part II &bull;</span><span class="swatch-sub">Deep Time</span></div>
+            <div class="swatch"><div class="swatch-chip" style="background:#C44D2D"></div><span class="swatch-label">Part III</span><span class="swatch-sub">Felt Time</span></div>
+            <div class="swatch"><div class="swatch-chip" style="background:#0E7470"></div><span class="swatch-label">Part IV</span><span class="swatch-sub">Relativity</span></div>
+            <div class="swatch"><div class="swatch-chip" style="background:#9B1C31"></div><span class="swatch-label">Part V</span><span class="swatch-sub">The Arrow</span></div>
+            <div class="swatch"><div class="swatch-chip" style="background:#5B2CA0"></div><span class="swatch-label">Part VI</span><span class="swatch-sub">Time Travel</span></div>
+            <div class="swatch"><div class="swatch-chip" style="background:#2A6049"></div><span class="swatch-label">Part VII</span><span class="swatch-sub">Semi-Infinite</span></div>
+          </div>
+        </div>
+
+        <footer class="running-footer">
+          <span>THE UNSTOPPABLE RIVER — DESIGN &amp; EDITORIAL PROOF</span>
+          <span>Prepared December 2026 • Interactive PDF &amp; Web Edition</span>
+          <span class="page-num">01</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 2: FULL-BLEED PART II OPENER
+         =================================================================== -->
+    <section class="page page-part-opener" id="part-2">
+      <img class="part-opener-bg" src="{{ plates.part2_opener }}" alt="Cosmic river of deep time unfurling from primordial light toward Earth" />
+      <div class="part-opener-scrim"></div>
+      <div class="part-opener-content">
+        <div class="part-top-bar">
+          <span>THE UNSTOPPABLE RIVER</span>
+          <a href="#contents">← Return to Proof Contents</a>
+        </div>
+
+        <div class="part-bottom-block">
+          <div class="part-kicker">Part II</div>
+          <h1 class="part-title">The Grand Scale</h1>
+          <div class="part-subtitle">From the Planck Tick to Deep Time</div>
+
+          <blockquote class="part-epigraph">
+            “The result, therefore, of our present enquiry is, that we find no vestige of a beginning,—no prospect of an end.”
+            <cite>— James Hutton, Theory of the Earth (1788)</cite>
+          </blockquote>
+
+          <div class="part-index-box">
+            <div class="part-idx-item">
+              <span class="part-idx-num">CH 04</span>
+              <span>The Ladder of Duration (65 Orders)</span>
+            </div>
+            <div class="part-idx-item">
+              <span class="part-idx-num">CH 05</span>
+              <span>The Birth of Time &amp; the Cosmic Story</span>
+            </div>
+            <a class="part-idx-item featured" href="#ch06">
+              <span class="part-idx-num">CH 06</span>
+              <span>Our Razor-Thin Moment (Featured Sample) →</span>
+            </a>
+            <div class="part-idx-item">
+              <span class="part-idx-num">CH 07</span>
+              <span>The Deep Future &amp; Five Cosmic Ages</span>
+            </div>
+            <a class="part-idx-item featured" href="#reflect-2" style="grid-column: 1 / -1;">
+              <span class="part-idx-num">REFLECT</span>
+              <span>Pause &amp; Reflect II: Small in Duration, Vast in Witness (Featured Sample) →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 3: CHAPTER 6 HERO + SICCAR POINT PLATE
+         =================================================================== -->
+    <section class="page" id="ch06">
+      <a class="thumb-tab" href="#part-2">PART II • DEEP TIME</a>
+      <div class="page-inner">
+        <header class="running-header">
+          <span class="rh-accent">PART II • THE GRAND SCALE</span>
+          <span>CHAPTER 06 • OUR RAZOR-THIN MOMENT</span>
+        </header>
+
+        <div class="chapter-hero">
+          <div class="chapter-kicker">Chapter 06</div>
+          <h1 class="chapter-title">{{ ch.title }}</h1>
+          <div class="chapter-deck">{{ ch.deck }}</div>
+
+          <div class="glance-strip">
+            {% for tile in ch.glance %}
+            <div class="glance-tile{% if tile.gold %} gt-gold{% endif %}">
+              <div class="glance-val">{{ tile.value }}</div>
+              <div class="glance-lbl">{{ tile.label }}</div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+
+        <h2 class="sec-head"><span class="sec-num">6.1</span> {{ ch.s1_title }}</h2>
+        <div class="grid-8-4" style="margin-bottom:4mm;">
+          <div class="prose">
+            {% for p in ch.s1_paragraphs %}
+            <p class="{% if loop.first %}drop-cap{% endif %}">{{ p | safe }}</p>
+            {% endfor %}
+          </div>
+          <div>
+            <div class="pull-quote" style="margin-top:0;">
+              <p>“The mind seemed to grow giddy by looking so far into the abyss of time.”</p>
+              <cite>— John Playfair, recalling Siccar Point (1805)</cite>
+            </div>
+            <div class="margin-card" style="margin-bottom:0;">
+              <h4>Coined: “Deep Time”</h4>
+              <p>Although James Hutton discovered Earth’s immensity in 1788, the phrase <strong>deep time</strong> was coined nearly two centuries later by writer John McPhee in <em>Basin and Range</em> (1981)—capturing timescales so vast that human history shrinks to the thickness of a coat of paint.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="plate-frame">
+          <img class="plate-img" src="{{ plates.siccar_point }}" alt="Illustrated geological cross-section of Siccar Point angular unconformity in Scotland" style="max-height:46mm; object-fit:cover; object-position:center 32%;" />
+          <div class="callout-pins-grid">
+            <div class="pin-item">
+              <strong><span class="pin-badge">1</span>Silurian Greywacke (~435 Myr)</strong>
+              Deposited flat on an ancient ocean floor, buried, compressed, and heaved vertical by colliding continents.
+            </div>
+            <div class="pin-item">
+              <strong><span class="pin-badge">2</span>Angular Unconformity (~65 Myr gap)</strong>
+              An entire mountain chain rose and eroded down to a flat plain—an invisible chasm of missing time.
+            </div>
+            <div class="pin-item">
+              <strong><span class="pin-badge">3</span>Devonian Sandstone (~370 Myr)</strong>
+              Fresh horizontal river sediments buried the beveled ancient rock, later lifted once more above the sea.
+            </div>
+            <div class="pin-item">
+              <strong><span class="pin-badge">4</span>Human Witness (1788 CE)</strong>
+              Standing on Holocene turf, Hutton realized Earth was not thousands of years old—but unimaginably ancient.
+            </div>
+          </div>
+          <figcaption class="plate-caption-bar">
+            <strong>Plate 6.1 — Hutton’s Unconformity at Siccar Point, Berwickshire, Scotland.</strong> Two rock formations meeting at right angles revealed that continents are built, eroded, and rebuilt across cycles dwarfing all human memory.
+          </figcaption>
+        </figure>
+
+        <footer class="running-footer">
+          <a class="footer-home" href="#contents">↑ Proof Contents</a>
+          <span>Chapter 06 • Our Razor-Thin Moment</span>
+          <span class="page-num">03</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 4: READING THE ARCHIVE OF STONE & ATOMS
+         =================================================================== -->
+    <section class="page" id="ch06-clocks">
+      <a class="thumb-tab" href="#part-2">PART II • DEEP TIME</a>
+      <div class="page-inner">
+        <header class="running-header">
+          <span class="rh-accent">PART II • THE GRAND SCALE</span>
+          <span>CHAPTER 06 • DIARIES WRITTEN IN STONE &amp; ATOMS</span>
+        </header>
+
+        <h2 class="sec-head"><span class="sec-num">6.2</span> {{ ch.s2_title }}</h2>
+
+        <div class="grid-8-4" style="margin-bottom:2.4mm;">
+          <div class="prose" style="font-size:8.75pt; line-height:1.45;">
+            {% for p in ch.s2_paragraphs %}
+            <p style="margin-bottom:1.8mm;">{{ p | safe }}</p>
+            {% endfor %}
+          </div>
+          <div>
+            <div class="margin-card" style="margin-bottom:0; padding:2.4mm 3mm;">
+              <h4>Kelvin’s Missing Furnace</h4>
+              <p style="font-size:7.2pt; line-height:1.36;">In 1862, physicist <strong>Lord Kelvin</strong> calculated Earth’s cooling time from a molten sphere at just <strong>20–100 million years</strong>—far too short for Darwinian evolution. His math was impeccable, but he knew nothing of radioactivity, which both heats Earth’s interior and supplies the precision nuclear clock that proved Earth is <strong>4.54 billion years old</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Split Visual: Jack Hills Zircon Plate + Under the Hood Math Box -->
+        <div class="grid-5-7" style="margin-bottom:2.4mm;">
+          <figure class="plate-frame" style="margin-bottom:0; display:flex; flex-direction:column;">
+            <img class="plate-img" src="{{ plates.zircon }}" alt="Cathodoluminescence microscopic view of a 4.4-billion-year-old Jack Hills zircon crystal" style="height:29mm; object-fit:cover;" />
+            <figcaption class="plate-caption-bar" style="flex:1; font-size:7.0pt; line-height:1.34; padding:1.8mm 2.8mm;">
+              <strong>Plate 6.2 — A Time Capsule From Earth’s Infancy.</strong> Cathodoluminescence view of a Hadean zircon from Jack Hills, Australia (<strong>4.404 Gyr old</strong>). Its lattice locked uranium inside while excluding lead—an incorruptible geological clock.
+            </figcaption>
+          </figure>
+
+          <aside class="tech-box" style="padding:2.3mm 3.2mm;">
+            <div class="tech-kicker">Under the Hood • Nuclear Geochronology</div>
+            <div class="tech-title" style="font-size:8.6pt; margin-bottom:1.1mm;">Why Uranium–Lead Zircons Are Self-Checking Clocks</div>
+            <p style="font-size:7.2pt; margin-bottom:1.2mm;">Unstable parent nuclei decay with a constant rate <em>&lambda;</em>, immune to heat, pressure, or chemical bonds:</p>
+            <div class="eq-block" style="font-size:7.3pt; padding:1.3mm 2mm; margin:1.1mm 0;">
+              N(t) = N<sub>0</sub> e<sup>&minus;&lambda;t</sup> &nbsp;&bull;&nbsp; t = (1/&lambda;) ln(1 + D/P) &nbsp;&bull;&nbsp; t<sub>&frac12;</sub> = ln(2)/&lambda;
+            </div>
+            <p style="font-size:7.2pt; margin-bottom:1.1mm;">Crystallizing zircon (ZrSiO<sub>4</sub>) welcomes U<sup>4+</sup> while rejecting Pb<sup>2+</sup> (<em>D</em><sub>0</sub> &approx; 0), running <strong>two independent clocks in parallel</strong>:</p>
+            <div class="eq-block" style="font-size:7.1pt; padding:1.2mm 2mm; margin:1.1mm 0;">
+              <sup>238</sup>U &rarr; <sup>206</sup>Pb (t<sub>&frac12;</sub> = 4.468 Gyr) &nbsp;|&nbsp; <sup>235</sup>U &rarr; <sup>207</sup>Pb (t<sub>&frac12;</sub> = 0.704 Gyr)
+            </div>
+            <p style="font-size:7.2pt; margin-bottom:0;">Agreement between both ratios (the <strong>concordia curve</strong>) proves the crystal stayed sealed for billions of years.</p>
+            <div class="tech-cite">Refs: Patterson (1956); Wilde et al. (2001), Nature 409; Valley et al. (2014), Nature Geoscience.</div>
+          </aside>
+        </div>
+
+        <figure class="diagram-figure" style="margin:0.8mm 0 0;">
+          {{ svgs.radiometric | safe }}
+          <figcaption class="diagram-caption">
+            <strong>Figure 6.1 — Overlapping Natural Chronometers.</strong> From annual tree rings and trapped Antarctic air bubbles to billion-year uranium decay, independent physical clocks cross-verify one another across nine orders of magnitude.
+          </figcaption>
+        </figure>
+
+        <footer class="running-footer">
+          <a class="footer-home" href="#contents">↑ Proof Contents</a>
+          <span>Chapter 06 • Diaries Written in Stone &amp; Atoms</span>
+          <span class="page-num">04</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 5: THE FOUR-BILLION-YEAR ASCENT OF LIFE
+         =================================================================== -->
+    <section class="page" id="ch06-evolution">
+      <a class="thumb-tab" href="#part-2">PART II • DEEP TIME</a>
+      <div class="page-inner">
+        <header class="running-header">
+          <span class="rh-accent">PART II • THE GRAND SCALE</span>
+          <span>CHAPTER 06 • THE FOUR-BILLION-YEAR ASCENT OF LIFE</span>
+        </header>
+
+        <h2 class="sec-head"><span class="sec-num">6.3</span> {{ ch.s3_title }}</h2>
+
+        <!-- DK 4-Eon Architectural Strip -->
+        <div class="eons-grid">
+          <div class="eon-card">
+            <div class="eon-head" style="background:#3A2648;">
+              <span class="eon-name">Hadean</span>
+              <span class="eon-span">4.54 – 4.00 Gyr ago</span>
+            </div>
+            <div class="eon-body">
+              Giant Moon-forming impact, cooling crust, earliest liquid oceans (~4.4 Gyr zircons), heavy bombardment.
+              <br/><span class="eon-pct">11.9% of Earth</span>
+            </div>
+          </div>
+          <div class="eon-card">
+            <div class="eon-head" style="background:#1F4A6E;">
+              <span class="eon-name">Archean</span>
+              <span class="eon-span">4.00 – 2.50 Gyr ago</span>
+            </div>
+            <div class="eon-body">
+              Earliest microbial life (LUCA), stromatolite reefs, emergence of oxygenic photosynthesis in cyanobacteria.
+              <br/><span class="eon-pct">33.0% of Earth</span>
+            </div>
+          </div>
+          <div class="eon-card">
+            <div class="eon-head" style="background:#0E7470;">
+              <span class="eon-name">Proterozoic</span>
+              <span class="eon-span">2.50 – 0.539 Gyr ago</span>
+            </div>
+            <div class="eon-body">
+              Great Oxidation Event, Snowball Earth glaciations, complex eukaryotic cells, first soft-bodied Ediacaran animals.
+              <br/><span class="eon-pct">43.2% of Earth</span>
+            </div>
+          </div>
+          <div class="eon-card">
+            <div class="eon-head" style="background:#B47B17;">
+              <span class="eon-name">Phanerozoic</span>
+              <span class="eon-span">539 Myr – Present</span>
+            </div>
+            <div class="eon-body">
+              Cambrian Explosion, forests, dinosaurs (230–66 Myr), mammals, and—in the final breath—<em>Homo sapiens</em>.
+              <br/><span class="eon-pct">11.9% of Earth</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-8-4">
+          <div class="prose">
+            {% for p in ch.s3_paragraphs %}
+            <p>{{ p | safe }}</p>
+            {% endfor %}
+          </div>
+
+          <div>
+            <div class="margin-card">
+              <h4>Earth’s History as 24 Hours</h4>
+              <p style="margin-bottom:2mm;">Compress Earth’s <strong>4.54 billion years</strong> into one single day (midnight to midnight):</p>
+              <ul>
+                <li><span class="mono-time">00:00</span> Earth forms from solar dust</li>
+                <li><span class="mono-time">03:00</span> First single-celled life (~4.0 Gyr)</li>
+                <li><span class="mono-time">11:18</span> Oxygen transforms the sky (2.4 Gyr)</li>
+                <li><span class="mono-time">14:30</span> Complex eukaryotic cells emerge</li>
+                <li><span class="mono-time">21:09</span> Cambrian Explosion (539 Myr)</li>
+                <li><span class="mono-time">22:47</span> Dinosaurs first appear (230 Myr)</li>
+                <li><span class="mono-time">23:39</span> Chicxulub impact ends dinosaurs</li>
+                <li><span class="mono-time">23:59:54</span> <strong><em>Homo sapiens</em></strong> arrives (5.7 s left!)</li>
+                <li><span class="mono-time">23:59:59.9</span> All recorded history (0.1 s!)</li>
+              </ul>
+            </div>
+
+            <div class="pull-quote">
+              <p>“Dinosaurs ruled the continents for 165 million years—more than five hundred times longer than anatomically modern humans have walked the Earth.”</p>
+              <cite>— Comparative Phanerozoic Timeline</cite>
+            </div>
+
+            <aside class="tech-box" style="padding:2.8mm 3.2mm;">
+              <div class="tech-kicker">Deep-Time Benchmark</div>
+              <div class="tech-title" style="font-size:8.4pt;">The Jebel Irhoud Milestone</div>
+              <p style="font-size:7.3pt; margin-bottom:0;">Thermoluminescence dating of heated flint tools alongside hominin fossils at <strong>Jebel Irhoud, Morocco</strong> (Hublin et al., <em>Nature</em> 2017) pushed the earliest known <em>Homo sapiens</em> back to <strong>315 &plusmn; 34 kyr</strong>—anchoring our species’ birth near ~300,000 years ago.</p>
+            </aside>
+          </div>
+        </div>
+
+        <footer class="running-footer">
+          <a class="footer-home" href="#contents">↑ Proof Contents</a>
+          <span>Chapter 06 • The Four-Billion-Year Ascent of Life</span>
+          <span class="page-num">05</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 6: FLAGSHIP DK VISUAL CENTERPIECE — THE COSMIC CALENDAR
+         =================================================================== -->
+    <section class="page" id="ch06-calendar">
+      <a class="thumb-tab" href="#part-2">PART II • DEEP TIME</a>
+      <div class="page-inner">
+        <header class="running-header">
+          <span class="rh-accent">PART II • VISUAL ATLAS SPREAD</span>
+          <span>CHAPTER 06 • THE COSMIC CALENDAR</span>
+        </header>
+
+        <figure class="diagram-figure" style="margin-top:0; margin-bottom:3mm;">
+          {{ svgs.cosmic_calendar | safe }}
+          <figcaption class="diagram-caption">
+            <strong>Figure 6.2 — The Cosmic Calendar (adapted &amp; updated to Planck 2018 cosmology, 13.787 Gyr).</strong> Popularized by Carl Sagan in <em>The Dragons of Eden</em> (1977) and <em>Cosmos</em> (1980), mapping cosmic history onto a single year exposes how recently conscious observers stepped onto the stage.
+          </figcaption>
+        </figure>
+
+        <div class="grid-6-6" style="align-items:start;">
+          <div class="prose">
+            <h2 class="sec-head" style="font-size:11.2pt;"><span class="sec-num">ATLAS</span> Reading the Final Second</h2>
+            <p style="font-size:8.6pt; line-height:1.46;">Even after magnifying the entire Cosmic Year by more than half a million times to inspect the final minute of December 31, the pace of modern civilization remains almost unimaginable. On this scale, every single ticking second compresses <strong>437.5 Earth years</strong>.</p>
+            <p style="font-size:8.6pt; line-height:1.46;">At <strong>23:59:59.0</strong>—one solitary heartbeat before midnight—Galileo has not yet aimed a telescope at Jupiter, Huygens has not yet built the first pendulum clock, and Newton has not yet been born. Everything we call modern science, industry, and spaceflight unfolds within that closing tick.</p>
+          </div>
+
+          <div>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Dec 31 Clock</th>
+                  <th>Year (CE)</th>
+                  <th>Milestone Inside the Final Second</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="td-mono">23:59:59.00</td>
+                  <td>1589</td>
+                  <td>Gregorian calendar newly adopted (1582); Renaissance</td>
+                </tr>
+                <tr>
+                  <td class="td-mono">23:59:59.15</td>
+                  <td>1656</td>
+                  <td>Christiaan Huygens invents the pendulum clock</td>
+                </tr>
+                <tr>
+                  <td class="td-mono">23:59:59.46</td>
+                  <td>1788</td>
+                  <td>James Hutton visits Siccar Point; discovers Deep Time</td>
+                </tr>
+                <tr>
+                  <td class="td-mono">23:59:59.72</td>
+                  <td>1905</td>
+                  <td>Einstein’s Special Relativity shatters absolute time</td>
+                </tr>
+                <tr>
+                  <td class="td-mono">23:59:59.87</td>
+                  <td>1969</td>
+                  <td>Apollo 11 lands on the Moon; SI atomic second active</td>
+                </tr>
+                <tr>
+                  <td class="td-mono">23:59:59.99</td>
+                  <td>2026</td>
+                  <td>First Thorium-229 nuclear clocks; leap seconds retired</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <footer class="running-footer">
+          <a class="footer-home" href="#contents">↑ Proof Contents</a>
+          <span>Chapter 06 • Visual Atlas: The Cosmic Calendar</span>
+          <span class="page-num">06</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 7: LINEAR TRUTH VS. LOGARITHMIC INTUITION
+         =================================================================== -->
+    <section class="page" id="ch06-scale">
+      <a class="thumb-tab" href="#part-2">PART II • DEEP TIME</a>
+      <div class="page-inner">
+        <header class="running-header">
+          <span class="rh-accent">PART II • THE GRAND SCALE</span>
+          <span>CHAPTER 06 • LINEAR TRUTH VS. LOGARITHMIC LENS</span>
+        </header>
+
+        <h2 class="sec-head"><span class="sec-num">6.4</span> {{ ch.s4_title }}</h2>
+
+        <figure class="diagram-figure" style="margin-top:0.8mm; margin-bottom:3mm;">
+          {{ svgs.linear_vs_log | safe }}
+          <figcaption class="diagram-caption">
+            <strong>Figure 6.3 — Two Honest Geometries of the Same Past.</strong> A linear axis preserves physical duration faithfully (exposing humanity’s near-zero thickness); a logarithmic axis grants every factor of ten equal space so human, biological, and cosmic milestones can be read in one glance.
+          </figcaption>
+        </figure>
+
+        <div class="grid-6-6" style="margin-bottom:3mm;">
+          <div class="prose">
+            {% for p in ch.s4_paragraphs %}
+            <p>{{ p | safe }}</p>
+            {% endfor %}
+          </div>
+
+          <aside class="tech-box">
+            <div class="tech-kicker">Under the Hood • Dimensionless Ratios</div>
+            <div class="tech-title">Measuring Our Fractional Footprint in the Cosmos</div>
+            <p>Using Planck 2018 cosmic age <strong>t<sub>U</sub> = 13.787 &plusmn; 0.020 Gyr</strong> (4.351 &times; 10<sup>17</sup> s), humanity’s temporal footprint becomes pure dimensionless fractions:</p>
+            <table class="ratio-table">
+              <tr><td>Earth / Universe</td><td>4.54 / 13.787</td><td class="rt-val">32.9% (1 in 3)</td></tr>
+              <tr><td>Animals / Universe</td><td>0.539 / 13.787</td><td class="rt-val">3.91% (1 in 26)</td></tr>
+              <tr><td><em>H. sapiens</em> / Univ.</td><td>3&times;10<sup>5</sup> / 1.38&times;10<sup>10</sup></td><td class="rt-val">0.0022% (1 in 46k)</td></tr>
+              <tr><td>Writing / Universe</td><td>5.2&times;10<sup>3</sup> / 1.38&times;10<sup>10</sup></td><td class="rt-val">3.8&times;10<sup>&minus;7</sup> (1 in 2.6M)</td></tr>
+              <tr><td>80-yr Life / Univ.</td><td>80 / 1.38&times;10<sup>10</sup></td><td class="rt-val">5.8&times;10<sup>&minus;9</sup> (5.8 ppb)</td></tr>
+            </table>
+            <p style="margin-bottom:0;">If cosmic history were a 1,000-page encyclopedia, all recorded civilization would fit inside <strong>one single punctuation mark</strong> on the final line of page 1,000.</p>
+            <div class="tech-cite">Ref: Planck Collaboration (2020), Astronomy &amp; Astrophysics 641, A6.</div>
+          </aside>
+        </div>
+
+        <div class="section-label" style="margin-bottom:1.4mm;">Explore Next Across The Unstoppable River</div>
+        <div class="explore-grid">
+          <a class="next-card nc-gold" href="#reflect-2">
+            <span class="nc-kicker">Continue Immediately →</span>
+            <span class="nc-title">Pause &amp; Reflect II (p. 08)</span>
+            <span class="nc-sub">Deep Time, the evolutionary “time governor,” and expanding maturity.</span>
+          </a>
+          <a class="next-card" href="#ch06-calendar">
+            <span class="nc-kicker">Revisit Visual Atlas</span>
+            <span class="nc-title">The Cosmic Calendar (p. 06)</span>
+            <span class="nc-sub">Compare the 365-day year compression alongside the log zoom above.</span>
+          </a>
+          <a class="next-card nc-sage" href="#contents">
+            <span class="nc-kicker">Book Roadmap • Part VII</span>
+            <span class="nc-title">Coming in Full Edition</span>
+            <span class="nc-sub">Ch. 21–22: What if one life began at t₀ yet stretched across eternity?</span>
+          </a>
+        </div>
+
+        <footer class="running-footer">
+          <a class="footer-home" href="#contents">↑ Proof Contents</a>
+          <span>Chapter 06 • Linear Truth vs. Logarithmic Intuition</span>
+          <span class="page-num">07</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PAGE 8: PAUSE & REFLECT II (SCIENCE, PHILOSOPHY & THE URANTIA BOOK)
+         =================================================================== -->
+    <section class="page page-reflect" id="reflect-2">
+      <a class="thumb-tab" href="#part-2" style="background:#B47B17;">PAUSE &amp; REFLECT</a>
+      <div class="page-inner">
+        <header class="running-header">
+          <span class="rh-accent" style="color:#8A5B09;">PAUSE &amp; REFLECT II • CLOSING PART II</span>
+          <span>SMALL IN DURATION, VAST IN WITNESS</span>
+        </header>
+
+        <div class="reflect-banner">
+          <img src="{{ plates.reflect_horizon }}" alt="Solitary figure gazing across a twilight sea beneath the Milky Way and expanding golden arcs of time" />
+          <div class="reflect-banner-overlay">
+            <div class="reflect-kicker">Pause &amp; Reflect II</div>
+            <h1 class="reflect-title">{{ ch.reflect_title }}</h1>
+            <div class="reflect-sub">{{ ch.reflect_subtitle }}</div>
+          </div>
+        </div>
+
+        <div class="reflect-cols">
+          <div class="reflect-prose">
+            <div class="reflect-subhead">I. Significance Is Not Measured in Years</div>
+            {% for p in ch.reflect_left %}
+            <p>{{ p | safe }}</p>
+            {% endfor %}
+
+            <div class="reflect-subhead">II. Time as an Evolutionary Governor</div>
+            {% for p in ch.reflect_governor %}
+            <p>{{ p | safe }}</p>
+            {% endfor %}
+          </div>
+
+          <div class="reflect-prose">
+            <div class="reflect-subhead">III. Expanding the “Time Unit of Maturity”</div>
+            {% for p in ch.reflect_right_top %}
+            <p>{{ p | safe }}</p>
+            {% endfor %}
+
+            <div class="urantia-callout">
+              <blockquote>“Patience is exercised by those mortals whose time units are short; true maturity transcends patience by a forbearance born of real understanding. To become mature is to live more intensely in the present, at the same time escaping from the limitations of the present.”</blockquote>
+              <cite>— The Urantia Book, Paper 118:1.6–7 (“Time and Eternity”)</cite>
+            </div>
+
+            {% for p in ch.reflect_right_bottom %}
+            <p>{{ p | safe }}</p>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="ponder-box">
+          <div class="ponder-kicker">Questions to Carry Into Part III</div>
+          <div class="ponder-grid">
+            <div class="ponder-q">
+              <span class="ponder-num">01 / SCALE</span>
+              If a civilization truly widened its decision “time unit” from quarterly earnings to five centuries, what would we stop building—and what would we finally dare to start?
+            </div>
+            <div class="ponder-q">
+              <span class="ponder-num">02 / GOVERNOR</span>
+              As artificial intelligence and planetary technology accelerate faster than biological evolution, what self-chosen wisdom must replace nature’s ancient brake of slowness?
+            </div>
+            <div class="ponder-q">
+              <span class="ponder-num">03 / PRESENCE</span>
+              Can knowing how unimaginably brief our 80 years are make an ordinary Tuesday afternoon feel less trivial—and immeasurably more vivid?
+            </div>
+          </div>
+        </div>
+
+        <footer class="running-footer">
+          <a class="footer-home" href="#contents">↑ Return to Proof Contents</a>
+          <span>End of Sample Chapter Proof • Part II (Ch. 06 &amp; Reflection)</span>
+          <span class="page-num">08</span>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>

@@ -34,9 +34,18 @@ time-book/
 
 ## Current Status
 
-- [x] Deep interdisciplinary research across horology, cosmology, neuroscience, relativity, thermodynamics, quantum foundations, time travel, and philosophy of immortality ([`docs/RESEARCH_DOSSIER.md`](docs/RESEARCH_DOSSIER.md))
+- [x] Deep interdisciplinary research across horology, cosmology, neuroscience, relativity, thermodynamics, quantum foundations, time travel, *The Urantia Book*, and philosophy of immortality ([`docs/RESEARCH_DOSSIER.md`](docs/RESEARCH_DOSSIER.md))
 - [x] Complete Master Book Plan, visual design system, diagram inventory, and publishing pipeline ([`docs/BOOK_PLAN.md`](docs/BOOK_PLAN.md))
-- [ ] Editorial sign-off on title, format, visual mix, and scope
-- [ ] Phase 1: Design System Prototype & Sample Chapter Spread QA
+- [x] **Phase 1: Sample Chapter Design Proof** — Part II Opener, Chapter 6 (*Our Razor-Thin Moment*), and *Pause & Reflect II* built to print-grade interactive PDF ([`dist/sample_chapter_ch06.pdf`](dist/sample_chapter_ch06.pdf)) and responsive Web Edition ([`dist/sample_chapter_ch06.html`](dist/sample_chapter_ch06.html))
+- [ ] Editorial review & approval of Sample Chapter Proof
 - [ ] Phase 2–8: Part-by-Part Writing, Diagram Generation & Art Direction
 - [ ] Phase 9: Final Print-Grade Interactive PDF & Web Edition Release
+
+## Building the Sample Chapter Proof
+
+```bash
+python3 scripts/generate_ch06_diagrams.py
+python3 scripts/build_sample.py
+python3 scripts/verify_pdf.py
+```
+
