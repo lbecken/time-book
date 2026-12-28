@@ -519,7 +519,7 @@
   "licence": "Public domain",
   "source": "https://wellcomecollection.org/works/ys5agm3j",
   "w": 1500,
-  "h": 1178
+  "h": 841
  },
  "ideal": {
   "file": "ideal.jpg",
@@ -574,5 +574,23 @@
   "source": "https://wellcomecollection.org/works/z7auazav",
   "w": 1700,
   "h": 1074
+ },
+ "young": {
+  "file": "young.jpg",
+  "title": "The young Earth and Moon (3D illustration)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 2250,
+  "h": 2700
+ },
+ "hands": {
+  "file": "hands.jpg",
+  "title": "Hand stencils on a cave wall (digital illustration)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 2300,
+  "h": 2760
  }
 }
