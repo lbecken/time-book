@@ -99,7 +99,7 @@ flowchart LR
 - **Chapter 7: The Deep Future — Calendars Beyond Humanity**
   - From the 10,000-Year Clock of the Long Now to future glaciations, Pangaea Proxima (250 Myr), the brightening Sun boiling Earth's oceans (~1 Gyr), the Andromeda–Milky Way collision (~4.5 Gyr), and the Red Giant Sun (~5 Gyr).
   - **The Five Ages of the Universe** (Adams & Laughlin): Primordial → Stelliferous (where we live now) → Degenerate ($10^{15}\text{–}10^{39}\,\text{yr}$) → Black Hole ($10^{40}\text{–}10^{100}\,\text{yr}$) → Dark Era ($>10^{101}\,\text{yr}$).
-- **Pause & Reflect II:** *Small in Duration, Vast in Witness — Why Being Brief Does Not Mean Being Insignificant.*
+- **Pause & Reflect II:** *Small in Duration, Vast in Witness — And Why Evolution Takes Its Time.* Weaving scientific Deep Time with *The Urantia Book*'s insight (Paper 118) that slowness acts as an **evolutionary "time governor"** cushioning civilizational growth—and that maturing as a species means widening our collective "time unit" from quarters and election cycles to millennia.
 
 ---
 
@@ -113,7 +113,7 @@ flowchart LR
   - Ultradian, infradian, and epigenetic aging clocks (Horvath DNA methylation clock).
 - **Chapter 9: Animal Time — Worlds in Slow Motion and Fast Forward**
   - **Critical Flicker Fusion (CFF)** across the animal kingdom: why houseflies (~250 Hz) and pied flycatchers (146 Hz) watch the world unfold in ultra-high-speed slow motion while leatherback turtles (15 Hz) and starfish (0.7 Hz) perceive time rushing past—with rigorous discussion of ecological niche and scientific caveats (visual resolution vs. higher-order duration judgment).
-  - How pets sense dinner time (olfactory decay, circadian cues, anticipation) and predator-prey temporal arms races.
+  - How pets sense dinner time (olfactory decay, circadian cues, anticipation), predator-prey temporal arms races, and the philosophical distinction between sensing *motion* vs. integrating *past, present, and future value* (echoed in both cognitive neuroscience and *The Urantia Book*, Paper 118:3).
 - **Chapter 10: Why Time Flies, Drags, and Freezes**
   - Inside the brain's distributed timekeepers: basal ganglia, dopamine, insular cortex, striatal beat-frequency, and state-dependent neural networks.
   - **The Holiday Paradox** (Prospective vs. Retrospective time): why boring days drag while happening yet vanish in memory, while novel adventures fly by yet expand in hindsight.
@@ -190,30 +190,33 @@ flowchart LR
 ---
 
 ### PART VII: THE SEMI-INFINITE LIFE — Born, Yet Never Dying
-*Accent Palette: Forest Sage & Dusk Amber (`#2A6049`) • ~22 pages*  
-*(Maps directly to your original Groundhog Day / semi-infinite immortality concept & culminating reflection)*
+*Accent Palette: Forest Sage & Dusk Amber (`#2A6049`) • ~24 pages*  
+*(Maps directly to your Groundhog Day / semi-infinite immortality concept, The Urantia Book's evolutionary perspective, and culminating reflection)*
 
 - **Chapter 21: The Semi-Infinite Thought Experiment ($[t_0, \infty)$)**
   - Carefully distinguishing **timelessness** and **eternity without origin** $(-\infty, +\infty)$ from a **semi-infinite human life** $[t_0, +\infty)$: you have a real birth, childhood, parents, and native century, yet death never arrives.
-  - **From *Groundhog Day* to Open-Ended Eternity:** Dissecting Danny Rubin & Harold Ramis's *Groundhog Day* (from Rubin's original 10,000-year concept to Phil Connors' moral alchemy) and contrasting *closed-loop immortality* (world resets, only the self grows) with *linear immortality* (you keep living as history, people, ecosystems, and stars move relentlessly forward).
+  - **Three Lenses on Unbounded Time:**
+    1. *Closed-Loop Immortality (*Groundhog Day*, 1993):* Dissecting Danny Rubin's original 10,000-year concept & Phil Connors' moral alchemy when the world resets each morning, leaving only character to accumulate.
+    2. *Open-Ended Secular Immortality:* Continuing linearly forward while history, loved ones, ecosystems, and stars evolve relentlessly around you.
+    3. *Evolutionary Cosmic Ascent (*The Urantia Book*, 1955 — Papers 112, 118 & 130):* Exploring the spiritual-philosophical vision of mortal birth as the *"vestibule"* of an unbounded cosmic curriculum—where time is an essential insulating arena for free moral becoming rather than a static cage, and where eternity is experienced as unending progressive adventure rather than repetition.
 - **Chapter 22: The Six Psychological Epochs of an Immortal Mind**
-  - A vivid, structured, evidence-grounded inquiry synthesizing psychology, neuroscience of memory, and existential philosophy across six unfolding phases of an unbounded life:
+  - A vivid, structured, evidence-grounded inquiry synthesizing psychology, neuroscience of memory, secular philosophy, and *The Urantia Book*'s philosophy of maturity across six unfolding phases of an unbounded life:
     1. **Epoch I — The Euphoria of Unlimited Margin (Years 30–120):** Freedom from hurry and FOMO; fearless experimentation and hedonism.
     2. **Epoch II — The Collapse of Urgency & Tedium (Years 120–300):** Infinite procrastination; encountering **Bernard Williams' *Makropulos Case*** (1973) and **Martin Hägglund's *This Life*** (2019)—when nothing can run out, does anything stay urgent?
-    3. **Epoch III — The Crucible of Mastery (Years 300–1,000):** The *Groundhog Day* turning point—outgrowing vanity and status to pursue craft, music, languages, mathematics, and science purely for their intrinsic beauty.
+    3. **Epoch III — The Crucible of Mastery (Years 300–1,000):** The *Groundhog Day* turning point—outgrowing vanity and status to pursue craft, music, languages, mathematics, and science purely for their intrinsic beauty; contrasted with *The Urantia Book*'s insight (`118:0.12`) that unending growth avoids tedium through **satisfying "subtotals"** of attainment that open naturally onto deeper horizons.
     4. **Epoch IV — The Mayfly Paradox of Love (Centuries → Millennia):** **Simone de Beauvoir's *All Men Are Mortal***; watching partners, children, and entire cultures pass like fireflies; moving from protective numbness toward a radical, tender stewardship of mortal lives.
-    5. **Epoch V — The Memory Horizon & Serial Selfhood (Millennia → Eons):** Finite synaptic storage vs. infinite years (**Jorge Luis Borges' *The Immortal* & *Funes***); what happens when Janet's logarithmic time acceleration compresses decades into weeks; reinventing identity like a living *Ship of Theseus* through selective forgetting and external journals.
-    6. **Epoch VI — Cosmic Patience & Repeatable Joy (Deep Time):** **John Martin Fischer's rebuttal to Williams** (repeatable pleasures, an ever-evolving cosmos, and renewing curiosity); watching coastlines migrate and constellations warp; discovering the ultimate paradox—**when time becomes infinite, attention becomes the only scarce treasure left.**
+    5. **Epoch V — The Memory Horizon & Serial Selfhood (Millennia → Eons):** Finite synaptic storage vs. infinite years (**Jorge Luis Borges' *The Immortal* & *Funes***); Janet's logarithmic time acceleration compressing decades into weeks; reinventing identity like a living *Ship of Theseus*—and contrasting static biological memory limits with *The Urantia Book*'s concept (`130:7`) of **successively enlarging time-space perception** as consciousness matures.
+    6. **Epoch VI — Cosmic Patience, Expanding Time-Units & Repeatable Joy (Deep Time):** Synthesizing **John Martin Fischer's rebuttal to Williams** (repeatable pleasures in an ever-evolving cosmos) with *The Urantia Book*'s **"Time Unit of Maturity"** (`118:1.3–8`—living *more intensely* in the present precisely by seeing its panoramic place between past and future); discovering the ultimate paradox—**when time becomes infinite, attention, growth, and loving service become the inexhaustible treasures.**
 - **Chapter 23 (Epilogue): Navigating the River — Why Finitude Makes Us Human**
-  - Stepping back into our own finite ~4,000 weeks (~2.5 billion seconds).
-  - Uniting every Part of the book: what clocks, cosmic calendars, neural novelty, relativity, entropy, and the semi-infinite thought experiment teach us about inhabiting our fleeting, luminous "Now."
+  - Stepping back into our own finite ~4,000 weeks (~2.5 billion seconds)—whether viewed as our one precious mortal span or as the opening chapter of a much vaster story.
+  - Uniting every Part of the book: what clocks, cosmic calendars, neural novelty, relativity, entropy, *Groundhog Day*, and *The Urantia Book*'s expanding horizons teach us about inhabiting our fleeting, luminous "Now."
 
 ---
 
 ### Back Matter (~12 pages)
-- **Master Quick-Reference Atlas:** Consolidated 5,000-Year Horology Timeline + 65-Order Scale of Time Cheat Sheet + Essential Equations Card.
+- **Master Quick-Reference Atlas:** Consolidated 5,000-Year Horology Timeline + 65-Order Scale of Time Cheat Sheet + Key Equations Card.
 - **Illustrated Glossary of Temporal Terms** (*Analemma* to *Zeptosecond*).
-- **Curated Further Reading, Documentaries & Primary Bibliography** (including Jim Al-Khalili, Carlo Rovelli, Sean Carroll, Kip Thorne, David Eagleman, Claudia Hammond, Bernard Williams, Martin Hägglund, Danny Rubin).
+- **Curated Further Reading, Documentaries & Primary Bibliography** (including Jim Al-Khalili, Carlo Rovelli, Sean Carroll, Kip Thorne, David Eagleman, Claudia Hammond, Bernard Williams, Martin Hägglund, John Martin Fischer, Danny Rubin, and *The Urantia Book*).
 - **Hyperlinked Index** (interactive page links in PDF & HTML).
 
 ---
@@ -247,7 +250,7 @@ flowchart LR
 - 7 Full-Bleed Part Opener Artworks (each art-directed to its Part's color palette and metaphor)
 - 5–7 Signature Illustrated Spreads (e.g., Su Song's 1088 Cosmic Engine cutaway; Siccar Point Deep Time strata; Block Universe "Cathedral of Nows"; Black Hole accretion-horizon time dilation; *The Semi-Infinite Ray*: a surrealist visual triptych of a single human walking across millennia as cities rise and seasons turn).
 
-### B. Programmatic Precision Vector Diagrams (~22 Crisp SVGs via Python)
+### B. Programmatic Precision Vector Diagrams (~23 Crisp SVGs via Python)
 Every diagram generated reproducibly from code (`scripts/generate_diagrams.py`) with matched book typography and exact quantitative accuracy:
 1. Five Faces of Time Concept Map (Prologue)
 2. Sundial Analemma & Equation of Time Curve (Ch. 1)
@@ -271,7 +274,7 @@ Every diagram generated reproducibly from code (`scripts/generate_diagrams.py`) 
 20. The Seven Arrows of Time Interlocking Schematic (Ch. 16)
 21. Opposing Quantum Arrows & Page–Wootters Entanglement Clock (Ch. 17)
 22. **Twin Paradox Worldline Geometry** & **Morris–Thorne Wormhole Time Machine** (Ch. 18–19)
-23. **The Semi-Infinite Life Ray $[t_0, \infty)$ & Six Psychological Epochs Arc** (Ch. 21–22)
+23. **The Semi-Infinite Life Ray $[t_0, \infty)$ & Expanding Time-Units Matrix** — visually comparing static Makropulos tedium, *Groundhog Day* loop mastery, and *The Urantia Book*'s progressive "subtotals" & widening horizons of maturity across the Six Psychological Epochs! (Ch. 21–22)
 
 ### C. Curated Archival & Scientific Photography *(Configurable based on your preference!)*
 If desired (and permitted by environment access), we can weave in verified **public-domain / CC BY** photography from NASA, ESA, STScI, Event Horizon Telescope, and museum collections (e.g., JWST Ultra Deep Field, Planck CMB map, EHT M87* black hole, Stonehenge solstice, Harrison's H4 chronometer, NPL atomic clock) with full credits in `assets/photos/CREDITS.md`—or rely entirely on our cohesive custom art plates + precision vector diagrams.
