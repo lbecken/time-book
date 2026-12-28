@@ -107,7 +107,7 @@ def verify_pdf_structure(pdf_path: Path) -> None:
 def verify_poppler_and_render(pdf_path: Path) -> None:
     # 1. Verify pdftohtml resolves TOC links cleanly on Page 1
     out = subprocess.check_output(
-        ["pdftohtml", "-xml", "-stdout", "-f", "1", "-l", "1", str(pdf_path)],
+        ["pdftohtml", "-xml", "-i", "-stdout", "-f", "1", "-l", "1", str(pdf_path)],
         text=True,
     )
     for pg in range(2, 9):
