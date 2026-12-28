@@ -40,6 +40,9 @@ T=[
 ('fisk7','img/fisk/f7.jpg',3000,'Ancient courses of the Mississippi River meander belt, plate 22, sheet 7, by Harold N. Fisk, 1944','Mississippi River Commission, US Army Corps of Engineers',P0,'https://biotech.law.lsu.edu/climate/mississippi/fisk/fisk.htm',dict(crop=(.255,.03,.965,.622),q=84)),
 ('fisk9','img/fisk/f9.jpg',3000,'Ancient courses of the Mississippi River meander belt, plate 22, sheet 9, by Harold N. Fisk, 1944','Mississippi River Commission, US Army Corps of Engineers',P0,'https://biotech.law.lsu.edu/climate/mississippi/fisk/fisk.htm',dict(crop=(.23,.40,.94,.97),q=84)),
 ('blackhole','r/blackhole.jpg',2100,'A black hole with a glowing disc (computed by tracing light rays)',*OWN,dict(q=86)),
+('einstein2','img/src2/einstein2.jpg',1600,'Albert Einstein, about 1945 to 1947, photographed by Orren Jack Turner',LOC,P0,l+'92519660/',dict(crop=(.05,.03,.95,.93))),
+*[(i,f'img/carol/c{n}.jpg',900,t+', by John Leech, from A Christmas Carol, 1843','Project Gutenberg',P0,'https://www.gutenberg.org/ebooks/46',dict(crop=c)) for i,n,t,c in (('ghost1','04','Scrooge extinguishes the first of the three spirits',(.02,.01,.98,.98)),('ghost2','05','Scrooge’s third visitor',(.03,.01,.97,.90)),('ghost3','07','The last of the spirits',(.03,.01,.97,.90)))],
+('clocktower','r/clocktower.jpg',1440,'A tower of clocks (computer render)',*OWN,dict(q=88)),
 *[(f'wheat{i}',f'img/src2/wheat{i}.jpg',1200,'Claude Monet, '+t+', 1890–91',AIC,CC0,a+n,{}) for i,t,n in((1,'Stacks of Wheat (End of Summer)','64818'),(2,'Stack of Wheat','111318'),(3,'Stacks of Wheat (End of Day, Autumn)','14624'),(4,'Stack of Wheat (Thaw, Sunset)','100191'),(5,'Stacks of Wheat (Sunset, Snow Effect)','81545'),(6,'Stack of Wheat (Snow Effect, Overcast Day)','16560'))],
 ]
 for id,src,wd,t,cr,li,pg,o in T:

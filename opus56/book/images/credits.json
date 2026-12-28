@@ -736,5 +736,50 @@
   "source": "",
   "w": 2100,
   "h": 2520
+ },
+ "einstein2": {
+  "file": "einstein2.jpg",
+  "title": "Albert Einstein, about 1945 to 1947, photographed by Orren Jack Turner",
+  "credit": "Library of Congress, Washington",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/92519660/",
+  "w": 1440,
+  "h": 1787
+ },
+ "ghost1": {
+  "file": "ghost1.jpg",
+  "title": "Scrooge extinguishes the first of the three spirits, by John Leech, from A Christmas Carol, 1843",
+  "credit": "Project Gutenberg",
+  "licence": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/46",
+  "w": 308,
+  "h": 395
+ },
+ "ghost2": {
+  "file": "ghost2.jpg",
+  "title": "Scrooge’s third visitor, by John Leech, from A Christmas Carol, 1843",
+  "credit": "Project Gutenberg",
+  "licence": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/46",
+  "w": 473,
+  "h": 731
+ },
+ "ghost3": {
+  "file": "ghost3.jpg",
+  "title": "The last of the spirits, by John Leech, from A Christmas Carol, 1843",
+  "credit": "Project Gutenberg",
+  "licence": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/46",
+  "w": 469,
+  "h": 630
+ },
+ "clocktower": {
+  "file": "clocktower.jpg",
+  "title": "A tower of clocks (computer render)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 1440,
+  "h": 1728
  }
 }
