@@ -592,5 +592,59 @@
   "source": "",
   "w": 2300,
   "h": 2760
+ },
+ "skel": {
+  "file": "skel.jpg",
+  "title": "A skeleton leaning on a spade, line engraving by J. Tinney after Vesalius, 1743 (cleaned and tinted)",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/vps64e7e",
+  "w": 1900,
+  "h": 3085
+ },
+ "hearts": {
+  "file": "hearts.jpg",
+  "title": "The anatomy of the heart, engraving, 1686 (cleaned)",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/mfxyugry",
+  "w": 1400,
+  "h": 2144
+ },
+ "tort": {
+  "file": "tort.jpg",
+  "title": "Tortoise, from a plate of six species, engraving, c. 1778 (cleaned)",
+  "credit": "Wellcome Collection, London",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/s7ej4278",
+  "w": 1248,
+  "h": 441
+ },
+ "giza": {
+  "file": "giza.jpg",
+  "title": "The pyramids near Cairo, photochrom print, c. 1890–1910",
+  "credit": "Library of Congress, Washington",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/2017658152/",
+  "w": 1920,
+  "h": 1512
+ },
+ "flash": {
+  "file": "flash.jpg",
+  "title": "A flash of lightning, US Office of War Information, 1942",
+  "credit": "Library of Congress, Washington",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/2017693682/",
+  "w": 1155,
+  "h": 1342
+ },
+ "mwcore": {
+  "file": "mwcore.jpg",
+  "title": "The centre of the Milky Way in infrared light, Spitzer Space Telescope",
+  "credit": "NASA / JPL-Caltech",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/PIA13932",
+  "w": 2400,
+  "h": 1350
  }
 }

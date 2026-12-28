@@ -31,7 +31,11 @@ function folio(n) {
   if (e) { const x = (start - e[0]) / MYR * 250, X = Math.max(1.2, Math.min(248.8, x)); mark = `<circle cx="${X}" cy="${r.y(X)}" r="1.5" fill="var(--paper)" stroke="var(--c)" stroke-width=".7"/>`; lab = `<div class="ev" style="${n % 2 ? 'left:19mm' : 'right:19mm'}">${e[1]}</div>`; }
   return `<div class="folio"><svg viewBox="0 0 250 17" preserveAspectRatio="none"><path d="${r.d}" fill="var(--c)"/>${mark}</svg><div class="n">${n}</div><div class="t"><b>${yr(start)}</b> years ago</div>${lab}</div>`;
 }
+// raised digits are drawn, not typed: the text fonts lack most of them, and a fallback font would show
+const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹', RUN = /[⁻⁺⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, low = r => [...r].map(c => c === '⁻' ? '−' : c === '⁺' ? '+' : SUP.indexOf(c)).join('');
+const raise = h => h.replace(/<text([^>]*?font-size="([\d.]+)"[^>]*)>([\s\S]*?)<\/text>/g, (m, a, z, b) => /[⁻⁺⁰¹²³⁴⁵⁶⁷⁸⁹]/.test(b) ? `<text${a}>${b.replace(RUN, r => `<tspan dy="-${(z * .36).toFixed(2)}" font-size="${(z * .68).toFixed(2)}">${low(r)}</tspan><tspan dy="${(z * .36).toFixed(2)}">\u200b</tspan>`)}</text>` : m).replace(RUN, r => `<sup>${low(r)}</sup>`);
 function page(n, part, html, o = {}) {
+  html = raise(html);
   const side = n % 2 ? 'R' : 'L';
   const tab = part && !o.noTab ? `<div class="tab"><span>${side === 'L' ? 'Part ' + part + ' · ' + PARTS[part] : (o.run || '')}</span></div>` : '';
   return `<section class="page ${side} p${part || 0} ${o.cls || ''}" data-n="${n}" data-title="${o.title || ''}">${html}${tab}${o.noFolio ? '' : folio(n)}</section>`;
