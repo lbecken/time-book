@@ -460,8 +460,8 @@
  },
  "vishnu": {
   "file": "vishnu.jpg",
-  "title": "Vishnu on the serpent Ananta, with Lakshmi and Brahma, chromolithograph",
-  "credit": "Wellcome Collection, London",
+  "title": "Vishnu lying on a serpent, with Lakshmi massaging his feet and Brahma in heaven. Chromolithograph.",
+  "credit": "Wellcome Collection",
   "licence": "Public domain",
   "source": "https://wellcomecollection.org/works/ycr73tez",
   "w": 1800,
@@ -851,8 +851,8 @@
   "credit": "Illustration made for this book",
   "licence": "Own work",
   "source": "",
-  "w": 520,
-  "h": 312
+  "w": 3600,
+  "h": 2160
  },
  "party": {
   "file": "party.jpg",
@@ -860,8 +860,8 @@
   "credit": "Illustration made for this book",
   "licence": "Own work",
   "source": "",
-  "w": 400,
-  "h": 480
+  "w": 1800,
+  "h": 2160
  },
  "cupola": {
   "file": "cupola.jpg",
@@ -880,5 +880,158 @@
   "source": "https://images.nasa.gov/details/s102e5139",
   "w": 700,
   "h": 462
+ },
+ "mayfly": {
+  "file": "mayfly.jpg",
+  "title": "Five dragonflies and four mayflies. Coloured engraving by J. Newton, ca. 1780, after J. Barbut.",
+  "credit": "Wellcome Collection",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/k9xecxkk",
+  "w": 1299,
+  "h": 1781
+ },
+ "sharks": {
+  "file": "sharks.jpg",
+  "title": "Above, a lesser spotted shark; middle, a porbeagle; below, a white shark. Coloured engraving by W. H. Lizars.",
+  "credit": "Wellcome Collection",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/zzk4887y",
+  "w": 1408,
+  "h": 2315
+ },
+ "eos": {
+  "file": "eos.jpg",
+  "title": "Achilles Painter Terracotta Nolan neck-amphora (jar) ca. 470–460 BCE",
+  "credit": "The Metropolitan Museum of Art",
+  "licence": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/251933",
+  "w": 1600,
+  "h": 2343
+ },
+ "nietzsche": {
+  "file": "nietzsche.jpg",
+  "title": "F. Nietzsche [between ca. 1910 and ca. 1915",
+  "credit": "Library of Congress",
+  "licence": "Public domain",
+  "source": "https://www.loc.gov/pictures/item/2014697837/",
+  "w": 1400,
+  "h": 1921
+ },
+ "seneca": {
+  "file": "seneca.jpg",
+  "title": "Seneca preparing his own death in his bath. Engraving by C. Galle, 1615, after P.P. Rubens.",
+  "credit": "Wellcome Collection",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/m4a4ry6a",
+  "w": 1600,
+  "h": 2693
+ },
+ "oldwoman": {
+  "file": "oldwoman.jpg",
+  "title": "Rembrandt (Rembrandt van Rijn) Old Woman Cutting Her Nails ca. 1655–60",
+  "credit": "The Metropolitan Museum of Art",
+  "licence": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/437412",
+  "w": 2000,
+  "h": 2463
+ },
+ "mother": {
+  "file": "mother.jpg",
+  "title": "Julius Gari Melchers Mother and Child c. 1906 6761",
+  "credit": "The Art Institute of Chicago",
+  "licence": "Public domain",
+  "source": "https://www.artic.edu/artworks/86780",
+  "w": 1686,
+  "h": 1969
+ },
+ "deathgent": {
+  "file": "deathgent.jpg",
+  "title": "Dance of death: death and the gentleman. Etching attributed to J.-A. Chovin, 1720-1776, after the Basel dance of death.",
+  "credit": "Wellcome Collection",
+  "licence": "Public domain",
+  "source": "https://wellcomecollection.org/works/khhzdukv",
+  "w": 1600,
+  "h": 1845
+ },
+ "ages": {
+  "file": "ages.jpg",
+  "title": "Gerhard Altzenbach The Eleven Ages of Man 1609–72",
+  "credit": "The Metropolitan Museum of Art",
+  "licence": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/701308",
+  "w": 2400,
+  "h": 1746
+ },
+ "tapestry": {
+  "file": "tapestry.jpg",
+  "title": "Bernard van Orley The Twelve Ages of a Man: The Second Three Ages (18-36), or Summer ca. 1515",
+  "credit": "The Metropolitan Museum of Art",
+  "licence": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/227721",
+  "w": 2600,
+  "h": 1612
+ },
+ "ship": {
+  "file": "ship.jpg",
+  "title": "Wenceslaus Hollar Dutch East Indiaman 1647",
+  "credit": "The Metropolitan Museum of Art",
+  "licence": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/361533",
+  "w": 2400,
+  "h": 1442
+ },
+ "snow": {
+  "file": "snow.jpg",
+  "title": "Utagawa Hiroshige A Snowy Evening at Kanbara Station ca. 1833–34",
+  "credit": "The Metropolitan Museum of Art",
+  "licence": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/36937",
+  "w": 2400,
+  "h": 1630
+ },
+ "jain": {
+  "file": "jain.jpg",
+  "title": "Jain cosmological map of adhaidvipa 1900",
+  "credit": "The Metropolitan Museum of Art",
+  "licence": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/711314",
+  "w": 2000,
+  "h": 2507
+ },
+ "bubbles": {
+  "file": "bubbles.jpg",
+  "title": "Jean Siméon Chardin Soap Bubbles ca. 1733–34",
+  "credit": "The Metropolitan Museum of Art",
+  "licence": "Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/435888",
+  "w": 2400,
+  "h": 2320
+ },
+ "flip601": {
+  "file": "flip601.jpg",
+  "title": "Six o’clock again (computer render)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 3000,
+  "h": 1800
+ },
+ "boat": {
+  "file": "boat.jpg",
+  "title": "A paper boat, folded from a calendar page (computer render)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 800,
+  "h": 480
+ },
+ "redgiant": {
+  "file": "redgiant.jpg",
+  "title": "The Sun as a red giant, with the Earth in front of it (computed picture)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 2100,
+  "h": 2520
  }
 }
