@@ -781,5 +781,104 @@
   "source": "",
   "w": 1440,
   "h": 1728
+ },
+ "egg": {
+  "file": "egg.jpg",
+  "title": "An egg in pieces (computer render)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 1900,
+  "h": 2280
+ },
+ "andromeda": {
+  "file": "andromeda.jpg",
+  "title": "The Andromeda Galaxy in ultraviolet light, GALEX, 2003",
+  "credit": "NASA / JPL-Caltech",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/PIA04921",
+  "w": 2600,
+  "h": 2600
+ },
+ "worth1": {
+  "file": "worth1.jpg",
+  "title": "Splash of a drop, from A Study of Splashes by A. M. Worthington, 1908",
+  "credit": "Project Gutenberg / Internet Archive",
+  "licence": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/39831",
+  "w": 982,
+  "h": 666
+ },
+ "worth2": {
+  "file": "worth2.jpg",
+  "title": "Splash of a drop, from A Study of Splashes by A. M. Worthington, 1908",
+  "credit": "Project Gutenberg / Internet Archive",
+  "licence": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/39831",
+  "w": 1229,
+  "h": 717
+ },
+ "worth3": {
+  "file": "worth3.jpg",
+  "title": "Splash of a drop, from A Study of Splashes by A. M. Worthington, 1908",
+  "credit": "Project Gutenberg / Internet Archive",
+  "licence": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/39831",
+  "w": 1263,
+  "h": 867
+ },
+ "worth4": {
+  "file": "worth4.jpg",
+  "title": "Splash of a drop, from A Study of Splashes by A. M. Worthington, 1908",
+  "credit": "Project Gutenberg / Internet Archive",
+  "licence": "Public domain",
+  "source": "https://www.gutenberg.org/ebooks/39831",
+  "w": 1300,
+  "h": 526
+ },
+ "splash": {
+  "file": "splash.jpg",
+  "title": "A splash (computer render)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 3600,
+  "h": 2160
+ },
+ "chair": {
+  "file": "chair.jpg",
+  "title": "An empty chair on rails (computer render)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 520,
+  "h": 312
+ },
+ "party": {
+  "file": "party.jpg",
+  "title": "A party for time travellers (computer render)",
+  "credit": "Illustration made for this book",
+  "licence": "Own work",
+  "source": "",
+  "w": 400,
+  "h": 480
+ },
+ "cupola": {
+  "file": "cupola.jpg",
+  "title": "ESA astronaut Sophie Adenot looks at the Earth below from the cupola 2026 JSC",
+  "credit": "NASA / JSC",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/iss075e0121412",
+  "w": 2400,
+  "h": 1796
+ },
+ "krikalev": {
+  "file": "krikalev.jpg",
+  "title": "Krikalev in front of flight deck windows 2001 JSC",
+  "credit": "NASA / JSC",
+  "licence": "Public domain",
+  "source": "https://images.nasa.gov/details/s102e5139",
+  "w": 700,
+  "h": 462
  }
 }

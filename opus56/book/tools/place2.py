@@ -43,6 +43,16 @@ T=[
 ('einstein2','img/src2/einstein2.jpg',1600,'Albert Einstein, about 1945 to 1947, photographed by Orren Jack Turner',LOC,P0,l+'92519660/',dict(crop=(.05,.03,.95,.93))),
 *[(i,f'img/carol/c{n}.jpg',900,t+', by John Leech, from A Christmas Carol, 1843','Project Gutenberg',P0,'https://www.gutenberg.org/ebooks/46',dict(crop=c)) for i,n,t,c in (('ghost1','04','Scrooge extinguishes the first of the three spirits',(.02,.01,.98,.98)),('ghost2','05','Scrooge’s third visitor',(.03,.01,.97,.90)),('ghost3','07','The last of the spirits',(.03,.01,.97,.90)))],
 ('clocktower','r/clocktower.jpg',1440,'A tower of clocks (computer render)',*OWN,dict(q=88)),
+# Part 5
+('splash','r/splash.png',3600,'A splash (computer render)',*OWN,dict(q=86)),
+('egg','r/egg.png',1900,'An egg in pieces (computer render)',*OWN,dict(q=88)),
+('andromeda','img/src2/andromeda.jpg',2600,'The Andromeda Galaxy in ultraviolet light, GALEX, 2003','NASA / JPL-Caltech',P0,na+'PIA04921',{}),
+*[(f'worth{i}',f'img/splash/photo-{f}-f.jpg',1300,'Splash of a drop, from A Study of Splashes by A. M. Worthington, 1908','Project Gutenberg / Internet Archive',P0,'https://www.gutenberg.org/ebooks/39831',dict(crop=(.03,.03,.97,.97))) for i,f in ((1,'p017-05'),(2,'p019-10'),(3,'p021-15'),(4,'p023-19'))],
+# Part 6
+('chair','r/chair.jpg',3600,'An empty chair on rails (computer render)',*OWN,dict(q=86)),
+('party','r/party.png',1800,'A party for time travellers (computer render)',*OWN,dict(q=88)),
+('cupola','img/src2/cupola.jpg',2400,'ESA astronaut Sophie Adenot looks at the Earth below from the cupola 2026 JSC','NASA / JSC',P0,'https://images.nasa.gov/details/iss075e0121412',{}),
+('krikalev','img/src2/krikalev.jpg',700,'Krikalev in front of flight deck windows 2001 JSC','NASA / JSC',P0,'https://images.nasa.gov/details/s102e5139',{}),
 *[(f'wheat{i}',f'img/src2/wheat{i}.jpg',1200,'Claude Monet, '+t+', 1890–91',AIC,CC0,a+n,{}) for i,t,n in((1,'Stacks of Wheat (End of Summer)','64818'),(2,'Stack of Wheat','111318'),(3,'Stacks of Wheat (End of Day, Autumn)','14624'),(4,'Stack of Wheat (Thaw, Sunset)','100191'),(5,'Stacks of Wheat (Sunset, Snow Effect)','81545'),(6,'Stack of Wheat (Snow Effect, Overcast Day)','16560'))],
 ]
 for id,src,wd,t,cr,li,pg,o in T:
