@@ -4,9 +4,9 @@ A 304-page illustrated book about time. This folder holds the plan, the research
 
 | Folder | What is in it |
 |---|---|
-| `dist/` | Finished PDFs. Start with `TIME-part1.pdf`: the opening, all of Part 1 and the later sample spreads. `TIME-sample.pdf` is the first sample, kept for comparison |
+| `dist/` | **`TIME.pdf`: the complete book, 304 pages, full picture quality.** `TIME-light.pdf` is the same book with smaller pictures, quicker to open. `TIME-part1.pdf` and `TIME-sample.pdf` are earlier proofs, kept for comparison |
 | `plan/BOOK_PLAN.md` | Concept, page-by-page map, design and accuracy rules |
-| `research/` | Six fact dossiers with sources and confidence ratings |
+| `research/` | Seven fact dossiers with sources and confidence ratings; the last one also records the final checks |
 | `book/` | Source: chapters, styles, fonts, images, 3D scenes, build scripts |
 
 View the PDF in two-page mode with a separate cover. It asks the viewer to do this by itself.
@@ -16,13 +16,17 @@ View the PDF in two-page mode with a separate cover. It asks the viewer to do th
 Needs Node with Playwright and Chromium, and Python with `pypdf`.
 
 ```bash
-cd book && npm install && npm run part1
+cd book && npm install && npm run book
 ```
 
 ```bash
-python tools/finish.py build/part1.raw.pdf build/part1.json ../dist/TIME-part1.pdf
+python tools/finish.py build/TIME.raw.pdf build/TIME.json ../dist/TIME.pdf
 ```
+
+`npm run light` builds the smaller edition (needs Python with Pillow).
+
+The glossary is `chapters/98-glossary.js`. Sources, picture credits and index are in `chapters/99-credits.js`; the page numbers of credits and index are read from the finished pages.
 
 The sky, calendar and Earth-rotation data in `book/data/` are made by `tools/data.py` and `tools/zones.js`.
 
-Museum, NASA and NIST pictures are public domain or CC0. Credits and links are in `book/images/credits.json`. Fonts are under the SIL Open Font License.
+Museum, NASA and NIST pictures are public domain or CC0, apart from two from Wellcome Collection (CC BY 4.0, credited in the book). Credits and links are in `book/images/credits.json`. Fonts are under the SIL Open Font License.

@@ -3,8 +3,8 @@
   "private": true,
   "description": "Builds the book from HTML to PDF",
   "scripts": {
-    "sample": "node build.js sample 00-front 01-opener 04-mechanical 15-atlas 26-loop 27-forever 28-eternal 99-credits",
-    "part1": "node build.js part1 00-front 00b-prologue 01-opener 01-sky 02-calendars 03-shadow 04-mechanical 05-onetime 06-atom 15-atlas 26-loop 27-forever 28-eternal 99-credits"
+    "book": "node build.js TIME 00-front 00b-prologue 01-opener 01-sky 02-calendars 03-shadow 04-mechanical 05-onetime 06-atom 02-opener 07-inside 08-brain 09-years 10-tomorrow 03-opener 11-abyss 12-first 13-earth 14-human 15-atlas 15b-atlas 04-opener 16-speed 17-fourth 18-gravity 05-opener 19-now 20-arrow 21-without 06-opener 22-easy 23-hard 24-paradox 07-opener 25-weeks 26-loop 26b-loop 27-forever 27b-forever 28a-dot 28-eternal 28b-career 29-end 30-epilogue 98-glossary 99-credits",
+    "light": "python tools/light.py && LIGHT=1 node build.js TIME-light 00-front 00b-prologue 01-opener 01-sky 02-calendars 03-shadow 04-mechanical 05-onetime 06-atom 02-opener 07-inside 08-brain 09-years 10-tomorrow 03-opener 11-abyss 12-first 13-earth 14-human 15-atlas 15b-atlas 04-opener 16-speed 17-fourth 18-gravity 05-opener 19-now 20-arrow 21-without 06-opener 22-easy 23-hard 24-paradox 07-opener 25-weeks 26-loop 26b-loop 27-forever 27b-forever 28a-dot 28-eternal 28b-career 29-end 30-epilogue 98-glossary 99-credits"
   },
   "dependencies": {
     "@photostructure/tz-lookup": "^11.8.0",

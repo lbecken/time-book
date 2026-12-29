@@ -10,7 +10,7 @@ const faces = fs.readdirSync(__dirname + '/fonts').filter(f => f.endsWith('.ttf'
   const pages = []; for (const f of files) { const m = require('./chapters/' + f); pages.push(...(typeof m === 'function' ? m(pages) : m)); }
   fs.mkdirSync(__dirname + '/build', { recursive: true });
   const html = `<!doctype html><html lang="en-GB"><meta charset="utf-8"><title>The Unstoppable River</title><base href="../"><style>${faces.replace(/\.\.\/fonts/g, 'fonts')}</style><link rel="stylesheet" href="styles/book.css"><body>${pages.join('\n')}</body></html>`;
-  const out = `${__dirname}/build/${name}.html`; fs.writeFileSync(out, html);
+  const out = `${__dirname}/build/${name}.html`; fs.writeFileSync(out, process.env.LIGHT ? html.replace(/(src|href)="images\//g, '$1="build/light/') : html);
   const b = await chromium.launch(); const p = await b.newPage(); const errs = [];
   p.on('requestfailed', r => errs.push('missing ' + r.url())); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
   await p.goto('file://' + out, { waitUntil: 'load' }); await p.evaluate(() => document.fonts.ready);
